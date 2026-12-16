@@ -1,0 +1,2560 @@
+{
+  "run": "sae_main",
+  "sae": "topk_k32",
+  "tokens_scanned": 5010240,
+  "source": "held-out train slice",
+  "live_latents": 6144,
+  "n_latents": 6144,
+  "features": [
+    {
+      "latent": 16,
+      "group": "random",
+      "freq": 0.0049798013642430305,
+      "promotes": [
+        "up",
+        "N",
+        " last",
+        "ment",
+        "hes",
+        "Yes",
+        "ling",
+        "bbles",
+        "hing",
+        "z"
+      ],
+      "suppresses": [
+        " smell",
+        " cross",
+        "omed",
+        " grew",
+        " paw",
+        "round",
+        "nder",
+        " repair",
+        "wn",
+        " resc"
+      ],
+      "top_contexts": [
+        [
+          7.209350109100342,
+          " check the weather before playing outside.**[]**Once upon a time, there"
+        ],
+        [
+          7.195561408996582,
+          " together in the forest every day.**[]**Once upon a time, there"
+        ],
+        [
+          7.1946845054626465,
+          " have a big adventure.**[]**Anna and Ben are twins."
+        ],
+        [
+          7.162007808685303,
+          " more adventures together.**[]**Once upon a time, there"
+        ],
+        [
+          7.119622707366943,
+          " me happy every day.\"**[]**Lily liked to dance. She"
+        ]
+      ]
+    },
+    {
+      "latent": 100,
+      "group": "random",
+      "freq": 0.0024332168977707624,
+      "promotes": [
+        "€™",
+        " wrong",
+        " second",
+        " away",
+        "very",
+        "illed",
+        " ingredient",
+        " fright",
+        " relie",
+        " same"
+      ],
+      "suppresses": [
+        "b",
+        " hat",
+        " tick",
+        " walks",
+        "ot",
+        "os",
+        " fit",
+        " rid",
+        " hop",
+        "en"
+      ],
+      "top_contexts": [
+        [
+          9.655242919921875,
+          " the mess and the ball and Anna and Ben. She was very angry and sad. She said, \"What have you**[ done]**? You broke everything! You"
+        ],
+        [
+          9.482129096984863,
+          " and sees the mess. She is angry. She says, \"What did you**[ do]**? How did you get this"
+        ],
+        [
+          9.464068412780762,
+          " and saw the mess. She was very angry. She shouted at Anna in a harsh voice. \"What have you**[ done]**? You made a flood"
+        ],
+        [
+          9.463677406311035,
+          " yard. She saw Tom and Lily. She was very angry. She was very sad.⏎⏎\"What have you**[ done]**?\" she asked, in a"
+        ],
+        [
+          9.370692253112793,
+          " to the kitchen. She saw the mess and the twins. She was angry and sad.⏎⏎\"What have you**[ done]**?\" she asked. \"You"
+        ]
+      ]
+    },
+    {
+      "latent": 135,
+      "group": "random",
+      "freq": 0.0014280753675848246,
+      "promotes": [
+        " sorry",
+        "um",
+        " coming",
+        "ision",
+        "anged",
+        " knocked",
+        " touched",
+        "ower",
+        " at",
+        " cr"
+      ],
+      "suppresses": [
+        "less",
+        " yours",
+        "unt",
+        " nowhere",
+        "und",
+        " blank",
+        " happiness",
+        "iver",
+        " somewhere",
+        " Just"
+      ],
+      "top_contexts": [
+        [
+          7.322383880615234,
+          " tightly and asked**[ if]** she could stay with her all"
+        ],
+        [
+          7.2669758796691895,
+          " over to him and asked**[ if]** it was her ball. The"
+        ],
+        [
+          6.694756984710693,
+          " friends asked**[ if]** he was okay, and Timmy"
+        ],
+        [
+          6.670952796936035,
+          " his friends. They were happy to see him and asked**[ if]** he was okay. The lizard"
+        ],
+        [
+          6.58964204788208,
+          " alone. Buddy and Lily walked up to the boy and asked**[ if]** he wanted to play with them"
+        ]
+      ]
+    },
+    {
+      "latent": 206,
+      "group": "random",
+      "freq": 0.0008291020058095455,
+      "promotes": [
+        " time",
+        " hope",
+        " hide",
+        "ident",
+        " it",
+        " sit",
+        " the",
+        " leaves",
+        " his",
+        " ref"
+      ],
+      "suppresses": [
+        "nts",
+        "thy",
+        " ce",
+        "ling",
+        "ing",
+        "nd",
+        "0",
+        "gg",
+        "kes",
+        " whole"
+      ],
+      "top_contexts": [
+        [
+          10.161505699157715,
+          " garden,\" replied Lucy. \"I'm helping the flowers get better.\"⏎⏎Sam watched as Lucy brushed away some**[ of]** the dead leaves that were on"
+        ],
+        [
+          9.69506549835205,
+          " a little girl. She was happy and warm. She had many socks. One day she decided to part with some**[ of]** them. She took three p"
+        ],
+        [
+          9.634222030639648,
+          " the ducks and the fish, mom?\" Sam asked.⏎⏎\"Yes, we can. We can pick up some**[ of]** the trash and put it in"
+        ],
+        [
+          9.48582935333252,
+          ", â€œPlants can twist and grow in the direction of the sun. So some**[ of]** them get very tall.â"
+        ],
+        [
+          9.440169334411621,
+          " making them seem even more perfect.⏎⏎Suddenly, the wind blew, and some**[ of]** the leaves fell off the tree"
+        ]
+      ]
+    },
+    {
+      "latent": 250,
+      "group": "random",
+      "freq": 0.00119914417155087,
+      "promotes": [
+        "he",
+        "le",
+        "est",
+        "un",
+        "ly",
+        "re",
+        "ri",
+        "ig",
+        "is",
+        " ne"
+      ],
+      "suppresses": [
+        "gn",
+        "ey",
+        " butt",
+        "icopter",
+        "hnn",
+        "olog",
+        "de",
+        "fully",
+        " tid",
+        "king"
+      ],
+      "top_contexts": [
+        [
+          6.5523200035095215,
+          " boy. He was three years old. He loved to sleep in his own bed which was smooth and com**[f]**y. Every night he sle"
+        ],
+        [
+          6.460744380950928,
+          " on his coat and remembered how warm it made him feel. The coat was fat and furry, so it was very com**[f]**y. ⏎⏎Alf"
+        ],
+        [
+          6.259505271911621,
+          "!\" ⏎⏎And ever since that day, the wonderful rainbow marked the world as an ex**[amp]**le of amazing things."
+        ],
+        [
+          6.219559669494629,
+          "¶ treat for saving the day.Once upon a time, there was a great couch. It was orange and com**[f]**y and it lived in a"
+        ],
+        [
+          6.1305460929870605,
+          "air that same day. When it arrived, the girls were so excited. The new armchair was so com**[f]**y, colorful and cuddly"
+        ]
+      ]
+    },
+    {
+      "latent": 460,
+      "group": "random",
+      "freq": 0.007626581005752087,
+      "promotes": [
+        " falling",
+        "iss",
+        "av",
+        "!",
+        " calling",
+        " smiling",
+        " grown",
+        " going",
+        " telling",
+        " waving"
+      ],
+      "suppresses": [
+        " there",
+        "ves",
+        " here",
+        "In",
+        "sely",
+        "nn",
+        " each",
+        "als",
+        "very",
+        " cost"
+      ],
+      "top_contexts": [
+        [
+          5.827088356018066,
+          " on the jeep. They are happy and proud.⏎⏎But the jeep is not theirs. It is Mr.**[ Lee]**'s jeep. He is the"
+        ],
+        [
+          5.779995441436768,
+          ".\" It was the**[ snowman]**! He was talking to them"
+        ],
+        [
+          5.615657806396484,
+          " a flashlight and some toys. They are having fun.⏎⏎But then they hear a loud noise. It is their**[ cat]**, Max. Max is very"
+        ],
+        [
+          5.602445602416992,
+          " recommend it to you.\"⏎⏎Suddenly, they heard a loud roar. It was Mr. Fo**[x]**. He saw them in his"
+        ],
+        [
+          5.586267948150635,
+          " to cry when he heard a voice say, \"Don't worry, the wool is still here.\" It was the**[ rabbit]**! She had put the w"
+        ]
+      ]
+    },
+    {
+      "latent": 493,
+      "group": "random",
+      "freq": 0.0019294485682621598,
+      "promotes": [
+        "ver",
+        "ee",
+        "€™",
+        " call",
+        " turns",
+        "w",
+        " me",
+        " save",
+        "ure",
+        "ust"
+      ],
+      "suppresses": [
+        "ized",
+        "umbled",
+        "on",
+        "unk",
+        "ond",
+        "ome",
+        "ilt",
+        " ways",
+        " listening",
+        "ndpa"
+      ],
+      "top_contexts": [
+        [
+          5.872528076171875,
+          " lot of fun!â€ said Andy with a smile.⏎⏎Sam smiled too. â€**[œLetâ]**€™s pretend together forever!"
+        ],
+        [
+          5.866360664367676,
+          "â€ his mama said with a smile. â€**[œLetâ]**€™s make this treat again"
+        ],
+        [
+          5.81465482711792,
+          " to Sarah, â€**[œLetâ]**€™s measure it and see"
+        ],
+        [
+          5.762409210205078,
+          " big dragon on it?\" The cashier smiled and said, \"**[Of]** course!\" ⏎⏎Tim was"
+        ],
+        [
+          5.70958948135376,
+          " her mommy put the purse in her pocket and said, â€**[œLetâ]**€™s go.â€"
+        ]
+      ]
+    },
+    {
+      "latent": 548,
+      "group": "random",
+      "freq": 0.004073058255016804,
+      "promotes": [
+        " was",
+        " were",
+        ".",
+        " c",
+        " too",
+        " wasn",
+        " long",
+        " sh",
+        " kept",
+        " sw"
+      ],
+      "suppresses": [
+        " Here",
+        "ila",
+        "umbers",
+        "ces",
+        "ful",
+        "ian",
+        "ang",
+        "hes",
+        "heart",
+        "board"
+      ],
+      "top_contexts": [
+        [
+          9.762235641479492,
+          " They saw many animals**[ there]**. They saw pigs,"
+        ],
+        [
+          9.323140144348145,
+          "¶ proud of us too.\"One day, Ben and Lily went to the park with their mom. They saw many animals**[ there]**, like ducks, squirrels"
+        ],
+        [
+          9.308687210083008,
+          " to run and play.⏎⏎One day, Anna and Spot go to the park. There are many people and dogs**[ there]**. Anna sees a sign that"
+        ],
+        [
+          9.218083381652832,
+          " bank of the river. They saw many other people**[ there]** too, all having fun playing"
+        ],
+        [
+          9.109199523925781,
+          " and their colors.⏎⏎One day, Anna goes to the farm with her mom and dad. There are many animals**[ there]**, but Anna only wants"
+        ]
+      ]
+    },
+    {
+      "latent": 1070,
+      "group": "random",
+      "freq": 0.0024156528525054455,
+      "promotes": [
+        "amed",
+        "Yes",
+        "pe",
+        " Sam",
+        " exper",
+        "<|endoftext|>",
+        " ",
+        " twins",
+        " ladder",
+        "ump"
+      ],
+      "suppresses": [
+        "So",
+        "iddle",
+        " wiped",
+        "orm",
+        " scrat",
+        "Suddenly",
+        "kes",
+        " faster",
+        " forth",
+        " moder"
+      ],
+      "top_contexts": [
+        [
+          5.479583263397217,
+          "¶ had a great day at the park with her family.Once upon a time, there was a little girl named Sue**[.]** She had a toy asht"
+        ],
+        [
+          5.414596080780029,
+          "¶ They were so happy they went to the popular gym.Once upon a time, there was a little girl named Sue**[.]** Sue loved to play with her"
+        ],
+        [
+          5.376036643981934,
+          "¶ and thanked Tom for studying and sharing with them.Once upon a time, there was a little boy named Tim**[.]** He had a small chair where"
+        ],
+        [
+          5.375885963439941,
+          "¶ missed watching the funny cat and laughing with her mommy.Once upon a time, there was a little girl named Sue**[.]** Sue loved to solve puzzles"
+        ],
+        [
+          5.3749799728393555,
+          "¶ and listen to his mom.Once upon a time, in a warm summer, there was a boy named Tim**[.]** Tim was a strong boy who"
+        ]
+      ]
+    },
+    {
+      "latent": 1077,
+      "group": "random",
+      "freq": 0.0008486619335599244,
+      "promotes": [
+        "ted",
+        " him",
+        " them",
+        "ro",
+        "ting",
+        "ched",
+        "ately",
+        "dy",
+        "ged",
+        "ant"
+      ],
+      "suppresses": [
+        "self",
+        "ord",
+        " persist",
+        " true",
+        " stepped",
+        " sister",
+        " step",
+        " leg",
+        " word",
+        "dom"
+      ],
+      "top_contexts": [
+        [
+          10.068442344665527,
+          " they are so pretty and funny!\" Tom said, smiling. \"Can we go inside and**[ pet]** them?\"⏎⏎Lila shook"
+        ],
+        [
+          9.9404878616333,
+          " was sleeping on some hay.⏎⏎\"Look, Ben, a pig!\" Lily said. \"Let's go and**[ pet]** him.\"⏎⏎\"No"
+        ],
+        [
+          9.8611478805542,
+          " walk with her mommy and daddy. They saw a big, black dog with a waggy tail. Lily wanted to**[ pet]** the doggie, but"
+        ],
+        [
+          9.824323654174805,
+          "Wow, she's so unique! Can I**[ pet]** her?\"⏎⏎\"Of"
+        ],
+        [
+          9.747788429260254,
+          " Ben and Lily wanted to**[ pet]** the dog, but they were"
+        ]
+      ]
+    },
+    {
+      "latent": 1647,
+      "group": "random",
+      "freq": 0.017185205593705177,
+      "promotes": [
+        " av",
+        " too",
+        " yes",
+        " somewhere",
+        " lying",
+        " using",
+        ":",
+        " please",
+        " that",
+        " ind"
+      ],
+      "suppresses": [
+        "ily",
+        " ant",
+        "iest",
+        " unt",
+        " ce",
+        " blew",
+        "ron",
+        "lease",
+        "See",
+        "ime"
+      ],
+      "top_contexts": [
+        [
+          6.744194507598877,
+          " balloon man and gave him the money. The balloon man smiled and said, \"Here you go. You can choose one**[ balloon]** each. But be careful."
+        ],
+        [
+          6.727075576782227,
+          " in her hand.⏎⏎Tom looked at the stone and frowned. He did not like it. He wanted a different**[ stone]**, one that was sharp and"
+        ],
+        [
+          6.686345100402832,
+          " play with their toy automobiles. They had many different kinds and colors of automobil**[es]**. They liked to make them"
+        ],
+        [
+          6.675912380218506,
+          " with Mom. They wanted to buy sunglasses for the summer. There were many sunglass**[es]** on the shelf. Some were"
+        ],
+        [
+          6.664515972137451,
+          ". What kind of balloon do you want?\" her mom asked.⏎⏎Lily thought for a moment. She wanted a**[ balloon]** that was special and fun."
+        ]
+      ]
+    },
+    {
+      "latent": 1697,
+      "group": "random",
+      "freq": 0.0021330316085368395,
+      "promotes": [
+        "'s",
+        "ers",
+        "ic",
+        "er",
+        "selves",
+        "sy",
+        "ger",
+        " day",
+        "een",
+        "ces"
+      ],
+      "suppresses": [
+        "ore",
+        " come",
+        "lc",
+        " rep",
+        "ign",
+        " che",
+        "ope",
+        "olog",
+        " bottom",
+        "outh"
+      ],
+      "top_contexts": [
+        [
+          11.095382690429688,
+          " asked.⏎⏎\"Maybe we can.**[ Let]**'s go and see if his"
+        ],
+        [
+          10.39290714263916,
+          "\"Okay,**[ let]**'s do that. And maybe"
+        ],
+        [
+          10.109175682067871,
+          " the door.⏎⏎\"Can we see what is in the box?\" Tom asked Sue.⏎⏎\"Maybe.**[ Let]**'s go and ask the man"
+        ],
+        [
+          9.960902214050293,
+          " said, \"Can we make a rhythm too?\"⏎⏎Lily nodded. \"Yes, we can.**[ Let]**'s swing on the swings and"
+        ],
+        [
+          9.9009370803833,
+          ". \"We can count something else. How about we count the clouds?\"⏎⏎\"Okay,\" Mia said. \"**[Let]**'s count the clouds.\"⏎"
+        ]
+      ]
+    },
+    {
+      "latent": 1839,
+      "group": "random",
+      "freq": 0.006803067401051521,
+      "promotes": [
+        " off",
+        "ache",
+        " later",
+        "ar",
+        " to",
+        " proudly",
+        "hy",
+        " Mum",
+        "ow",
+        " home"
+      ],
+      "suppresses": [
+        " understand",
+        " fool",
+        " understood",
+        "gn",
+        " seem",
+        " slides",
+        "ards",
+        " knows",
+        " chased",
+        " shiny"
+      ],
+      "top_contexts": [
+        [
+          8.46042537689209,
+          " and then she coloured it a bright pink. She was so proud of her creation and couldn't wait to show**[ it]** to her mom.⏎⏎"
+        ],
+        [
+          8.307519912719727,
+          " Inside the box, he revealed a beautiful jewelry! He was so excited and couldn't wait to show**[ it]** to everybody.⏎⏎"
+        ],
+        [
+          7.9380202293396,
+          " light and bright that Meeka felt like a princess.⏎⏎Meeka couldn't wait to show**[ it]** to her friends. They all"
+        ],
+        [
+          7.845250606536865,
+          " were so modern. Jake saw a beautiful print with a fuzzy puppy on it. He couldn't wait to show**[ it]** to his friends!⏎⏎"
+        ],
+        [
+          7.748982906341553,
+          " and the sky was no longer gloomy. Jack was so proud of the new grill, and couldn't wait to show**[ it]** to his friends. He had"
+        ]
+      ]
+    },
+    {
+      "latent": 1879,
+      "group": "random",
+      "freq": 0.0027649374678730965,
+      "promotes": [
+        " bug",
+        " bite",
+        " bit",
+        "es",
+        "ct",
+        " bugs",
+        " crawled",
+        "sc",
+        " mask",
+        " craw"
+      ],
+      "suppresses": [
+        "gin",
+        "iver",
+        "M",
+        "ered",
+        "mer",
+        " eld",
+        "illa",
+        " clap",
+        " bus",
+        "ack"
+      ],
+      "top_contexts": [
+        [
+          8.330024719238281,
+          "¶ red ball and smile.Tim and Sam were friends who liked to play outside. One day, they saw a big**[ bug]** with many legs and a wide"
+        ],
+        [
+          8.30588150024414,
+          " and Anna screamed and ran away.⏎⏎\"Help! Help!\" Tom and Anna shouted. \"There is a**[ spider]** in Anna's room!\"⏎"
+        ],
+        [
+          8.120430946350098,
+          " and a small boat. They splash the water and laugh. They are happy.⏎⏎But then, Mia sees a**[ bug]** in the water. It is"
+        ],
+        [
+          8.086487770080566,
+          ", it is a dead**[ bug]**. Do you like it?\""
+        ],
+        [
+          8.062224388122559,
+          " she saw a**[ spider]** near the cake, she got"
+        ]
+      ]
+    },
+    {
+      "latent": 2414,
+      "group": "random",
+      "freq": 0.00037463277112692595,
+      "promotes": [
+        " fairy",
+        "ay",
+        " p",
+        " time",
+        " o",
+        " tra",
+        " la",
+        " ne",
+        "cess",
+        "red"
+      ],
+      "suppresses": [
+        "ner",
+        "ets",
+        "gs",
+        "fore",
+        "f",
+        "eorge",
+        "ator",
+        "ensive",
+        "fish",
+        "gging"
+      ],
+      "top_contexts": [
+        [
+          11.100167274475098,
+          " and Squeaky called Whiskers' owner and asked about the pants. The owner said she found them in the la**[und]**ry basket and washed them."
+        ],
+        [
+          11.031022071838379,
+          " she went to bed.⏎⏎One night, her mom was very busy. She had to cook dinner and do la**[und]**ry and talk on the phone"
+        ],
+        [
+          11.000868797302246,
+          " have some cake now. He was selfish and did not care about Grandma. He waited until Mom was busy in the la**[und]**ry room. Then he sn"
+        ],
+        [
+          10.953522682189941,
+          " Lily and her mom searched the whole house. They looked under the bed, in the closet, and even in the la**[und]**ry basket. Finally, Lily"
+        ],
+        [
+          10.951197624206543,
+          " wash your clothes.\"⏎⏎Lily said, \"Okay, Mommy. I will wash them.\" She went to the la**[und]**ry room and put her clothes"
+        ]
+      ]
+    },
+    {
+      "latent": 2595,
+      "group": "random",
+      "freq": 0.007096466608345509,
+      "promotes": [
+        " beach",
+        "wn",
+        " park",
+        " warm",
+        " garden",
+        " street",
+        "ak",
+        " woods",
+        "ards",
+        " Go"
+      ],
+      "suppresses": [
+        "imed",
+        "mm",
+        " bott",
+        "ie",
+        " eyes",
+        " lid",
+        "oon",
+        "ause",
+        "ace",
+        "rag"
+      ],
+      "top_contexts": [
+        [
+          5.027984619140625,
+          " named Lucy. Every day she would go for a walk on**[ the]** trail in the countryside"
+        ],
+        [
+          4.935334205627441,
+          "¶ and enjoyed the show. Amy had so much fun that day.Once, a young girl was taking a walk on**[ the]** beach with her mom. She"
+        ],
+        [
+          4.860776901245117,
+          "ella. Stella was very kind and always wanted to help her friends. One day, she went for a walk on**[ the]** beach, and she noticed a"
+        ],
+        [
+          4.850937843322754,
+          "¶usions and don't be too eager to try new things without thinking.One day, a boy was walking on**[ the]** beach. He saw a large"
+        ],
+        [
+          4.813845157623291,
+          "¶ bumpy road, knowing it had done its job just right.Tommy was a young boy who loved playing outside on**[ the]** playground. One day he decided"
+        ]
+      ]
+    },
+    {
+      "latent": 2954,
+      "group": "random",
+      "freq": 0.0011861707316711545,
+      "promotes": [
+        " perfect",
+        " fall",
+        " chance",
+        " fast",
+        "als",
+        " really",
+        " faster",
+        " wonderful",
+        " become",
+        " hoped"
+      ],
+      "suppresses": [
+        "am",
+        "lc",
+        " creatures",
+        "ide",
+        " pet",
+        "ur",
+        " mind",
+        "iff",
+        "heart",
+        " shook"
+      ],
+      "top_contexts": [
+        [
+          8.437849998474121,
+          ". \"Let's go to the slide. Come on!\"⏎⏎Lila and Ben run to the slide. They slide**[ down]** and laugh. They have"
+        ],
+        [
+          8.236763000488281,
+          "⏎⏎They look at each other and smile. They are happy and safe. They go back to the slide and slide**[ down]** again. But this time,"
+        ],
+        [
+          8.201192855834961,
+          " the slide. It's more fun and soft.\"⏎⏎They left the statue and ran to the slide. They slid**[ down]** and laughed again. They liked"
+        ],
+        [
+          8.172157287597656,
+          " with you. Just be careful and have fun.\"⏎⏎Tommy and Buddy went on the slide. They slid**[ down]** fast. They laughed and smiled"
+        ],
+        [
+          8.12380313873291,
+          " try it?\" he asks.⏎⏎Ben and Lily nod. They run to the slide and climb up. They slide**[ down]** one by one. They laugh"
+        ]
+      ]
+    },
+    {
+      "latent": 3079,
+      "group": "random",
+      "freq": 0.0010085345711559057,
+      "promotes": [
+        "ches",
+        "s",
+        " cat",
+        "c",
+        "ty",
+        " Spot",
+        "'s",
+        "t",
+        "arian",
+        " me"
+      ],
+      "suppresses": [
+        "ub",
+        "aut",
+        " save",
+        " bees",
+        "ase",
+        " press",
+        "ide",
+        "ix",
+        " late",
+        "hip"
+      ],
+      "top_contexts": [
+        [
+          9.69487476348877,
+          "¶ park them.⏎⏎They laughed and had fun.⏎⏎They were friends again.Mark was a fat**[ cat]** who liked to sleep all day"
+        ],
+        [
+          9.442705154418945,
+          "¶ broke. The people were sad, and the famous tower was gone forever.Once upon a time, there was a**[ cat]** named Tom. Tom was a"
+        ],
+        [
+          9.405336380004883,
+          "¶ when we help others, we make new friends and spread love with hugs.One day, a hungry**[ cat]** named Tom went to a little"
+        ],
+        [
+          9.392858505249023,
+          "¶it will not fill up with water. They hope they will get out of the pit.Tom was a fat**[ cat]** who liked to sleep all day"
+        ],
+        [
+          9.3788480758667,
+          "¶ Timmy had a brilliant time together. They went home, happy and tired.Once upon a time, there was a**[ cat]** called Charlie. Charlie"
+        ]
+      ]
+    },
+    {
+      "latent": 3120,
+      "group": "random",
+      "freq": 0.0005618493305519223,
+      "promotes": [
+        "where",
+        ".",
+        " that",
+        " than",
+        " who",
+        ":",
+        " -",
+        " for",
+        ".\"",
+        " happen"
+      ],
+      "suppresses": [
+        "ster",
+        "ges",
+        " heart",
+        "ers",
+        " er",
+        "fish",
+        " whole",
+        "cles",
+        "ase",
+        " sniff"
+      ],
+      "top_contexts": [
+        [
+          13.163887023925781,
+          "⏎He quickly put it back in the grass and decided to go find something**[ else]** to eat. He went to"
+        ],
+        [
+          13.106289863586426,
+          " he went to find something**[ else]**. He got his teddy bear"
+        ],
+        [
+          13.009428024291992,
+          " back to the garden. They decided to play something**[ else]**. They did not want to"
+        ],
+        [
+          12.946521759033203,
+          " so Mama had to take his hand and said, \"That motor is disgusting. Let's go find something**[ else]** to play with.\"⏎⏎"
+        ],
+        [
+          12.934070587158203,
+          " old and can't be fixed. Let's ignore it and find something**[ else]** to play with,\" grandma said"
+        ]
+      ]
+    },
+    {
+      "latent": 3323,
+      "group": "random",
+      "freq": 0.001245648949407041,
+      "promotes": [
+        " why",
+        "?",
+        " notice",
+        "board",
+        "ren",
+        "ity",
+        " how",
+        "ace",
+        "0",
+        " few"
+      ],
+      "suppresses": [
+        " cloud",
+        " sky",
+        " teacher",
+        " wind",
+        " grown",
+        "um",
+        " low",
+        " pond",
+        "ara",
+        "kin"
+      ],
+      "top_contexts": [
+        [
+          6.7116522789001465,
+          " a bump and fell**[ off]** the slide. Ouch!"
+        ],
+        [
+          6.495833873748779,
+          " giggle as they play.⏎⏎But then, Lily's blue car hits Ben's red car and they both fall**[ off]** the table. They land on"
+        ],
+        [
+          6.424739837646484,
+          " to stop his bike. But he was going too fast and could not escape. He crashed into Sam and also fell**[ off]** his bike. He hit his"
+        ],
+        [
+          6.373570919036865,
+          " rock on the path. The cart tipped over and Sara fell**[ off]**. She landed on the ground"
+        ],
+        [
+          6.230386257171631,
+          ".⏎⏎But then, Ben's car hit Lily's doll and made a loud sound. The doll's head fell**[ off]** and rolled away.⏎⏎"
+        ]
+      ]
+    },
+    {
+      "latent": 3326,
+      "group": "random",
+      "freq": 0.0025236315559595823,
+      "promotes": [
+        " late",
+        " bet",
+        "leep",
+        " slowly",
+        " far",
+        " going",
+        "hip",
+        " high",
+        " towards",
+        " before"
+      ],
+      "suppresses": [
+        " welcome",
+        "ather",
+        "ject",
+        "other",
+        "as",
+        " support",
+        "ous",
+        " us",
+        " aw",
+        " lot"
+      ],
+      "top_contexts": [
+        [
+          6.718224048614502,
+          " they are sitting on the bull's back. They hold**[ on]** to his horns and say"
+        ],
+        [
+          6.6592254638671875,
+          " her mom.⏎⏎\"OK, but be careful,\" her mom said. \"Don't go too high and hold**[ on]** tight.\"⏎⏎Lily and"
+        ],
+        [
+          6.643847465515137,
+          ". Then they pushed the mattress to the edge of the bed. They climbed on the mattress and held**[ on]** to the sides."
+        ],
+        [
+          6.6422905921936035,
+          "inking in the quicksand. He grabbed a long stick and threw it to them. He told them to hold**[ on]** and not to move.⏎"
+        ],
+        [
+          6.533871173858643,
+          " we fall?\" Tom says, \"Don't be a baby. It's easy. Just pedal fast and hold**[ on]** tight.\"⏎⏎They go"
+        ]
+      ]
+    },
+    {
+      "latent": 3396,
+      "group": "random",
+      "freq": 0.0015131011605262756,
+      "promotes": [
+        "ider",
+        "hes",
+        "ief",
+        " ne",
+        "ang",
+        "ild",
+        "ide",
+        " t",
+        "ap",
+        "vous"
+      ],
+      "suppresses": [
+        " invited",
+        " himself",
+        "ory",
+        " ch",
+        " mist",
+        "my",
+        " miss",
+        " con",
+        " sorry",
+        " joined"
+      ],
+      "top_contexts": [
+        [
+          9.760448455810547,
+          ". They started to fight over it. They pulled**[ and]** pushed and shouted. They broke"
+        ],
+        [
+          9.707232475280762,
+          " to fight over the remote. They pulled**[ and]** pushed and shouted.⏎⏎"
+        ],
+        [
+          9.509947776794434,
+          " holds the plane tight. They pull**[ and]** tug. They have a"
+        ],
+        [
+          9.508428573608398,
+          ", they fight over a red car. Tim says it is his car. Sam says it is his car. They pull**[ and]** push and yell.⏎⏎"
+        ],
+        [
+          9.453662872314453,
+          " the pink car, but Ben wants it too. Ben wants the blue doll, but Sara wants it too. They pull**[ and]** tug at the toys."
+        ]
+      ]
+    },
+    {
+      "latent": 3426,
+      "group": "random",
+      "freq": 0.004434917587786913,
+      "promotes": [
+        " tight",
+        " tightly",
+        " goodbye",
+        " close",
+        "sely",
+        " good",
+        " back",
+        " high",
+        " no",
+        " hard"
+      ],
+      "suppresses": [
+        " hunt",
+        "ance",
+        " alone",
+        " why",
+        "row",
+        "erg",
+        " course",
+        "av",
+        "ment",
+        " quest"
+      ],
+      "top_contexts": [
+        [
+          8.973787307739258,
+          " didn't need to worry anymore and she hugged**[ him]** tight. The baby smiled and"
+        ],
+        [
+          8.921823501586914,
+          " owner picked him up and hugged**[ him]**. He said, \"Don"
+        ],
+        [
+          8.700952529907227,
+          " little sister found the toy in her room. It was hidden under her pillow! Timmy was so happy and he hugged his**[ sister]**. He didn't suff"
+        ],
+        [
+          8.633805274963379,
+          " terrible. I didn't mean to make mummy mad. I promised I wouldn't do it again. Mummy smiled and hugged**[ me]** tight. I felt much better"
+        ],
+        [
+          8.612603187561035,
+          " noises and moves things around. He was sad, but his mommy hugged**[ him]** and told him that it was"
+        ]
+      ]
+    },
+    {
+      "latent": 3710,
+      "group": "random",
+      "freq": 0.0018959172302857041,
+      "promotes": [
+        "ise",
+        "ott",
+        "ises",
+        "ised",
+        "is",
+        " h",
+        "ize",
+        " flower",
+        "iss",
+        "omed"
+      ],
+      "suppresses": [
+        "ider",
+        "er",
+        " bra",
+        "ark",
+        "cket",
+        "Em",
+        " pare",
+        "ers",
+        "igg",
+        "ment"
+      ],
+      "top_contexts": [
+        [
+          5.729117393493652,
+          "leeding and br**[u]**ised. She hugged him and"
+        ],
+        [
+          5.651813983917236,
+          " other and feel guilty. They do not want to li**[e]**, but they do not want"
+        ],
+        [
+          5.644707679748535,
+          " head. She did not want to play or eat. She only wanted to li**[e]** in her bed and cuddle"
+        ],
+        [
+          5.595708847045898,
+          " a sign that says \"Do not li**[e]** on the floor\". They do"
+        ],
+        [
+          5.5736403465271,
+          " and we love rice.\" Mama and papa said, \"We are proud of you, but you should not li**[e]** again. Lying is bad"
+        ]
+      ]
+    },
+    {
+      "latent": 3868,
+      "group": "random",
+      "freq": 0.009212533012032509,
+      "promotes": [
+        " bre",
+        " hurt",
+        " spoil",
+        " break",
+        "ake",
+        " pick",
+        " late",
+        "ful",
+        " mess",
+        "€™"
+      ],
+      "suppresses": [
+        " understand",
+        " understood",
+        "ience",
+        " know",
+        " arms",
+        " incred",
+        "cu",
+        " days",
+        " anyway",
+        " import"
+      ],
+      "top_contexts": [
+        [
+          4.8943867683410645,
+          "! Give it back!\" Kitty felt very guilty and said, \"I'm sorry, Max. I didn't know it**[ was]** yours.\" Kitty gave the toy"
+        ],
+        [
+          4.85359001159668,
+          " bad for taking the squirrel's apple. \"We're sorry,\" said Binky. \"We didn't know it**[ was]** yours. Here, you can"
+        ],
+        [
+          4.617435932159424,
+          ". He felt sorry for her. He said, \"OK, OK, I'm sorry. I didn't know it**[ was]** yours. Here, you can"
+        ],
+        [
+          4.561012268066406,
+          " He saw the broken stone and felt sorry. He said, \"I'm sorry, Anna. I didn't know it**[ was]** your treasure. I was just"
+        ],
+        [
+          4.5252814292907715,
+          " at them. It had a pretty tail and big eyes.⏎⏎\"Sorry, squirrel, we didn't know it**[ was]**"
+        ]
+      ]
+    },
+    {
+      "latent": 3887,
+      "group": "random",
+      "freq": 0.0007973670144565403,
+      "promotes": [
+        " looking",
+        "ect",
+        " talking",
+        "!",
+        " see",
+        " hear",
+        " s",
+        ".",
+        " of",
+        " at"
+      ],
+      "suppresses": [
+        "erly",
+        "ature",
+        " Mummy",
+        "my",
+        "where",
+        "app",
+        "ember",
+        " seed",
+        " rel",
+        " mel"
+      ],
+      "top_contexts": [
+        [
+          7.07129430770874,
+          ". ⏎⏎They had a wonderful**[ time]**, and when it was time"
+        ],
+        [
+          6.765258312225342,
+          " had a wonderful**[ time]** and was not anxious any longer"
+        ],
+        [
+          6.723869323730469,
+          " cookies with his friends and everyone had a great**[ time]**. They all agreed that Ben"
+        ],
+        [
+          6.67244291305542,
+          " climbed up the branch and invited her copper friend to join her. They had an amazing**[ time]** playing, swinging and having fun"
+        ],
+        [
+          6.6500678062438965,
+          "en was very happy for George too.⏎⏎The two friends had a wonderful**[ time]** racing each other. They"
+        ]
+      ]
+    },
+    {
+      "latent": 3969,
+      "group": "random",
+      "freq": 0.0006756163784302771,
+      "promotes": [
+        " noises",
+        " man",
+        "out",
+        "ly",
+        " object",
+        " looking",
+        " noise",
+        " langu",
+        "gg",
+        "ine"
+      ],
+      "suppresses": [
+        "oop",
+        "H",
+        " bananas",
+        " env",
+        "ons",
+        "ter",
+        " monkeys",
+        "ong",
+        "iff",
+        " whole"
+      ],
+      "top_contexts": [
+        [
+          9.814506530761719,
+          " slow turtle who loved to explore his home pond. One day, he was traveling along the side and saw something**[ strange]** bouncing near the shore."
+        ],
+        [
+          9.672659873962402,
+          "¶ grass with his mug, happy and safe.Peter and his mom were walking down the street when they heard a**[ strange]** sound. It was a goat"
+        ],
+        [
+          9.613893508911133,
+          " park when he saw something**[ strange]**. It was a big,"
+        ],
+        [
+          9.551589965820312,
+          " the forest. Suddenly, Dash saw a**[ strange]** light in the sky. He"
+        ],
+        [
+          9.549519538879395,
+          "¶ she had a chance to play with her new friend.Mia was walking through the empty woods, when she heard a**[ strange]** sound. She stopped and looked"
+        ]
+      ]
+    },
+    {
+      "latent": 4109,
+      "group": "random",
+      "freq": 0.0016671856865286827,
+      "promotes": [
+        " dishes",
+        " hands",
+        "ient",
+        " first",
+        " goodbye",
+        " taxi",
+        " brush",
+        " care",
+        " seek",
+        "se"
+      ],
+      "suppresses": [
+        " saying",
+        " nowhere",
+        "way",
+        " anywhere",
+        " nod",
+        " sm",
+        " exc",
+        " two",
+        " going",
+        " waving"
+      ],
+      "top_contexts": [
+        [
+          5.694998741149902,
+          " him a bath to wash**[ off]** all the dirt from the park"
+        ],
+        [
+          5.159607410430908,
+          " loved to play in the mud and get his hands all messy. One day, he went inside his house to wash his**[ hands]** in the sink.⏎⏎"
+        ],
+        [
+          5.045285701751709,
+          " told her to wash her**[ hands]** and change her shirt. Lily"
+        ],
+        [
+          5.031870365142822,
+          "⏎⏎\"Time to eat, kids! Come and wash your**[ hands]**!\" Mom said from the kitchen"
+        ],
+        [
+          5.026103496551514,
+          " dad said. \"We will have a nice dinner and then you can play some more. But you need to wash your**[ hands]** and face and change your clothes"
+        ]
+      ]
+    },
+    {
+      "latent": 4463,
+      "group": "random",
+      "freq": 0.0021817318629473448,
+      "promotes": [
+        "sed",
+        " before",
+        "ame",
+        " now",
+        " Now",
+        " shapes",
+        " looked",
+        "ye",
+        " dirty",
+        " mess"
+      ],
+      "suppresses": [
+        " low",
+        "app",
+        " distance",
+        " cont",
+        " con",
+        " af",
+        " sometimes",
+        "oph",
+        " sleep",
+        " nothing"
+      ],
+      "top_contexts": [
+        [
+          7.8734259605407715,
+          "! Every**[ day]** he would jump around the garden"
+        ],
+        [
+          7.863402843475342,
+          " was a navy that was going for a long journey. On the navy, there was a furry bear. Every**[ day]**, the furry bear would talk"
+        ],
+        [
+          7.809981822967529,
+          "¶.Once upon a time there was an enormous castle. Inside the castle was a big pile of heavy things. Every**[ day]** it seemed to get bigger and"
+        ],
+        [
+          7.765942096710205,
+          " he loved to play. Every**[ day]**, Spot liked to go to"
+        ],
+        [
+          7.754720687866211,
+          "¶t want to stop kicking ever!Once upon a time, there was an enormous tree in the woods. Every**[ day]**, a little girl named Sarah"
+        ]
+      ]
+    },
+    {
+      "latent": 4474,
+      "group": "random",
+      "freq": 0.001726264599710703,
+      "promotes": [
+        " tw",
+        "ir",
+        " br",
+        "ine",
+        "ination",
+        "s",
+        "ining",
+        "sh",
+        " wa",
+        "ines"
+      ],
+      "suppresses": [
+        "ter",
+        " sudden",
+        "ount",
+        "ushed",
+        "ature",
+        "ased",
+        "th",
+        " voice",
+        "aid",
+        "ting"
+      ],
+      "top_contexts": [
+        [
+          9.357242584228516,
+          "The day was perfect - the sun shone in the sky and it was warm outside. Maria enjoyed playing in the park,**[ adm]**iring all the charming flowers"
+        ],
+        [
+          9.34925651550293,
+          " and began to**[ adm]**ire her reflection"
+        ],
+        [
+          9.312044143676758,
+          " around he stopped to**[ adm]**ire its beauty. The spark"
+        ],
+        [
+          9.296806335449219,
+          " loved to play in her backyard. She could see a big olive tree there. Every day she would go and**[ adm]**ire it.⏎⏎One"
+        ],
+        [
+          9.235883712768555,
+          "¶ lesson. She decided to be a good cat and stay inside the house.Lily was a little girl who liked to**[ adm]**ire the flowers in the garden"
+        ]
+      ]
+    },
+    {
+      "latent": 4689,
+      "group": "random",
+      "freq": 0.008064882829785347,
+      "promotes": [
+        " wondered",
+        "ous",
+        "iest",
+        " wonder",
+        " decide",
+        "bbles",
+        " Maybe",
+        "eak",
+        "us",
+        "elt"
+      ],
+      "suppresses": [
+        " team",
+        "bbit",
+        "illy",
+        " umbrella",
+        "ory",
+        " above",
+        " for",
+        " disturb",
+        " safely",
+        " hands"
+      ],
+      "top_contexts": [
+        [
+          6.529368877410889,
+          "¶ things.Once upon a time, a little crab named Timmy was walking on the beach. He saw a shiny shell**[ and]** wanted to play with it."
+        ],
+        [
+          6.236324310302734,
+          " named Spot was playing in his yard. Spot was bored. He wanted to do something fun. Spot saw a big tree**[ and]** thought it would be fun to"
+        ],
+        [
+          6.218350410461426,
+          " was a little girl named Lily. She loved to play outside in the park. One day, she saw a big slide**[ and]** wanted to slide down it."
+        ],
+        [
+          6.205259323120117,
+          " girl named Lily. She went to the store with her mom to buy some candy. Lily saw a big jar of candy**[ and]** it looked delicious. She asked"
+        ],
+        [
+          6.142506122589111,
+          " was a little girl named Lily. She loved to play outside in the park. One day, she saw a big slide**[ and]** wanted to try it. She"
+        ]
+      ]
+    },
+    {
+      "latent": 4971,
+      "group": "random",
+      "freq": 0.022023096680641174,
+      "promotes": [
+        " race",
+        " team",
+        " prize",
+        " competit",
+        " won",
+        " win",
+        " medal",
+        " competitive",
+        " game",
+        " raced"
+      ],
+      "suppresses": [
+        "Grandma",
+        " Grandma",
+        " shampoo",
+        "Mommy",
+        " blanket",
+        " bedroom",
+        " pillow",
+        " soap",
+        " smell",
+        " Grandpa"
+      ],
+      "top_contexts": [
+        [
+          7.615274429321289,
+          " clever rabbit. He was always looking for new adventures. One day he heard about a special contest. Whoever**[ won]** the contest would get a"
+        ],
+        [
+          7.091125965118408,
+          " out.⏎⏎\"Let's race to the gate!\" Tom says. \"The first one to touch the gate w**[ins]**!\"⏎⏎\"OK!\""
+        ],
+        [
+          7.025155544281006,
+          " decided to have a race to see who was faster.⏎⏎The rabbit said, \"I am fast. I will**[ win]**.\" The turtle said, \""
+        ],
+        [
+          6.958432674407959,
+          " a game and asked her friends to join in. She said, \"Let us have a race! The one who w**[ins]** will get a lovely veil"
+        ],
+        [
+          6.90839958190918,
+          ". They ate popcorn and drank juice. They smiled and laughed.⏎⏎Then the game was over. The red team**[ won]**. Ben was happy and Lily"
+        ]
+      ]
+    },
+    {
+      "latent": 4996,
+      "group": "random",
+      "freq": 0.0013484384398907423,
+      "promotes": [
+        "ore",
+        "cut",
+        "en",
+        "un",
+        " axe",
+        "ored",
+        "or",
+        "ure",
+        "ming",
+        "j"
+      ],
+      "suppresses": [
+        "thday",
+        " Paul",
+        "head",
+        " pup",
+        " dolp",
+        "ts",
+        " pop",
+        "hip",
+        " seek",
+        " clown"
+      ],
+      "top_contexts": [
+        [
+          7.548099517822266,
+          "¶ the special cloth her mommy had made for her. She was no longer fearful!Garry was walking in the**[ wood]** one evening. It was"
+        ],
+        [
+          7.533721923828125,
+          "¶ \"Okay\". Then he ran back to his house and left the copper alone.JoJo was walking through the**[ wood]**. He could feel the sun"
+        ],
+        [
+          7.456492900848389,
+          " a pile of**[ wood]** in the corner. So he"
+        ],
+        [
+          7.394711494445801,
+          "¶ had been when faced with danger.Once upon a time, there was an old house. It was made of**[ wood]**, and it was very old"
+        ],
+        [
+          7.36016845703125,
+          " wanted to help him. She said yes.⏎⏎Together they found things they could use to build. They found**[ wood]**, stones and plastic"
+        ]
+      ]
+    },
+    {
+      "latent": 5191,
+      "group": "random",
+      "freq": 0.015293478965759277,
+      "promotes": [
+        " years",
+        " Today",
+        " today",
+        "llo",
+        " three",
+        "ond",
+        " dreams",
+        " curi",
+        "erly",
+        " day"
+      ],
+      "suppresses": [
+        "arth",
+        " Jerry",
+        "thy",
+        " sl",
+        "nts",
+        "ment",
+        " wrap",
+        "ray",
+        "emo",
+        "rag"
+      ],
+      "top_contexts": [
+        [
+          4.393468379974365,
+          " a time, there was a charming little girl named Audrey. She was always curious, and**[ one]** day she discovered a real myster"
+        ],
+        [
+          4.046137809753418,
+          "¶ love to everyone you meet!\"Once upon a time there was a girl called Daisy. Daisy loved to play outside and**[ one]** day she found a basket."
+        ],
+        [
+          3.8624558448791504,
+          ". Jane was three years old, and she was the happiest girl in the world. She loved to play, and**[ one]** of her favourite games was to"
+        ],
+        [
+          3.8515963554382324,
+          "¶ to do our best in everything we do!Sam was 3 and he was very curious. He loved exploring, and**[ one]** day he went to a park"
+        ],
+        [
+          3.815858840942383,
+          "¶ best of friends!Once upon a time there was a little boy called Pete. He liked to play outside, and**[ one]** day he found a soft patch"
+        ]
+      ]
+    },
+    {
+      "latent": 5192,
+      "group": "random",
+      "freq": 0.0008310979465022683,
+      "promotes": [
+        " well",
+        "k",
+        " peace",
+        "iness",
+        " dreaming",
+        " like",
+        " on",
+        " with",
+        " under",
+        " forever"
+      ],
+      "suppresses": [
+        "uring",
+        "At",
+        "imp",
+        "ached",
+        "pes",
+        "pe",
+        "n",
+        "iff",
+        " At",
+        "cream"
+      ],
+      "top_contexts": [
+        [
+          11.797544479370117,
+          " eyes and fell**[ asleep]**. They did not resist."
+        ],
+        [
+          11.430671691894531,
+          " his eyes and fell**[ asleep]**.⏎⏎When he woke"
+        ],
+        [
+          11.163054466247559,
+          " and fell**[ asleep]**.Tim and Mia are"
+        ],
+        [
+          10.958431243896484,
+          ", and soon fell**[ asleep]**.⏎⏎The nurse che"
+        ],
+        [
+          10.83818244934082,
+          " to bed and fell**[ asleep]**, knowing the storm was over"
+        ]
+      ]
+    },
+    {
+      "latent": 5254,
+      "group": "random",
+      "freq": 0.0019064955413341522,
+      "promotes": [
+        "um",
+        "ipped",
+        " differe",
+        "oop",
+        " at",
+        "ade",
+        "ze",
+        "mer",
+        "ister",
+        "de"
+      ],
+      "suppresses": [
+        " rep",
+        " last",
+        " ar",
+        "l",
+        "To",
+        " easy",
+        "ife",
+        " Whiskers",
+        " paw",
+        "ual"
+      ],
+      "top_contexts": [
+        [
+          7.4935688972473145,
+          " day, Timmy's mom gave him a sheet of paper to draw on. Timmy loved to draw.⏎⏎Timmy's**[ friend]**, Sammy, came over to"
+        ],
+        [
+          7.443384647369385,
+          " a little girl named Lily. She loved to bake cakes with her mom in the kitchen. One day, Lily's**[ friend]** Timmy came over to play."
+        ],
+        [
+          7.403203964233398,
+          " that he owned. One day, Timmy went to the park to play basketball with his friends.⏎⏎Timmy's**[ friend]**, Johnny, saw his gray"
+        ],
+        [
+          7.3067827224731445,
+          " upon a time, there was a little girl named Lily who loved to play with her dolls. One day, Lily's**[ friend]** Emma came over to play."
+        ],
+        [
+          7.295466423034668,
+          " to carry to class. Lily tried to pick it up, but it was too heavy for her.⏎⏎Lily's**[ friend]**, Timmy, saw her str"
+        ]
+      ]
+    },
+    {
+      "latent": 5296,
+      "group": "random",
+      "freq": 0.001677165157161653,
+      "promotes": [
+        " to",
+        " he",
+        " they",
+        " either",
+        " she",
+        " right",
+        " new",
+        " first",
+        " which",
+        " across"
+      ],
+      "suppresses": [
+        "aged",
+        "vered",
+        "nt",
+        " cannot",
+        " No",
+        "gn",
+        "ht",
+        "ble",
+        "b",
+        "right"
+      ],
+      "top_contexts": [
+        [
+          7.201396465301514,
+          " there was a little girl named Lily. She loved to go on adventures with her mommy and daddy. One day, they**[ decided]** to go on a hike"
+        ],
+        [
+          7.199247360229492,
+          " there was a little girl named Lily. She loved to go on adventures with her mommy and daddy. One day, they**[ decided]** to go to the train station"
+        ],
+        [
+          7.19913911819458,
+          " a time, there was a little girl named Lily. She loved going on adventures with her family. One day, they**[ decided]** to go on a picnic in"
+        ],
+        [
+          7.14533805847168,
+          " there was a little girl named Lily. She loved to bake with her mom. One day, they**[ decided]** to make cookies. ⏎⏎"
+        ],
+        [
+          7.077164649963379,
+          " there was a little girl named Lily. She loved to play outside with her friends. One day, they**[ decided]** to play a game of hide"
+        ]
+      ]
+    },
+    {
+      "latent": 5581,
+      "group": "random",
+      "freq": 0.0024080683942884207,
+      "promotes": [
+        "y",
+        " from",
+        "ful",
+        "ing",
+        " here",
+        "fe",
+        " whenever",
+        "dom",
+        "ap",
+        "rew"
+      ],
+      "suppresses": [
+        "ist",
+        " wind",
+        " might",
+        " puzz",
+        "ones",
+        "read",
+        " had",
+        "ict",
+        " ask",
+        " held"
+      ],
+      "top_contexts": [
+        [
+          9.64936351776123,
+          " was. The two of them soon became the best of friends and spent the rest of the day exploring together. ⏎⏎**[And]**y was so thankful to have"
+        ],
+        [
+          9.595781326293945,
+          " was so happy and thanked Wonder for his help. They played together all day and had a lot of fun.**[ And]** that is how Wonder"
+        ],
+        [
+          9.375509262084961,
+          " thanked the turtle for coming and the turtle thanked the squirrel for sharing the acorn. They were both very grateful. ⏎⏎**[And]** that's the story of how"
+        ],
+        [
+          9.24722957611084,
+          " dinner together, played games, and went on many adventures. They were so happy and had so much fun.⏎⏎**[And]** each night, the little girl"
+        ],
+        [
+          9.227822303771973,
+          " came to the park to play with Daisy. Daisy was so happy that she hugged the fairy and thanked her.⏎⏎**[And]** they all lived happily ever after"
+        ]
+      ]
+    },
+    {
+      "latent": 5725,
+      "group": "random",
+      "freq": 0.00031475539435632527,
+      "promotes": [
+        "s",
+        "ang",
+        "ion",
+        "ed",
+        "ater",
+        "se",
+        "ions",
+        "llow",
+        "d",
+        " forth"
+      ],
+      "suppresses": [
+        " je",
+        "hip",
+        " pee",
+        "ze",
+        " pop",
+        " yoga",
+        "ish",
+        " true",
+        " deaf",
+        " Sara"
+      ],
+      "top_contexts": [
+        [
+          7.678711414337158,
+          " Ben, we can**[ load]** our trucks with sand!\" Sam"
+        ],
+        [
+          7.07926607131958,
+          ", the dove had to**[ load]** its belly with food from"
+        ],
+        [
+          7.044998645782471,
+          "¶ on her face, and a wonderfulOnce there was a farmer who had a big truck. Every day, he would**[ load]** oats into his truck and"
+        ],
+        [
+          7.005842685699463,
+          " to the store. Emily was eager to see the new furniture. ⏎⏎\"Mommy, can I help**[ load]** the furniture?\""
+        ],
+        [
+          6.994397163391113,
+          " and her family**[ load]**ed the car and drove away"
+        ]
+      ]
+    },
+    {
+      "latent": 5940,
+      "group": "random",
+      "freq": 0.0019162754761055112,
+      "promotes": [
+        "cess",
+        "m",
+        "arian",
+        "is",
+        "ine",
+        "c",
+        "nts",
+        "u",
+        "ors",
+        "us"
+      ],
+      "suppresses": [
+        "ward",
+        " goodbye",
+        " heart",
+        "wards",
+        " ahead",
+        " pack",
+        "K",
+        " morning",
+        "shine",
+        " ce"
+      ],
+      "top_contexts": [
+        [
+          6.456218719482422,
+          " scared and ran away. ⏎⏎Lily felt sad and wanted to find the bunny again. She followed its footpr**[in]**ts, but they were hard"
+        ],
+        [
+          6.269273281097412,
+          " to swing and slide and run. They saw a big pole with a shiny ball on top. It was a Chr**[ist]**mas pole. They wanted"
+        ],
+        [
+          6.194818496704102,
+          " heard a familiar voice. It was their mom, calling their names. She had followed their footpr**[in]**ts and found them. She"
+        ],
+        [
+          6.036612510681152,
+          "¶ friends again. They played in the park until it was time to go home.It was the night before Chr**[ist]**mas and Santa"
+        ],
+        [
+          6.033806324005127,
+          " forest animals were overjoyed! ⏎From that day onward, the bunny was known as the Pr**[in]**ting King of the forest"
+        ]
+      ]
+    },
+    {
+      "latent": 1646,
+      "group": "frequent",
+      "freq": 0.5479156970977783,
+      "promotes": [
+        " the",
+        ",",
+        " and",
+        ".",
+        " in",
+        " re",
+        " a",
+        " to",
+        " d",
+        " g"
+      ],
+      "suppresses": [
+        "�",
+        "�",
+        "�",
+        "�",
+        "\u001f",
+        "�",
+        "\u0011",
+        "�",
+        "iform",
+        "\u0003"
+      ],
+      "top_contexts": [
+        [
+          50.25869369506836,
+          "omeday.**[]**Sam and Mia are playing on"
+        ],
+        [
+          49.56863021850586,
+          " finally belongs.**[]**Mia was very happy. She"
+        ],
+        [
+          49.54789352416992,
+          " alone.**[]**Once upon a time there was"
+        ],
+        [
+          49.48904800415039,
+          " time.**[]**Once upon a time there was"
+        ],
+        [
+          49.25473403930664,
+          " the next place.**[]**Once upon a time, there"
+        ]
+      ]
+    },
+    {
+      "latent": 5852,
+      "group": "frequent",
+      "freq": 0.3932230770587921,
+      "promotes": [
+        "irst",
+        " today",
+        "cept",
+        "wn",
+        " One",
+        "xt",
+        "airs",
+        "ore",
+        "omet",
+        "anut"
+      ],
+      "suppresses": [
+        "From",
+        " understood",
+        "Finally",
+        " compass",
+        "maz",
+        " rel",
+        " hon",
+        "See",
+        " mir",
+        " fore"
+      ],
+      "top_contexts": [
+        [
+          10.679577827453613,
+          " sharing the tasty bone together.**[]**Once upon a time, there"
+        ],
+        [
+          10.582796096801758,
+          " And again. And again.**[]**Anna and Ben were playing hide"
+        ],
+        [
+          10.556446075439453,
+          " more adventures together.**[]**Once upon a time, there"
+        ],
+        [
+          10.53624153137207,
+          " finally belongs.**[]**Mia was very happy. She"
+        ],
+        [
+          10.513357162475586,
+          " have fun with their blocks. They make a new tower. A better tower.**[]**Lily and Ben were playing with"
+        ]
+      ]
+    },
+    {
+      "latent": 4894,
+      "group": "frequent",
+      "freq": 0.35065966844558716,
+      "promotes": [
+        " Sara",
+        " Ben",
+        " Lila",
+        "Lily",
+        "Sara",
+        "Lila",
+        "Ben",
+        " Lily",
+        " Anna",
+        " twins"
+      ],
+      "suppresses": [
+        " â",
+        " lots",
+        " favourite",
+        " -",
+        " colourful",
+        " wasn",
+        "â",
+        " wouldn",
+        " hadn",
+        " onto"
+      ],
+      "top_contexts": [
+        [
+          6.371501445770264,
+          " her new friend. She saved Lily and made a friend. She was a good girl.**[]**Lily liked to watch TV after"
+        ],
+        [
+          6.255649089813232,
+          " the necklace. She wished she never went to the mall. She guessed it was the worst day ever.**[]**Mia and Leo are twins."
+        ],
+        [
+          6.249770641326904,
+          " she had never seen the fish. She wished she had never seen the shark. She wished she had never seen anything.**[]**Anna was a chubby girl who"
+        ],
+        [
+          6.239012241363525,
+          " next to her and kept her warm. He was happy. He had helped his friend. He was a loyal dog.**[]**Anna liked to knit with"
+        ],
+        [
+          6.166594982147217,
+          "'t wait to show him to her dad and her brother. She stepped happily with her mom. She loved the market.**[]**Anna was a patient in the"
+        ]
+      ]
+    },
+    {
+      "latent": 2342,
+      "group": "frequent",
+      "freq": 0.28271380066871643,
+      "promotes": [
+        " Timmy",
+        "Lily",
+        " Lily",
+        " birdie",
+        " accidentally",
+        " Tweety",
+        " Nemo",
+        "emo",
+        " Ducky",
+        "iskers"
+      ],
+      "suppresses": [
+        " colourful",
+        " favourite",
+        " realised",
+        "our",
+        "ten",
+        "'d",
+        ";",
+        " mum",
+        "?\".",
+        "\"."
+      ],
+      "top_contexts": [
+        [
+          11.797524452209473,
+          " that day on, Lily wore her red necklace every day and never forgot the fun adventure she had with her map.**[]**Once upon a time, there"
+        ],
+        [
+          11.797123908996582,
+          "'ll be more careful next time.\" Lily forgave him and they both enjoyed the cookie together.**[]**Once upon a time, there"
+        ],
+        [
+          11.676007270812988,
+          " bright tonight.\" Timmy smiled and went to sleep, dreaming of all the animals he saw on his safari.**[]**Once upon a time, there"
+        ],
+        [
+          11.647994995117188,
+          " day on, Lily always made sure to be careful and aware of her surroundings while she climbed her trees.**[]**Once upon a time, there"
+        ],
+        [
+          11.622411727905273,
+          " learned something new. She dreamed about stirring soup and being kind to everyone in her nation. The end.**[]**Once upon a time, there"
+        ]
+      ]
+    },
+    {
+      "latent": 5400,
+      "group": "frequent",
+      "freq": 0.2755087614059448,
+      "promotes": [
+        "�",
+        "�",
+        "\u0011",
+        "\u001f",
+        "�",
+        "�",
+        "�",
+        "�",
+        "iform",
+        "�"
+      ],
+      "suppresses": [
+        " the",
+        ",",
+        " re",
+        " in",
+        ".",
+        " s",
+        " and",
+        " a",
+        " d",
+        " g"
+      ],
+      "top_contexts": [
+        [
+          16.062044143676758,
+          " don't go your way. If you use your imagination, you can make something new out of what seems imp**[o]**ssible.Once upon"
+        ],
+        [
+          15.845551490783691,
+          ".\" Lily was amazed at how easy it was to get her ball back. She learned that sometimes, when things seem imp**[o]**ssible, there is always"
+        ],
+        [
+          15.772563934326172,
+          " her and her family. ⏎⏎Mom said, \"It's time for us to go!\" so they all climbed ab**[o]**ard. ⏎⏎The little"
+        ],
+        [
+          15.584331512451172,
+          " and exercise and have fun, as long as you use your judgement and are careful\". Â**[�]**�⏎⏎From then on"
+        ],
+        [
+          15.487442016601562,
+          ". It went straight for the fountain and stopped close to the top. It stared into the water, lookÂ**[�]**�ing for something.⏎"
+        ]
+      ]
+    },
+    {
+      "latent": 5878,
+      "group": "frequent",
+      "freq": 0.24065275490283966,
+      "promotes": [
+        " back",
+        " again",
+        " two",
+        " too",
+        "bbit",
+        "ush",
+        " in",
+        "ince",
+        ",",
+        " left"
+      ],
+      "suppresses": [
+        ".\"",
+        ")",
+        " impress",
+        " anywhere",
+        " trash",
+        " decide",
+        " char",
+        "\".",
+        " hun",
+        "thday"
+      ],
+      "top_contexts": [
+        [
+          4.069815158843994,
+          " goat and thanked him again as they returned home.⏎⏎S**[ince]** then, the rich goatâ"
+        ],
+        [
+          3.745965003967285,
+          " the way back home. The rabbit thanked the bear and gave him a big hug before running back home. Ever s**[ince]** that day, the bear had"
+        ],
+        [
+          3.6901869773864746,
+          " day until it was time to go home. They thanked the dog before they left, and they all said goodbye. Thank**[s]** to their charming personalit"
+        ],
+        [
+          3.6808643341064453,
+          " of course. You can have this.\"⏎⏎The lady gave them a package. The mum and dad opened it and**[ inside]** was a big toy car."
+        ],
+        [
+          3.621340751647949,
+          " took the pig away. John waved goodbye and said, \"Goodbye pig!\" ⏎⏎And that's**[ how]** John sold his pig!"
+        ]
+      ]
+    },
+    {
+      "latent": 2864,
+      "group": "frequent",
+      "freq": 0.21337580680847168,
+      "promotes": [
+        "From",
+        " learned",
+        "And",
+        " finally",
+        "<|endoftext|>",
+        " once",
+        " relieved",
+        " again",
+        " moral",
+        " understood"
+      ],
+      "suppresses": [
+        "irst",
+        "cept",
+        "sist",
+        "thy",
+        "�",
+        " es",
+        "�",
+        "\u0002",
+        "�",
+        " aer"
+      ],
+      "top_contexts": [
+        [
+          4.136418342590332,
+          " his new feathered friends had a lot of fun together in the chubby birdcage. They enjoyed the sun outside in**[ the]** garden, and had lots of"
+        ],
+        [
+          3.7826530933380127,
+          " the sprite for the wonderful surprise. She was so happy that she felt like dancing. ⏎⏎And that's how**[ the]** little angel discovered the enormous,"
+        ],
+        [
+          3.76678204536438,
+          " and said: â€œYes, of course. It was so much fun!â€ ⏎⏎And that was how**[ the]** two brothers had a cool and"
+        ],
+        [
+          3.727752447128296,
+          " apple tree with pink and white blossoms. The tree was standing tall, its branches swaying in**[ the]** wind. Jack immedi"
+        ],
+        [
+          3.7180802822113037,
+          "ly arranged glasses and bowls of lime juice lined the tables.⏎⏎That's how**[ the]** little boy's lime juice"
+        ]
+      ]
+    },
+    {
+      "latent": 164,
+      "group": "frequent",
+      "freq": 0.15980792045593262,
+      "promotes": [
+        ".",
+        " anyway",
+        " again",
+        "ble",
+        ".\"",
+        " fre",
+        " return",
+        " b",
+        " ang",
+        "kay"
+      ],
+      "suppresses": [
+        " and",
+        " or",
+        " And",
+        " though",
+        "ember",
+        "And",
+        " woke",
+        "ather",
+        " this",
+        " yet"
+      ],
+      "top_contexts": [
+        [
+          6.2400031089782715,
+          " And they ran around the ranch, having fun and**[ laughing]** together.Once upon a"
+        ],
+        [
+          6.125371932983398,
+          " and Ben say.⏎⏎They play with the radio some more. They listen to the noises and learn new words and**[ songs]**. They have fun and are"
+        ],
+        [
+          6.039371013641357,
+          " and smiled. She liked the bright colors and the sparkles. More fireworks followed, making different shapes and**[ sounds]**.⏎⏎But then,"
+        ],
+        [
+          5.840664863586426,
+          " made their own stories and**[ laughed]** and talked. They had a"
+        ],
+        [
+          5.759653568267822,
+          ". \"But I don't think I would like to be lazy. I like to be active and have fun and**[ learn]** new things.\"⏎⏎\""
+        ]
+      ]
+    },
+    {
+      "latent": 3707,
+      "group": "frequent",
+      "freq": 0.1463448852300644,
+      "promotes": [
+        " their",
+        " themselves",
+        " our",
+        " Their",
+        "Their",
+        " together",
+        " they",
+        "gether",
+        " turns",
+        " They"
+      ],
+      "suppresses": [
+        " my",
+        "self",
+        " He",
+        "oo",
+        " je",
+        " his",
+        " shirt",
+        " he",
+        " me",
+        "bby"
+      ],
+      "top_contexts": [
+        [
+          3.873640775680542,
+          " were playing with their**[ toy]** cars in the garden. They"
+        ],
+        [
+          3.8382723331451416,
+          ".⏎⏎They hear their**[ mom]** call from the kitchen. \""
+        ],
+        [
+          3.799724578857422,
+          " Tom felt sad and hurt. They swam away from the big fish and back to the reef. They met their**[ friend]**, Nemo, who was a"
+        ],
+        [
+          3.779463768005371,
+          " some animals.⏎⏎They asked their**[ mom]** if they could go to the"
+        ],
+        [
+          3.7782816886901855,
+          "'s coming!\"⏎⏎They saw their**[ dad]** walk into their room. He"
+        ]
+      ]
+    },
+    {
+      "latent": 4055,
+      "group": "frequent",
+      "freq": 0.12759548425674438,
+      "promotes": [
+        " decide",
+        " also",
+        ".\"",
+        " decided",
+        "ople",
+        "nger",
+        " dec",
+        "ent",
+        " might",
+        " especially"
+      ],
+      "suppresses": [
+        " seek",
+        " again",
+        "bbit",
+        " disapp",
+        " arm",
+        "�",
+        " too",
+        " guilty",
+        "ince",
+        " pee"
+      ],
+      "top_contexts": [
+        [
+          3.917821168899536,
+          " named Tuna. Tuna was very attractive with shiny scales that sparkled in the sun. Tun**[a]** loved to swim and play with"
+        ],
+        [
+          3.9172403812408447,
+          " to make them go fast and slow, and make noises like choo-choo and beep-beep. He**[ was]** very enthusiastic about trains."
+        ],
+        [
+          3.783515214920044,
+          " cat named Fluffy. Fluffy loved to lay in the sun and feel the texture of the soft grass under her.**[ She]** would roll around and play with"
+        ],
+        [
+          3.66731333732605,
+          " go fast and slow, and make noises like \"choo-choo\" and \"beep-beep\".**[ He]** also likes to watch real tra"
+        ],
+        [
+          3.6509811878204346,
+          "er named Rudolph. Rudolph had a red nose that glowed in the dark.**[ He]** loved to play with his re"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+batch_tokens: 4096
+buffer_tokens: 1000000
+ckpt_every: 2000
+ctx_len: 256
+decay_frac: 0.2
+git_hash: ffe2e68
+holdout_frac: 0.025
+l1_warmup_frac: 0.05
+layer: 4
+lm_batch: 64
+lm_ckpt: checkpoints/xl_baseline/ckpt_latest.pt
+log_every: 200
+lr: 0.0003
+norm_sample_tokens: 200000
+run_id: sae_main
+saes:
+- kind: l1
+  l1_coeff: 6.115286
+  n_latents: 6144
+  name: l1_L0target10
+- kind: l1
+  l1_coeff: 3.424742
+  n_latents: 6144
+  name: l1_L0target30
+- kind: l1
+  l1_coeff: 2.129965
+  n_latents: 6144
+  name: l1_L0target70
+- kind: l1
+  l1_coeff: 1.374931
+  n_latents: 6144
+  name: l1_L0target150
+- k: 16
+  kind: topk
+  n_latents: 6144
+  name: topk_k16
+- k: 32
+  kind: topk
+  n_latents: 6144
+  name: topk_k32
+- k: 64
+  kind: topk
+  n_latents: 6144
+  name: topk_k64
+- k: 128
+  kind: topk
+  n_latents: 6144
+  name: topk_k128
+- k: 32
+  kind: batchtopk
+  n_latents: 6144
+  name: batchtopk_k32
+scale: 0.3138498970405902
+seed: 0
+total_steps: 24414
+total_tokens: 100000000
+warmup_steps: 1000
