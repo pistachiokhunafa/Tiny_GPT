@@ -338,3 +338,176 @@ step=8300 tokens=271974400 train_loss=1.69933 lr=0.0038305353527459205 grad_norm
 step=8325 tokens=272793600 train_loss=1.76936 lr=0.003811337410638593 grad_norm=0.1514 tokens_per_sec=139824 gpu_mem_gb=3.321
 step=8350 tokens=273612800 train_loss=1.71534 lr=0.003792156653759885 grad_norm=0.1459 tokens_per_sec=146100 gpu_mem_gb=3.321
 step=8375 tokens=274432000 train_loss=1.69547 lr=0.0037729936420667163 grad_norm=0.1305 tokens_per_sec=139372 gpu_mem_gb=3.321
+step=8400 tokens=275251200 train_loss=1.73553 lr=0.0037538489349979655 grad_norm=0.1407 tokens_per_sec=139681 gpu_mem_gb=3.321
+step=8425 tokens=276070400 train_loss=1.71746 lr=0.003734723091458127 grad_norm=0.1371 tokens_per_sec=139231 gpu_mem_gb=3.321
+step=8450 tokens=276889600 train_loss=1.76113 lr=0.0037156166698010004 grad_norm=0.1376 tokens_per_sec=139432 gpu_mem_gb=3.321
+step=8475 tokens=277708800 train_loss=1.72794 lr=0.0036965302278133905 grad_norm=0.1602 tokens_per_sec=139505 gpu_mem_gb=3.321
+step=8500 tokens=278528000 train_loss=1.75957 lr=0.003677464322698821 grad_norm=0.1293 tokens_per_sec=139418 gpu_mem_gb=3.321 val_loss=1.75836
+step=8525 tokens=279347200 train_loss=1.73994 lr=0.0036584195110612684 grad_norm=0.1427 tokens_per_sec=110907 gpu_mem_gb=3.321
+step=8550 tokens=280166400 train_loss=1.75928 lr=0.003639396348888912 grad_norm=0.1455 tokens_per_sec=139356 gpu_mem_gb=3.321
+step=8575 tokens=280985600 train_loss=1.76347 lr=0.0036203953915379073 grad_norm=0.1421 tokens_per_sec=145582 gpu_mem_gb=3.321
+step=8600 tokens=281804800 train_loss=1.75391 lr=0.003601417193716164 grad_norm=0.1535 tokens_per_sec=139490 gpu_mem_gb=3.321
+step=8625 tokens=282624000 train_loss=1.6862 lr=0.0035824623094671626 grad_norm=0.138 tokens_per_sec=139255 gpu_mem_gb=3.321
+step=8650 tokens=283443200 train_loss=1.69456 lr=0.00356353129215377 grad_norm=0.151 tokens_per_sec=139460 gpu_mem_gb=3.321
+step=8675 tokens=284262400 train_loss=1.74976 lr=0.0035446246944420925 grad_norm=0.1381 tokens_per_sec=138946 gpu_mem_gb=3.321
+step=8700 tokens=285081600 train_loss=1.76955 lr=0.003525743068285336 grad_norm=0.1381 tokens_per_sec=146357 gpu_mem_gb=3.321
+step=8725 tokens=285900800 train_loss=1.75239 lr=0.003506886964907697 grad_norm=0.1307 tokens_per_sec=139556 gpu_mem_gb=3.321
+step=8750 tokens=286720000 train_loss=1.7143 lr=0.0034880569347882666 grad_norm=0.1328 tokens_per_sec=139399 gpu_mem_gb=3.321 val_loss=1.74963
+step=8775 tokens=287539200 train_loss=1.70975 lr=0.003469253527644962 grad_norm=0.1431 tokens_per_sec=105632 gpu_mem_gb=3.321
+step=8800 tokens=288358400 train_loss=1.74259 lr=0.003450477292418477 grad_norm=0.1249 tokens_per_sec=139950 gpu_mem_gb=3.321
+step=8825 tokens=289177600 train_loss=1.7411 lr=0.0034317287772562587 grad_norm=0.1526 tokens_per_sec=140106 gpu_mem_gb=3.321
+step=8850 tokens=289996800 train_loss=1.73211 lr=0.003413008529496501 grad_norm=0.1327 tokens_per_sec=153983 gpu_mem_gb=3.321
+step=8875 tokens=290816000 train_loss=1.68897 lr=0.0033943170956521715 grad_norm=0.1403 tokens_per_sec=139432 gpu_mem_gb=3.321
+step=8900 tokens=291635200 train_loss=1.75542 lr=0.0033756550213950498 grad_norm=0.132 tokens_per_sec=143823 gpu_mem_gb=3.321
+step=8925 tokens=292454400 train_loss=1.74095 lr=0.003357022851539805 grad_norm=0.1409 tokens_per_sec=140182 gpu_mem_gb=3.321
+step=8950 tokens=293273600 train_loss=1.69212 lr=0.003338421130028082 grad_norm=0.1308 tokens_per_sec=139721 gpu_mem_gb=3.321
+step=8975 tokens=294092800 train_loss=1.74763 lr=0.0033198503999126313 grad_norm=0.1344 tokens_per_sec=139363 gpu_mem_gb=3.321
+step=9000 tokens=294912000 train_loss=1.72985 lr=0.0033013112033414465 grad_norm=0.1512 tokens_per_sec=139234 gpu_mem_gb=3.321 val_loss=1.74493
+step=9025 tokens=295731200 train_loss=1.65966 lr=0.0032828040815419427 grad_norm=0.1405 tokens_per_sec=108801 gpu_mem_gb=3.321
+step=9050 tokens=296550400 train_loss=1.69741 lr=0.003264329574805155 grad_norm=0.1494 tokens_per_sec=139521 gpu_mem_gb=3.321
+step=9075 tokens=297369600 train_loss=1.73164 lr=0.0032458882224699627 grad_norm=0.1418 tokens_per_sec=139303 gpu_mem_gb=3.321
+step=9100 tokens=298188800 train_loss=1.80112 lr=0.0032274805629073484 grad_norm=0.1437 tokens_per_sec=139629 gpu_mem_gb=3.321
+step=9125 tokens=299008000 train_loss=1.7064 lr=0.0032091071335046757 grad_norm=0.1423 tokens_per_sec=139605 gpu_mem_gb=3.321
+step=9150 tokens=299827200 train_loss=1.68606 lr=0.0031907684706500065 grad_norm=0.1482 tokens_per_sec=139470 gpu_mem_gb=3.321
+step=9175 tokens=300646400 train_loss=1.70042 lr=0.003172465109716438 grad_norm=0.137 tokens_per_sec=146939 gpu_mem_gb=3.321
+step=9200 tokens=301465600 train_loss=1.70777 lr=0.003154197585046475 grad_norm=0.1362 tokens_per_sec=146147 gpu_mem_gb=3.321
+step=9225 tokens=302284800 train_loss=1.74093 lr=0.0031359664299364268 grad_norm=0.1442 tokens_per_sec=139183 gpu_mem_gb=3.321
+step=9250 tokens=303104000 train_loss=1.75857 lr=0.003117772176620847 grad_norm=0.145 tokens_per_sec=145775 gpu_mem_gb=3.321 val_loss=1.73859
+step=9275 tokens=303923200 train_loss=1.75192 lr=0.003099615356256984 grad_norm=0.1385 tokens_per_sec=105710 gpu_mem_gb=3.321
+step=9300 tokens=304742400 train_loss=1.76945 lr=0.003081496498909285 grad_norm=0.1444 tokens_per_sec=139725 gpu_mem_gb=3.321
+step=9325 tokens=305561600 train_loss=1.7226 lr=0.0030634161335339133 grad_norm=0.1784 tokens_per_sec=139346 gpu_mem_gb=3.321
+step=9350 tokens=306380800 train_loss=1.73702 lr=0.003045374787963314 grad_norm=0.1465 tokens_per_sec=142350 gpu_mem_gb=3.321
+step=9375 tokens=307200000 train_loss=1.70711 lr=0.003027372988890796 grad_norm=0.1419 tokens_per_sec=142728 gpu_mem_gb=3.321
+step=9400 tokens=308019200 train_loss=1.64818 lr=0.0030094112618551635 grad_norm=0.1284 tokens_per_sec=139469 gpu_mem_gb=3.321
+step=9425 tokens=308838400 train_loss=1.70913 lr=0.0029914901312253677 grad_norm=0.134 tokens_per_sec=139490 gpu_mem_gb=3.321
+step=9450 tokens=309657600 train_loss=1.69475 lr=0.002973610120185205 grad_norm=0.149 tokens_per_sec=139833 gpu_mem_gb=3.321
+step=9475 tokens=310476800 train_loss=1.73069 lr=0.0029557717507180353 grad_norm=0.1348 tokens_per_sec=139249 gpu_mem_gb=3.321
+step=9500 tokens=311296000 train_loss=1.74875 lr=0.0029379755435915505 grad_norm=0.1471 tokens_per_sec=139383 gpu_mem_gb=3.321 val_loss=1.73134
+step=9525 tokens=312115200 train_loss=1.67877 lr=0.0029202220183425684 grad_norm=0.133 tokens_per_sec=108817 gpu_mem_gb=3.321
+step=9550 tokens=312934400 train_loss=1.68751 lr=0.0029025116932618637 grad_norm=0.1407 tokens_per_sec=143162 gpu_mem_gb=3.321
+step=9575 tokens=313753600 train_loss=1.66284 lr=0.002884845085379042 grad_norm=0.1504 tokens_per_sec=140769 gpu_mem_gb=3.321
+step=9600 tokens=314572800 train_loss=1.72526 lr=0.0028672227104474374 grad_norm=0.1379 tokens_per_sec=139420 gpu_mem_gb=3.321
+step=9625 tokens=315392000 train_loss=1.70748 lr=0.00284964508292907 grad_norm=0.1496 tokens_per_sec=139251 gpu_mem_gb=3.321
+step=9650 tokens=316211200 train_loss=1.71582 lr=0.002832112715979609 grad_norm=0.1474 tokens_per_sec=139458 gpu_mem_gb=3.321
+step=9675 tokens=317030400 train_loss=1.69074 lr=0.00281462612143341 grad_norm=0.1607 tokens_per_sec=139251 gpu_mem_gb=3.321
+step=9700 tokens=317849600 train_loss=1.7586 lr=0.0027971858097885533 grad_norm=0.153 tokens_per_sec=145492 gpu_mem_gb=3.321
+step=9725 tokens=318668800 train_loss=1.65115 lr=0.0027797922901919604 grad_norm=0.149 tokens_per_sec=139567 gpu_mem_gb=3.321
+step=9750 tokens=319488000 train_loss=1.71752 lr=0.002762446070424513 grad_norm=0.1414 tokens_per_sec=139508 gpu_mem_gb=3.321 val_loss=1.72458
+step=9775 tokens=320307200 train_loss=1.7212 lr=0.0027451476568862462 grad_norm=0.1533 tokens_per_sec=106043 gpu_mem_gb=3.321
+step=9800 tokens=321126400 train_loss=1.72388 lr=0.002727897554581542 grad_norm=0.1435 tokens_per_sec=139593 gpu_mem_gb=3.321
+step=9825 tokens=321945600 train_loss=1.68225 lr=0.0027106962671044114 grad_norm=0.136 tokens_per_sec=142521 gpu_mem_gb=3.321
+step=9850 tokens=322764800 train_loss=1.67115 lr=0.0026935442966237733 grad_norm=0.1513 tokens_per_sec=142169 gpu_mem_gb=3.321
+step=9875 tokens=323584000 train_loss=1.6622 lr=0.0026764421438688095 grad_norm=0.146 tokens_per_sec=146318 gpu_mem_gb=3.321
+step=9900 tokens=324403200 train_loss=1.70552 lr=0.0026593903081143285 grad_norm=0.1437 tokens_per_sec=145520 gpu_mem_gb=3.321
+step=9925 tokens=325222400 train_loss=1.65908 lr=0.0026423892871662103 grad_norm=0.1397 tokens_per_sec=139582 gpu_mem_gb=3.321
+step=9950 tokens=326041600 train_loss=1.7145 lr=0.0026254395773468563 grad_norm=0.1381 tokens_per_sec=139327 gpu_mem_gb=3.321
+step=9975 tokens=326860800 train_loss=1.68226 lr=0.002608541673480713 grad_norm=0.1491 tokens_per_sec=139409 gpu_mem_gb=3.321
+step=10000 tokens=327680000 train_loss=1.71131 lr=0.0025916960688798156 grad_norm=0.1404 tokens_per_sec=139897 gpu_mem_gb=3.321 val_loss=1.72045
+step=10025 tokens=328499200 train_loss=1.71655 lr=0.0025749032553293925 grad_norm=0.1439 tokens_per_sec=108738 gpu_mem_gb=3.321
+step=10050 tokens=329318400 train_loss=1.69302 lr=0.0025581637230735112 grad_norm=0.1496 tokens_per_sec=139481 gpu_mem_gb=3.321
+step=10075 tokens=330137600 train_loss=1.70594 lr=0.0025414779608007526 grad_norm=0.1516 tokens_per_sec=139422 gpu_mem_gb=3.321
+step=10100 tokens=330956800 train_loss=1.68087 lr=0.0025248464556299646 grad_norm=0.1636 tokens_per_sec=152494 gpu_mem_gb=3.321
+step=10125 tokens=331776000 train_loss=1.70391 lr=0.002508269693096021 grad_norm=0.1515 tokens_per_sec=182645 gpu_mem_gb=3.321
+step=10150 tokens=332595200 train_loss=1.63935 lr=0.0024917481571356667 grad_norm=0.1615 tokens_per_sec=183563 gpu_mem_gb=3.321
+step=10175 tokens=333414400 train_loss=1.71854 lr=0.0024752823300733667 grad_norm=0.1426 tokens_per_sec=197719 gpu_mem_gb=3.321
+step=10200 tokens=334233600 train_loss=1.73777 lr=0.0024588726926072506 grad_norm=0.1495 tokens_per_sec=184154 gpu_mem_gb=3.321
+step=10225 tokens=335052800 train_loss=1.6971 lr=0.002442519723795058 grad_norm=0.1608 tokens_per_sec=188523 gpu_mem_gb=3.321
+step=10250 tokens=335872000 train_loss=1.67171 lr=0.0024262239010401686 grad_norm=0.1366 tokens_per_sec=189464 gpu_mem_gb=3.321 val_loss=1.71287
+step=10275 tokens=336691200 train_loss=1.66207 lr=0.0024099857000776503 grad_norm=0.1667 tokens_per_sec=140758 gpu_mem_gb=3.321
+step=10300 tokens=337510400 train_loss=1.72483 lr=0.002393805594960387 grad_norm=0.155 tokens_per_sec=183559 gpu_mem_gb=3.321
+step=10325 tokens=338329600 train_loss=1.68235 lr=0.0023776840580452246 grad_norm=0.1557 tokens_per_sec=183639 gpu_mem_gb=3.321
+step=10350 tokens=339148800 train_loss=1.74721 lr=0.002361621559979193 grad_norm=0.1498 tokens_per_sec=183841 gpu_mem_gb=3.321
+step=10375 tokens=339968000 train_loss=1.73612 lr=0.002345618569685754 grad_norm=0.1503 tokens_per_sec=183789 gpu_mem_gb=3.321
+step=10400 tokens=340787200 train_loss=1.69783 lr=0.0023296755543511256 grad_norm=0.1612 tokens_per_sec=183367 gpu_mem_gb=3.321
+step=10425 tokens=341606400 train_loss=1.69693 lr=0.0023137929794106293 grad_norm=0.1464 tokens_per_sec=183757 gpu_mem_gb=3.321
+step=10450 tokens=342425600 train_loss=1.64703 lr=0.0022979713085351148 grad_norm=0.1451 tokens_per_sec=183810 gpu_mem_gb=3.321
+step=10475 tokens=343244800 train_loss=1.65186 lr=0.0022822110036174142 grad_norm=0.1476 tokens_per_sec=183598 gpu_mem_gb=3.321
+step=10500 tokens=344064000 train_loss=1.72956 lr=0.002266512524758861 grad_norm=0.1512 tokens_per_sec=183518 gpu_mem_gb=3.321 val_loss=1.70685
+step=10525 tokens=344883200 train_loss=1.67865 lr=0.0022508763302558636 grad_norm=0.1449 tokens_per_sec=140184 gpu_mem_gb=3.321
+step=10550 tokens=345702400 train_loss=1.71092 lr=0.0022353028765865115 grad_norm=0.1498 tokens_per_sec=196066 gpu_mem_gb=3.321
+step=10575 tokens=346521600 train_loss=1.66179 lr=0.002219792618397267 grad_norm=0.1496 tokens_per_sec=183667 gpu_mem_gb=3.321
+step=10600 tokens=347340800 train_loss=1.70383 lr=0.002204346008489678 grad_norm=0.1549 tokens_per_sec=183889 gpu_mem_gb=3.321
+step=10625 tokens=348160000 train_loss=1.63582 lr=0.002188963497807171 grad_norm=0.1497 tokens_per_sec=184111 gpu_mem_gb=3.321
+step=10650 tokens=348979200 train_loss=1.67265 lr=0.0021736455354218697 grad_norm=0.1553 tokens_per_sec=184294 gpu_mem_gb=3.321
+step=10675 tokens=349798400 train_loss=1.6746 lr=0.0021583925685215066 grad_norm=0.1566 tokens_per_sec=184103 gpu_mem_gb=3.321
+step=10700 tokens=350617600 train_loss=1.69863 lr=0.0021432050423963477 grad_norm=0.1557 tokens_per_sec=184021 gpu_mem_gb=3.321
+step=10725 tokens=351436800 train_loss=1.74572 lr=0.002128083400426211 grad_norm=0.1554 tokens_per_sec=184019 gpu_mem_gb=3.321
+step=10750 tokens=352256000 train_loss=1.73776 lr=0.002113028084067502 grad_norm=0.1594 tokens_per_sec=184023 gpu_mem_gb=3.321 val_loss=1.70094
+step=10775 tokens=353075200 train_loss=1.67586 lr=0.0020980395328403477 grad_norm=0.1588 tokens_per_sec=141474 gpu_mem_gb=3.321
+step=10800 tokens=353894400 train_loss=1.69704 lr=0.002083118184315748 grad_norm=0.1472 tokens_per_sec=183630 gpu_mem_gb=3.321
+step=10825 tokens=354713600 train_loss=1.70232 lr=0.0020682644741028154 grad_norm=0.1747 tokens_per_sec=191281 gpu_mem_gb=3.321
+step=10850 tokens=355532800 train_loss=1.69368 lr=0.0020534788358360415 grad_norm=0.1741 tokens_per_sec=189353 gpu_mem_gb=3.321
+step=10875 tokens=356352000 train_loss=1.66433 lr=0.002038761701162657 grad_norm=0.1539 tokens_per_sec=183731 gpu_mem_gb=3.321
+step=10900 tokens=357171200 train_loss=1.72658 lr=0.0020241134997300123 grad_norm=0.1502 tokens_per_sec=194763 gpu_mem_gb=3.321
+step=10925 tokens=357990400 train_loss=1.60831 lr=0.00200953465917305 grad_norm=0.1619 tokens_per_sec=183834 gpu_mem_gb=3.321
+step=10950 tokens=358809600 train_loss=1.72331 lr=0.001995025605101808 grad_norm=0.1467 tokens_per_sec=183999 gpu_mem_gb=3.321
+step=10975 tokens=359628800 train_loss=1.67888 lr=0.0019805867610890003 grad_norm=0.1532 tokens_per_sec=183989 gpu_mem_gb=3.321
+step=11000 tokens=360448000 train_loss=1.6509 lr=0.001966218548657655 grad_norm=0.1549 tokens_per_sec=184176 gpu_mem_gb=3.321 val_loss=1.69545
+step=11025 tokens=361267200 train_loss=1.62245 lr=0.0019519213872687966 grad_norm=0.148 tokens_per_sec=140286 gpu_mem_gb=3.321
+step=11050 tokens=362086400 train_loss=1.67444 lr=0.0019376956943092166 grad_norm=0.1596 tokens_per_sec=183880 gpu_mem_gb=3.321
+step=11075 tokens=362905600 train_loss=1.60451 lr=0.0019235418850792729 grad_norm=0.1584 tokens_per_sec=183951 gpu_mem_gb=3.321
+step=11100 tokens=363724800 train_loss=1.72373 lr=0.0019094603727807789 grad_norm=0.1581 tokens_per_sec=184268 gpu_mem_gb=3.321
+step=11125 tokens=364544000 train_loss=1.68436 lr=0.0018954515685049265 grad_norm=0.1618 tokens_per_sec=182736 gpu_mem_gb=3.321
+step=11150 tokens=365363200 train_loss=1.63256 lr=0.0018815158812203014 grad_norm=0.147 tokens_per_sec=183681 gpu_mem_gb=3.321
+step=11175 tokens=366182400 train_loss=1.68802 lr=0.0018676537177609279 grad_norm=0.1554 tokens_per_sec=196507 gpu_mem_gb=3.321
+step=11200 tokens=367001600 train_loss=1.60986 lr=0.0018538654828144058 grad_norm=0.1675 tokens_per_sec=183766 gpu_mem_gb=3.321
+step=11225 tokens=367820800 train_loss=1.6358 lr=0.0018401515789100804 grad_norm=0.1548 tokens_per_sec=187998 gpu_mem_gb=3.321
+step=11250 tokens=368640000 train_loss=1.69057 lr=0.0018265124064073095 grad_norm=0.1592 tokens_per_sec=191482 gpu_mem_gb=3.321 val_loss=1.6895
+step=11275 tokens=369459200 train_loss=1.70303 lr=0.00181294836348376 grad_norm=0.163 tokens_per_sec=141134 gpu_mem_gb=3.321
+step=11300 tokens=370278400 train_loss=1.68321 lr=0.001799459846123795 grad_norm=0.1504 tokens_per_sec=183901 gpu_mem_gb=3.321
+step=11325 tokens=371097600 train_loss=1.71657 lr=0.0017860472481068999 grad_norm=0.1612 tokens_per_sec=184123 gpu_mem_gb=3.321
+step=11350 tokens=371916800 train_loss=1.67517 lr=0.001772710960996204 grad_norm=0.1625 tokens_per_sec=184163 gpu_mem_gb=3.321
+step=11375 tokens=372736000 train_loss=1.68243 lr=0.0017594513741270345 grad_norm=0.1624 tokens_per_sec=184008 gpu_mem_gb=3.321
+step=11400 tokens=373555200 train_loss=1.68284 lr=0.0017462688745955592 grad_norm=0.16 tokens_per_sec=184007 gpu_mem_gb=3.321
+step=11425 tokens=374374400 train_loss=1.68188 lr=0.0017331638472474812 grad_norm=0.1547 tokens_per_sec=183812 gpu_mem_gb=3.321
+step=11450 tokens=375193600 train_loss=1.6673 lr=0.001720136674666804 grad_norm=0.1606 tokens_per_sec=184168 gpu_mem_gb=3.321
+step=11475 tokens=376012800 train_loss=1.72757 lr=0.0017071877371646685 grad_norm=0.162 tokens_per_sec=183821 gpu_mem_gb=3.321
+step=11500 tokens=376832000 train_loss=1.6915 lr=0.0016943174127682379 grad_norm=0.1658 tokens_per_sec=183463 gpu_mem_gb=3.321 val_loss=1.68383
+step=11525 tokens=377651200 train_loss=1.68098 lr=0.001681526077209677 grad_norm=0.1817 tokens_per_sec=139877 gpu_mem_gb=3.321
+step=11550 tokens=378470400 train_loss=1.71761 lr=0.001668814103915171 grad_norm=0.1674 tokens_per_sec=195134 gpu_mem_gb=3.321
+step=11575 tokens=379289600 train_loss=1.63928 lr=0.0016561818639940313 grad_norm=0.158 tokens_per_sec=183738 gpu_mem_gb=3.321
+step=11600 tokens=380108800 train_loss=1.6693 lr=0.0016436297262278545 grad_norm=0.1531 tokens_per_sec=183935 gpu_mem_gb=3.321
+step=11625 tokens=380928000 train_loss=1.66948 lr=0.0016311580570597646 grad_norm=0.1665 tokens_per_sec=183528 gpu_mem_gb=3.321
+step=11650 tokens=381747200 train_loss=1.64273 lr=0.0016187672205837079 grad_norm=0.1577 tokens_per_sec=183685 gpu_mem_gb=3.321
+step=11675 tokens=382566400 train_loss=1.67762 lr=0.0016064575785338306 grad_norm=0.1647 tokens_per_sec=183439 gpu_mem_gb=3.321
+step=11700 tokens=383385600 train_loss=1.67002 lr=0.001594229490273908 grad_norm=0.1619 tokens_per_sec=184003 gpu_mem_gb=3.321
+step=11725 tokens=384204800 train_loss=1.66423 lr=0.001582083312786867 grad_norm=0.1603 tokens_per_sec=183653 gpu_mem_gb=3.321
+step=11750 tokens=385024000 train_loss=1.72297 lr=0.0015700194006643521 grad_norm=0.1653 tokens_per_sec=183941 gpu_mem_gb=3.321 val_loss=1.67695
+step=11775 tokens=385843200 train_loss=1.69144 lr=0.001558038106096385 grad_norm=0.1592 tokens_per_sec=140610 gpu_mem_gb=3.321
+step=11800 tokens=386662400 train_loss=1.66391 lr=0.001546139778861068 grad_norm=0.1554 tokens_per_sec=183565 gpu_mem_gb=3.321
+step=11825 tokens=387481600 train_loss=1.65175 lr=0.0015343247663143897 grad_norm=0.1589 tokens_per_sec=189257 gpu_mem_gb=3.321
+step=11850 tokens=388300800 train_loss=1.61871 lr=0.0015225934133800707 grad_norm=0.1613 tokens_per_sec=190309 gpu_mem_gb=3.321
+step=11875 tokens=389120000 train_loss=1.63711 lr=0.001510946062539504 grad_norm=0.1694 tokens_per_sec=183718 gpu_mem_gb=3.321
+step=11900 tokens=389939200 train_loss=1.60945 lr=0.0014993830538217482 grad_norm=0.1686 tokens_per_sec=196207 gpu_mem_gb=3.321
+step=11925 tokens=390758400 train_loss=1.64432 lr=0.0014879047247936053 grad_norm=0.1602 tokens_per_sec=183774 gpu_mem_gb=3.321
+step=11950 tokens=391577600 train_loss=1.65676 lr=0.0014765114105497702 grad_norm=0.1631 tokens_per_sec=183784 gpu_mem_gb=3.321
+step=11975 tokens=392396800 train_loss=1.68254 lr=0.001465203443703034 grad_norm=0.1682 tokens_per_sec=183524 gpu_mem_gb=3.321
+step=12000 tokens=393216000 train_loss=1.59832 lr=0.0014539811543745921 grad_norm=0.1662 tokens_per_sec=183908 gpu_mem_gb=3.321 val_loss=1.67436
+step=12025 tokens=394035200 train_loss=1.63417 lr=0.001442844870184392 grad_norm=0.1623 tokens_per_sec=139925 gpu_mem_gb=3.321
+step=12050 tokens=394854400 train_loss=1.67261 lr=0.0014317949162415793 grad_norm=0.1658 tokens_per_sec=183716 gpu_mem_gb=3.321
+step=12075 tokens=395673600 train_loss=1.64513 lr=0.0014208316151349946 grad_norm=0.1515 tokens_per_sec=184030 gpu_mem_gb=3.321
+step=12100 tokens=396492800 train_loss=1.61829 lr=0.0014099552869237708 grad_norm=0.1618 tokens_per_sec=183889 gpu_mem_gb=3.321
+step=12125 tokens=397312000 train_loss=1.63906 lr=0.001399166249127976 grad_norm=0.1732 tokens_per_sec=183970 gpu_mem_gb=3.321
+step=12150 tokens=398131200 train_loss=1.63341 lr=0.0013884648167193548 grad_norm=0.1673 tokens_per_sec=183869 gpu_mem_gb=3.321
+step=12175 tokens=398950400 train_loss=1.61379 lr=0.0013778513021121216 grad_norm=0.1784 tokens_per_sec=197585 gpu_mem_gb=3.321
+step=12200 tokens=399769600 train_loss=1.65525 lr=0.001367326015153853 grad_norm=0.1686 tokens_per_sec=183720 gpu_mem_gb=3.321
+step=12225 tokens=400588800 train_loss=1.62365 lr=0.0013568892631164306 grad_norm=0.1676 tokens_per_sec=187518 gpu_mem_gb=3.321
+step=12250 tokens=401408000 train_loss=1.68085 lr=0.00134654135068708 grad_norm=0.1756 tokens_per_sec=190743 gpu_mem_gb=3.321 val_loss=1.66792
+step=12275 tokens=402227200 train_loss=1.61878 lr=0.0013362825799594661 grad_norm=0.1691 tokens_per_sec=140649 gpu_mem_gb=3.321
+step=12300 tokens=403046400 train_loss=1.67475 lr=0.0013261132504248851 grad_norm=0.169 tokens_per_sec=183598 gpu_mem_gb=3.321
+step=12325 tokens=403865600 train_loss=1.68465 lr=0.0013160336589635104 grad_norm=0.1638 tokens_per_sec=183374 gpu_mem_gb=3.321
+step=12350 tokens=404684800 train_loss=1.68238 lr=0.0013060440998357353 grad_norm=0.1723 tokens_per_sec=183631 gpu_mem_gb=3.321
+step=12375 tokens=405504000 train_loss=1.6392 lr=0.0012961448646735736 grad_norm=0.1785 tokens_per_sec=183781 gpu_mem_gb=3.321
+step=12400 tokens=406323200 train_loss=1.62892 lr=0.0012863362424721514 grad_norm=0.169 tokens_per_sec=183553 gpu_mem_gb=3.321
+step=12425 tokens=407142400 train_loss=1.64769 lr=0.0012766185195812719 grad_norm=0.1664 tokens_per_sec=183754 gpu_mem_gb=3.321
+step=12450 tokens=407961600 train_loss=1.62233 lr=0.0012669919796970458 grad_norm=0.1693 tokens_per_sec=183900 gpu_mem_gb=3.321
+step=12475 tokens=408780800 train_loss=1.66992 lr=0.001257456903853623 grad_norm=0.1718 tokens_per_sec=183847 gpu_mem_gb=3.321
+step=12500 tokens=409600000 train_loss=1.67402 lr=0.001248013570414977 grad_norm=0.1699 tokens_per_sec=183613 gpu_mem_gb=3.321 val_loss=1.66302
+step=12525 tokens=410419200 train_loss=1.67275 lr=0.0012386622550667865 grad_norm=0.1621 tokens_per_sec=139905 gpu_mem_gb=3.321
+step=12550 tokens=411238400 train_loss=1.66184 lr=0.0012294032308083774 grad_norm=0.1735 tokens_per_sec=195469 gpu_mem_gb=3.321
+step=12575 tokens=412057600 train_loss=1.63345 lr=0.001220236767944765 grad_norm=0.1702 tokens_per_sec=183951 gpu_mem_gb=3.321
+step=12600 tokens=412876800 train_loss=1.62096 lr=0.0012111631340787524 grad_norm=0.1615 tokens_per_sec=184359 gpu_mem_gb=3.321
+step=12625 tokens=413696000 train_loss=1.57118 lr=0.001202182594103126 grad_norm=0.1621 tokens_per_sec=184070 gpu_mem_gb=3.321
+step=12650 tokens=414515200 train_loss=1.66478 lr=0.001193295410192914 grad_norm=0.1728 tokens_per_sec=184083 gpu_mem_gb=3.321
+step=12675 tokens=415334400 train_loss=1.68903 lr=0.0011845018417977425 grad_norm=0.1625 tokens_per_sec=183956 gpu_mem_gb=3.321
+step=12700 tokens=416153600 train_loss=1.65866 lr=0.0011758021456342517 grad_norm=0.1712 tokens_per_sec=184035 gpu_mem_gb=3.321
