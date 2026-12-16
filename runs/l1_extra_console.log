@@ -121,3 +121,6 @@ step 23800/24414 30,299 tok/s | l1_lam1: L0 55.99 FVU 0.11077 dead 0.0 | l1_lam0
 step 24000/24414 30,350 tok/s | l1_lam1: L0 56.28 FVU 0.11701 dead 0.0 | l1_lam0.6: L0 155.79 FVU 0.08252 dead 0.0 | l1_lam0.35: L0 383.42 FVU 0.05134 dead 0.0
 step 24200/24414 30,386 tok/s | l1_lam1: L0 56.24 FVU 0.11302 dead 0.0 | l1_lam0.6: L0 156.35 FVU 0.07965 dead 0.0 | l1_lam0.35: L0 383.57 FVU 0.04951 dead 0.0
 step 24400/24414 30,435 tok/s | l1_lam1: L0 55.57 FVU 0.11232 dead 0.0 | l1_lam0.6: L0 154.76 FVU 0.07909 dead 0.0 | l1_lam0.35: L0 380.64 FVU 0.04911 dead 0.0
+    "ce_tokens": 2015232
+  }
+]
