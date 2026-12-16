@@ -873,3 +873,153 @@ The lady smiles and says, "Sure, you can go on the slide. But be careful. It is 
 Lily and Tom are happy. They run to the slide and take turns to go down. They laugh and have fun.
 
 But then, Tom
+
+## step 13000 (val 1.37915)
+
+> Once upon a time, there was a girl. She was very excited because she was going to go on a fun trail. She put on her shoes and grabbed her bow and arrow. She was ready.
+
+The girl prepared her bag and set off. She looked around for the path, and then she saw something special. There was a tall tree and lots of flowers around it.
+
+The girl wanted to climb the tree. She had a plan. She picked up her bow and arrow and went to the tree. She placed the arrow at the top and began to climb.
+
+When she
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+They run to the tree and find a good branch. Lily goes first. She sits on the branch and looks around. She sees birds and clouds and planes. She feels happy and proud. She says to Tom, "Look, Tom, I can jump and fly!"
+
+Tom waits for his turn. He sits on the branch and looks around. He sees yellow and blue and blue. He
+
+## step 13250 (val 1.37606)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, shiny key and decided to be creative and use it to unlock the door of her neighbor's house.
+
+As she was leaving the door open, she saw a man walking down the street. He looked very sad and lost. Lily felt sorry for him and wanted to help him. She gave him the key and said, "Don't worry, I will help you find your way back home."
+
+They walked together for a while, and Lily
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green things on it. They are tomatoes.
+
+"Look, tomatoes! Can we pick some?" Lily asks.
+
+"Let's ask them first," Tom says.
+
+They go near the tree and the tree. They see many tomatoes hanging from the branches. They reach up and grab some of the tomatoes. They are juicy and sweet.
+
+"Yum, these are good!" Lily says. She bites one and smiles.
+
+"
+
+## step 13500 (val 1.37307)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had a big smile on her face. She was so excited that she wanted to open her presents.
+
+The girl opened all her presents and out came a beautiful dress. She saw other presents that were just for her. She was so happy that she put on the dress and twirled around.
+
+Then, the girl went to the store to buy some candy. She was having so much fun that she forgot to go to the bathroom. When she was getting home, she remembered her birthday and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+They run to the tree and hold the branches. They climb up and up. They feel happy and brave. They see the sky, the birds, the flowers and the clouds. They hear the wind and the wind. They see the sun and the sky.
+
+"Look, Lily, I can see the sun!" Tom says. He points to the sky. He sees yellow and orange and blue. He
+
+## step 13750 (val 1.36992)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic seed and it made her eyes open wide with excitement. She planted the seed and waited patiently.
+
+Days went by and nothing appeared in the garden. Lily was sad and her heart felt heavy. But then, one day, she saw a shooting star from the seed and knew something special was waiting for her. The shooting star brought her closer to her garden and she saw a beautiful butterfly spreading its wings.
+
+Lily was
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red and green leaves. They want to climb the tree and find the best branch.
+
+They run to the tree and look for a good branch. They see one that is very high and wide. It is made of wood and has a rope. Lily and Tom try to pull the rope, but it is too hard. They jump and stretch, but they cannot reach it.
+
+Then they see a man with a big tool. He is sitting on a bench and holding a tool
+
+## step 14000 (val 1.3687)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the woods near her house. One day, while she was wandering around, she saw a pine tree. It was very tall and had many sharp points.
+
+Lily was curious about the pine tree, so she decided to climb it. She climbed up and up until she reached the top. From up high, she could see the whole forest. It was amazing!
+
+As she climbed higher and higher, she saw that the forest was no longer a ordinary town. It was a beautiful place with flowers
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red fruits. The fruits look yummy.
+
+Lily and Tom run to the tree. They pick some fruits and eat them. They are sweet and juicy. They are sour and crunchy. They do not like them.
+
+"Yuck! These fruits are sour!" Lily says. She spits out the fruits. "They are not good. They are bad."
+
+"Me too!" Tom says. He spits out the fruits too. "The
+
+## step 14250 (val 1.36656)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had a big smile on her face. She was ready to have a wonderful birthday!
+
+The girl went to her room and found a big box. She quickly opened it and inside were lots of presents! She was so happy to get her new gifts.
+
+She opened the presents and found a toy car. She was so happy that she started to laugh. She hugged the car and made it go really fast.
+
+The girl took her presents to the park. She played with
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+They find a low branch and pull themselves up. They walk up and up and up. They feel happy and brave. They see the sky is blue and white and has many clouds.
+
+"Look, Tom, a cloud!" Lily says. She points to a cloud that looks like a bunny.
+
+"Wow, a bunny!" Tom says. He climbs down the tall tree and walks to the
+
+## step 14500 (val 1.3645)
+
+> Once upon a time, there was a girl. She was very excited because it was her first time meeting new people. She was so glad that they all said hello to each other.
+
+The girl went to the meeting and found out that it was a big room full of people. She saw how they all spoke and she was so glad. She wanted to stay in the meeting, but she had to go.
+
+The girl said goodbye to her new friends and thanked them for the wonderful show. She was so glad that she got to meet her new friends. They all smiled and hugged and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+But there is a fence around the tree. The fence is on the other side of the park. Lily and Tom are impatient. They want to climb the tree right away.
+
+"Look, Tom! The fence is so high!" Lily says.
+
+"Yes, Lily, it is very high. But we can't go over the fence. We need a ladder." Tom says.
+
+
+
+## step 14750 (val 1.36407)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the woods near her house. One day, while she was wandering, she found a shiny stick on the ground. She picked it up and showed it to her mom.
+
+"Look, Mommy! I found a stick!" Lily exclaimed.
+
+Her mom smiled and said, "Wow, that's great! But be careful, Lily. Someone might have lost a stick like that."
+
+Lily didn't listen and continued to wander around the woods. Suddenly, she saw a mysterious man walking towards
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+They find a good spot to climb the tree. They hold on to the branches and go up. They feel happy and free. They see birds and clouds and clouds. They see a big hole in the tree. They want to look inside.
+
+They climb the tree and find a hole. They peek inside. They see a dark and shiny thing. It looks like a key. They wonder what it is
+
+## step 14832 (val 1.36359)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had a big smile on her face. She wanted to dress in a pretty dress. She put on her dress and looked in the mirror. She couldn't wait to show her friends. 
+
+On the day of her birthday, she was so excited. She ran to her mom and dad and said, "I'm ready to start my birthday party!" Her mom smiled and said, "Let's go." 
+
+The family went to the park. There was a big slide. They all took turns going down
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green things on it. They are pine cones.
+
+"Let's make a slide of this!" Tom says. He picks some pine cones and puts them on a hill.
+
+"OK!" Lily says. She picks some pine cones and puts them on the hill.
+
+They start to make a slide. They use sticks and stones to make it. They take turns to slide down and have fun.
+
+"Look at me, Tom!" Lily shouts. "
