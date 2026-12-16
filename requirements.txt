@@ -7,7 +7,7 @@ PyYAML==6.0.5
 regex==2026.12.10
 scipy==1.18.1
 tokenizers==0.23.3  # reference only; 1.0 removed trainers
-torch==2.15.0
+torch==2.15.0  # laptop; GPU node (driver CUDA 12.8) uses torch==2.11.0+cu128, see scripts/setup_node.sh
 tqdm==4.70.2
 wandb==0.31.3
 # reference-only (tests), installed when Phases 4-5 start:
