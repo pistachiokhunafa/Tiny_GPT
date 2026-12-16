@@ -38,11 +38,19 @@ def log(msg: str):
         f.write(line + "\n")
 
 
-def queue(configs: list[str], parallel: int) -> bool:
-    log(f"queue start ({len(configs)} configs, parallel {parallel})")
-    rc = subprocess.call([sys.executable, "-u", "scripts/run_queue.py", "--parallel", str(parallel), *configs], cwd=ROOT)
-    log(f"queue end, exit {rc}")
-    return rc == 0
+def queue(configs: list[str], parallel: int, retries: int = 2) -> bool:
+    """Run configs; failed runs (no DONE marker) are retried with --resume up to `retries` more times."""
+    for attempt in range(retries + 1):
+        log(f"queue start ({len(configs)} configs, parallel {parallel}, attempt {attempt + 1})")
+        rc = subprocess.call([sys.executable, "-u", "scripts/run_queue.py", "--parallel", str(parallel), *configs], cwd=ROOT)
+        log(f"queue end, exit {rc}")
+        if rc == 0:
+            return True
+    return False
+
+
+def is_done(run_id: str) -> bool:
+    return (ROOT / "runs" / run_id / "DONE").exists()
 
 
 def final_val(run_id: str) -> float:
@@ -94,13 +102,16 @@ def main():
 
     # ---------------- wave 1 (longest jobs first to shorten the wall clock)
     sweep = [f"configs/lr_sweep/sweep_{s}_lr{lr_tag(lr)}.yaml" for s in ["xl", "m", "xs"] for lr in LRS]
-    if not queue(["configs/model_xl.yaml", *sweep], args.parallel):
-        log("wave 1 had failures; continuing with the runs that finished (check runs/queue logs)")
+    queue(["configs/model_xl.yaml", *sweep], args.parallel)
+    missing = [f"sweep_{s}_lr{lr_tag(lr)}" for s in SWEPT for lr in LRS if not is_done(f"sweep_{s}_lr{lr_tag(lr)}")]
+    if missing:
+        log(f"STOP: sweep runs not finished after retries: {missing}. Not choosing LRs from incomplete runs.")
+        sys.exit(1)
 
     # ---------------- LR choice
     best, table = {}, {}
     for s in SWEPT:
-        losses = {lr: final_val(f"sweep_{s}_lr{lr_tag(lr)}") for lr in LRS}
+        losses = {lr: final_val(f"sweep_{s}_lr{lr_tag(lr)}") for lr in LRS}  # all DONE (checked above)
         table[s] = {lr_tag(k): v for k, v in losses.items()}
         ok = {k: v for k, v in losses.items() if not math.isnan(v)}
         if not ok:
@@ -128,7 +139,7 @@ def main():
     jobs = []
     order = (["xxl"] if args.xxl else []) + ["xl", "l", "m", "s", "xs"]
     for s in order:
-        if s == "xl" and math.isclose(lr_for["xl"], 2e-3):
+        if s == "xl" and math.isclose(lr_for["xl"], 2e-3) and is_done("xl_baseline"):
             log("XL best LR is 2e-3: xl_baseline doubles as the XL main run")
             continue
         jobs.append((f"main_{s}", s, 0))
