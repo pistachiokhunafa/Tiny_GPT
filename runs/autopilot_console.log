@@ -70,3 +70,4 @@ queue finished; failed: none
 20:09:41 FAIL  main_l (exit 1), see runs/main_l/train.log
 20:40:22 done  main_xs
 20:40:22 done  main_xs_seed1
+20:55:32 done  main_s
