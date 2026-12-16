@@ -11,6 +11,7 @@ import dataclasses
 import json
 import os
 import random
+import re
 import time
 from pathlib import Path
 
@@ -134,14 +135,27 @@ def evaluate(model, batches, amp) -> float:
 class Logger:
     """CSV always; W&B when enabled and available."""
 
-    def __init__(self, run_dir: Path, cfg: TrainConfig, meta: dict, resume: bool):
+    def __init__(self, run_dir: Path, cfg: TrainConfig, meta: dict, start_step: int):
+        """start_step = step training continues from (0 = fresh run). Rows logged after that step by an
+        earlier, interrupted attempt are dropped so the CSV never holds duplicate steps."""
         self.path = run_dir / "metrics.csv"
         self.fields = ["step", "tokens", "train_loss", "val_loss", "lr", "grad_norm", "tokens_per_sec", "gpu_mem_gb"]
-        new = not (resume and self.path.exists())
-        self.f = open(self.path, "w" if new else "a", newline="")
+        keep = []
+        if start_step > 0 and self.path.exists():
+            keep = [r for r in csv.DictReader(open(self.path)) if int(r["step"]) <= start_step]
+        self.f = open(self.path, "w", newline="")
         self.w = csv.DictWriter(self.f, fieldnames=self.fields)
-        if new:
-            self.w.writeheader()
+        self.w.writeheader()
+        self.w.writerows(keep)
+        self.f.flush()
+        samples = run_dir / "samples.md"
+        if samples.exists():
+            if start_step == 0:
+                samples.unlink()
+            else:  # drop sample sections written after the resume point
+                parts = re.split(r"(?m)^(?=\n?## step )", samples.read_text())
+                samples.write_text("".join(p for p in parts
+                                           if not (m := re.search(r"## step (\d+)", p)) or int(m.group(1)) <= start_step))
         self.wandb = None
         if cfg.wandb:
             try:
@@ -221,7 +235,7 @@ def train(cfg: TrainConfig, resume: bool = False, stop_at: int | None = None, qu
             "total_params": model.num_params(False), "amp_dtype": str(amp.dtype)}
     (run_dir / "config.yaml").write_text(yaml.safe_dump({"train": dataclasses.asdict(cfg),
                                                          "model": dataclasses.asdict(mcfg), "meta": meta}))
-    logger = Logger(run_dir, cfg, meta, resume)
+    logger = Logger(run_dir, cfg, meta, start)
     if not quiet:
         print(json.dumps(meta), flush=True)
 
