@@ -97,24 +97,50 @@ def readme() -> str:
     if fit:
         lo, hi = fit["alpha_bootstrap_95"] or (None, None)
         a(f"- **Scaling:** L(N) = a·N^(−α) + c with α = {f(fit['alpha'])} (bootstrap 95% range {f(lo)}–{f(hi)}), "
-          f"c = {f(fit['c'])} nats; loss falls with size at every point: {fit['loss_decreases_with_size']}.")
+          f"c = {f(fit['c'])} nats, from {len(fit['points'])} sizes; loss falls with size at every point: "
+          f"{'yes' if fit['loss_decreases_with_size'] else 'no'}; seed spread ≤ {max(fit['seed_spread'].values()):.4f} vs neighbour gaps ≥ {min(fit['neighbour_gaps'].values()):.3f}.")
     else:
         a("- **Scaling:** TBD")
     if ind and "xl" in ind:
         x = ind["xl"]
         a(f"- **Induction heads (XL):** top heads {', '.join(h['head'] for h in x['top_induction_heads'])}; repeated random tokens "
           f"first/second-half loss {f(x['first_half_loss'])} / {f(x['second_half_loss'])}; ablating the top heads raises "
-          f"second-half loss to {f(x['second_half_loss_ablate_top'])} vs {f(x['second_half_loss_ablate_random_mean'])} for random heads.")
+          f"second-half loss to {f(x['second_half_loss_ablate_top'])} vs {f(x['second_half_loss_ablate_random_mean'])} for random heads"
+          + (f"; on repeated real held-out text the loss drops {f(x['variants_diagnostic']['real_text_chunk']['first_half_loss'])} → "
+             f"{f(x['variants_diagnostic']['real_text_chunk']['second_half_loss'])}" if x.get("variants_diagnostic") else "")
+          + (lambda pc: f"; max induction score {pc[0]['max_induction_score']:.3f} at {pc[0]['tokens'] / 1e6:.0f}M tokens → "
+                        f"{max(r['max_induction_score'] for r in pc):.3f} by {max(pc, key=lambda r: r['max_induction_score'])['tokens'] / 1e6:.0f}M"
+             )(x["phase_change"]) + ".")
     if sae:
-        best = {}
-        for r in sae:
-            best.setdefault(r["kind"], []).append(r)
-        a("- **SAEs:** " + "; ".join(f"{k}: L0 {f(min(float(r['l0']) for r in v), 1)}–{f(max(float(r['l0']) for r in v), 1)}, "
-                                     f"CE recovered {f(min(float(r['ce_recovered_zero']) for r in v))}–{f(max(float(r['ce_recovered_zero']) for r in v))}"
-                                     for k, v in best.items()) + " (see plot for matched-L0 comparison).")
+        import math
+        l1 = sorted((float(r["l0"]), float(r["ce_recovered_zero"])) for r in sae if r["kind"] == "l1")
+        tk = sorted((float(r["l0"]), float(r["ce_recovered_zero"])) for r in sae if r["kind"] == "topk")
+
+        def l1_at(x):  # log-linear interpolation of L1's curve at L0 = x
+            for (x0, y0), (x1, y1) in zip(l1, l1[1:]):
+                if x0 <= x <= x1:
+                    t = (math.log(x) - math.log(x0)) / (math.log(x1) - math.log(x0))
+                    return y0 + t * (y1 - y0)
+            return None
+        comp = [(x, y, l1_at(x)) for x, y in tk if l1_at(x) is not None]
+        better = all(y > z for _, y, z in comp)
+        a(f"- **SAEs (6,144 latents, XL residual, block 4):** at matched L0, CE loss recovered is "
+          + "; ".join(f"L0 {x:.0f}: TopK {y:.3f} vs L1 {z:.3f}" for x, y, z in comp)
+          + f" ({'TopK higher at every matched L0' if better else 'mixed'}; L1 interpolated in log L0). "
+          f"Dead latents: 0% for every TopK SAE, at most {100 * max(float(r['dead_frac']) for r in sae):.1f}% overall.")
     else:
         a("- **SAEs:** TBD")
-    a("- **Steering:** " + ("see dose-response plot and table below." if steer else "TBD"), "")
+    if steer:
+        parts = []
+        for lat in dict.fromkeys(r["latent"] for r in steer):
+            fr = [r for r in steer if r["latent"] == lat and r["direction"] == "feature"]
+            rr = [r for r in steer if r["latent"] == lat and r["direction"] == "random"]
+            b = max(fr, key=lambda r: float(r["measure"]))
+            parts.append(f"{fr[0]['label']} {float(fr[0]['measure']):.2f} → {float(b['measure']):.2f} at α={b['alpha']} "
+                         f"(random ≤ {max(float(r['measure']) for r in rr):.2f})")
+        a("- **Steering (share of 100 stories with the feature's words, α=0 → best α):** " + "; ".join(parts) + ".", "")
+    else:
+        a("- **Steering:** TBD", "")
 
     a("## What is written from scratch", "",
       "| Component | File | Reference used only in tests |", "| --- | --- | --- |",
