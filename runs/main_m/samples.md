@@ -123,3 +123,97 @@ They decided to climb the truck. They climbed up the ladder and climbed up the l
 But then, they heard a loud noise. It was a big dog. The dog was barking and jumping. It looked very loud. Lily and Tom were scared. They ran to their dad.
 
 "Dad,
+
+## step 2000 (val 1.96235)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine. One day, she saw a shiny thing on the ground. It was a shiny thing! 
+
+Lily picked up the thing and showed it to her friend, Timmy. They both wanted to play with the shiny thing. Lily didn't want to share, but she was selfish. She said, "I have a toy that we don't belong to you."
+
+Timmy felt sad and wished he could play with it. But Lily knew she was wrong. She felt sad and missed the shiny thing. But then
+
+> Lily and Tom are friends. They like to play together in the park. One day, they go to the park with their moms. The park is big and soft.
+
+The park is big and blue. Tom and Mia want to go. They run to the swings. But the slide is very high. They slide down fast. They go fast and slow. It goes fast and loud.
+
+"Hey, stop, stop!" Tom shouts. "The slide is too fast and too fast!"
+
+Lily pushes away. She is sad. She wishes she had listened to Tom. She miss
+
+## step 2250 (val 1.94558)
+
+> Once upon a time, there was a family. Weed was a good family. Everyone wanted to learn more and more.
+
+One sunny day, the family went to the park. The birds and animals were looking for the special thing.
+
+The family was so excited! They decided to have a picnic. All the family brought a picnic food for their dinner.
+
+When they were done, they brought their picnic food. They ate and had a great time. The family thanked the family for the picnic and the family said it was the most perfect food they ever had.
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big slide. They want to go on the slide and slide down.
+
+"Look, Tom, let's go on the slide!" Lily says. She runs to the slide.
+
+"OK, let's go!" Tom says. He jumps on the slide. He goes first. It goes very fast and laughs.
+
+"Ready, Tom!" Lily says. She runs to the slide. She goes first. She goes first. She sits down and slides down. She feels proud.
+
+## step 2500 (val 1.93049)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and eat yummy treats. One day, she was playing with her mommy when she tripped and hurt her knee. 
+
+Lily's mommy came outside and picked her up. She was sweating the ground with a towel and then said, "Mommy, I'm so glad I fell and hurt my knee." 
+
+Lily's mommy said, "Don't worry, we'll put some ice on your knee to make it better and that will make it better." 
+
+Lily took a deep breath and said, "Thank you,
+
+> Lily and Tom are friends. They like to play in the park. It is a sunny day outside. They see flowers and trees and flowers. They are happy.
+
+One day, they see a big red ball. The ball is high and low. Lily and Tom want to play with it.
+
+"Let's play with the ball!" Tom says. "It is so high and fun!"
+
+"No, it is too high and too dark," Lily says. "I like the ball very much."
+
+They start to argue. They do not notice. They want to play
+
+## step 2750 (val 1.91822)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and run around in the grass. One day, she saw a big, round bug crawling on a leaf. She picked it up and gave it to her mom.
+
+Her mom said, "Wow, that bug looks like it's in a tree! Would you like to come inside?"
+
+Lily was excited and said, "Yes, please!"
+
+Her mom helped her open the leaf and out came out. They were so happy to see the bug.
+
+Lily took the bug out of the tree
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. It is very high and the park is taller.
+
+"Let's go there, Lily!" Tom says. He runs to the hill and climbs up fast. But he does not see the slide. He sees something else.
+
+"Tom, look!" Lily says. She wants to go on it. She holds Tom's hand. They walk slowly.
+
+"OK, Lily!" Tom says. He runs to the slide. He wants to try.
+
+But Tom
+
+## step 3000 (val 1.90936)
+
+> Once upon a time, there was a lazy dog. He always wanted to play in the yard. One day, he heard a loud boom. He peeked out from behind and saw a big stick lying on the ground. He was so excited. He had never seen a boom before.
+
+The dog tried to pull the stick, but it was too heavy. So he tried and tried, but he just couldn't. Then, he had an idea. He held a stick and pulled the stick. The stick felt so much better and he managed to pull it out.
+
+The dog was so happy
+
+> Lily and Tom were playing in the park. They liked to swing on the big slide. They saw a big slide, a swing, and a sandbox. They wanted to go on the slide.
+
+"Let's go on the slide!" Tom said. "Maybe we can fly on the hill!"
+
+"OK, let's go!" Lily said. They ran to the slide and climbed on the slide. They felt free and happy.
+
+"Let's go on the slide!" Tom said. "Maybe we can have some fun if we want!"
+
+"OK, but we have to

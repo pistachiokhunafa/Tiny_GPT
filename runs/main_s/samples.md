@@ -162,3 +162,149 @@ Maria and Maria said, "I'm so glad that you could help the butterfly. Please don
 "Wow, Ben, it is very fun!" Lila says. She throws some balls and balls at a ball. Ben throws the balls too. They are having fun and making a ball.
 
 But then, a big dog
+
+## step 2750 (val 1.99166)
+
+> Once upon a time, there was a girl. She was very excited to dress up in her pink dress.
+
+The next day, she took her mommy to the park and went to the park. Suddenly, she saw a little boy who was crying.
+
+She looked around to find him, but he couldn't find Timmy. She looked and looked, but she couldn't find him.
+
+Suddenly, she saw a little boy holding a tip of her dress. He was so small that he only had one dress. He looked sad.
+
+Just then, the little girl heard him and came
+
+> Lily and Tom were playing in the park with their toys. They liked to pretend they were heroes and shoot arrows. They had a map that matched their house that matched them with stickers and a flashlight and a flashlight.
+
+"Look, Lily, we made a big fort!" Tom said.
+
+"Yes, Tom, that is perfect. We can make a wefree house." Lily said.
+
+They put some paper and tape and a crayon and a stick and some paper and piggy sheet and a book. They tied a yellow sheet around the windows and door
+
+## step 3000 (val 1.98376)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her friends. One day, she found a big, hairy bug and wanted to catch it.
+
+Lily was very happy and showed the bug to her friends. They all wanted to play with the bug too. Lily showed them to her friends, Timmy and they made a ball for them.
+
+Suddenly, Lily's friend Billy came over and saw that Timmy was hiding under the creek. "Hey!" shouted Lily. "Do you want to play with me?" asked Billy. Lily didn't
+
+> Lily and Tom were playing in the park. They liked to swing on the swing and slide. But they could not see the big dog that was watching them. They did not listen to the dog or the dog.
+
+"Let's go for a walk!" Tom said to Lily. "Maybe we can go on the swings or the slide or the sandbox. We have to go and see the dog."
+
+"Or a big dog!" Lily said. "Let's go, but we have to stay here."
+
+They ran to the swing and started to go. They pushed the swing and
+
+## step 3250 (val 1.97082)
+
+> Once upon a time, there was a little girl named Lily. She loved to play in the garden and find new flowers. One day, she found a big, pretty flower and decided to take it with her. She picked it up and put it in her pocket. 
+
+As she continued to play, she noticed a dark storm in the sky. She didn't see the lightning coming from the sky. She felt scared and hope that her flower had come back. 
+
+Lily went to the doctor and asked if she could help. The doctor said she would be fine. Lily was happy to help and gave
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food. Lily had a big jar and a broom. They also had a chairs who liked to use the jar.
+
+"Let's make a cake!" Lily said. She put the jar on a table and said, "OK, let's make a cake."
+
+"OK!" Tom said. They got some flour and sugar. They mixed and mixed until they were done. Then they looked in the oven and touched the vase. They smiled and enjoyed their cake.
+
+But then they
+
+## step 3500 (val 1.96132)
+
+> Once upon a time, there was a girl. She was very excited to dress up in her amazing dress.
+
+The next day, she took her mommy to the park and found a beautiful dress. She went to take the dress and put it on.
+
+When she arrived at the park, she saw a big red ball. She ran upstairs and climbed into it. When she looked inside she saw it was a big blue rug. It looked so pretty and pretty!
+
+Lucy couldn't believe that the rug was so colourful. She ran outside and hugged it close. She twirled around and around
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree. It is green and furry. They want to climb the tree and find food.
+
+"Let me climb the tree," Tom says. "It looks so pretty."
+
+"OK," Lily says. "But be careful. It is very hard. It can break easily."
+
+They climb the tree and start to climb the tree. They see a big, red animal. The animal is brown and has a shiny thing on its trunk. It is a bone.
+
+"
+
+## step 3750 (val 1.95222)
+
+> Once upon a time, there was a little girl named Lily. She loved to go on adventures with her family. One day, she was walking in the forest when she came upon a mushroom. She was very excited and she started to climb it. Her family helped her climb the mushroom gently.
+
+As she was climbing, she noticed that her family had stolen her! She was very excited and ran to find her family. 
+
+Suddenly, she saw a big tree with lots of leaves. She thought it looked so pretty and decided to climb the tree and find the mushroom. She climbed the tree
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big tree with many branches. They wanted to climb it and see the world.
+
+"Let's climb the tree and see the view," said Lily.
+
+"OK," said Tom for a short time.
+
+They both climbed the tree and climbed the tree.
+
+Suddenly, a man came over and saw them. He was angry and worried. He said, "What are you doing, kids? You are burning my arm! You are not allowed to climb the tree!"
+
+
+
+## step 4000 (val 1.94727)
+
+> Once upon a time, there was a little girl. She was very excited because today she was going to the zoo with her family. But first, they had an idea. They decided to be a little girl and the little girl was so excited. Her family had a big garden full of colourful flowers, and they would always remember it.
+
+The little girl and her family had a lot of fun, but they wanted to be safe. 
+
+The little girl held her mom's hand and they went to the zoo. They drove to the zoo and found a lot of animals. They were very happy and had
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red fruits. Lily wants to eat some fruits.
+
+"Let's make some fruit," Tom says. "Let's look good and make some lemons."
+
+Lily nods and runs to the tree. They run to the lemons and pick some lemons. They make a green fruit with them.
+
+Lily and Tom share and have fun. They pick a big cookie, a big cookie, and a napkin. They are yummy.
+
+They eat more lemons
+
+## step 4250 (val 1.93417)
+
+> Once upon a time, there was a girl. She was very enthusiastic. She wanted to go out and explore the world. She hopped through the grass and made an itch and went faster and faster. Suddenly, the bunny came out of her hiding place.
+
+She looked around and saw that other animals were chasing. She laughed and said, "Stay and none of us can take us?"
+
+The rabbit didn't answer. The girl felt sad and lonely. She didn't know what to do. Then she had an idea.
+
+She grabbed her pink dress and went out to the forest
+
+> Lily and Tom were friends who liked to play in the park. One day, Lily and Tom went to the park with their mom. Lily was thirsty and looked at the coffee. But there was a problem. The coffee was on the ground and they were too sour. They tried to make the coffee, but it was hard.
+
+Lily saw Tom and he was sad. She ran to him and said, "Tom, you are too big. He should be nice and nice."
+
+Tom and Lily smiled and went to the coffee table.
+
+## step 4500 (val 1.92957)
+
+> Once upon a time, there was a little girl named Anna. Anna loved to go on adventures and learn new things. One day, she found a book in her closet. She was curious and excited.
+
+She asked her mom, "Can I read it, Mom?"
+
+Her mom smiled and answered, "Yes, but you have to be careful and watch what I read."
+
+Anna was excited and asked, "Can I read this book?"
+
+Her mom replied, "Yes, but only if you read it." 
+
+Anna took a deep breath and opened the book. Inside,
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches and leaves. They want to climb the tree and have fun.
+
+"Let of climb the tree and touch the branch." Lily says. She is independent. She takes a branch and holds the branch. She gives the branch to Tom. She holds her arm and wears a little bit. She holds the branch and walks it gently.
+
+Tom walks slowly to the branch. He holds the branch and pulls it down. He feels the branch shake. He falls to the ground
