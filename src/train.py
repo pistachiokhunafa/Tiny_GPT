@@ -54,6 +54,7 @@ class TrainConfig:
     seed: int = 0
     device: str = "auto"
     compile: bool = True
+    data_on_gpu: bool = True          # copy train.bin to the GPU once (int16, ~1 GB)
     wandb: bool = True
     wandb_project: str = "tinylm-sae"
     wandb_group: str = "phase-2"
@@ -185,7 +186,8 @@ def train(cfg: TrainConfig, resume: bool = False, stop_at: int | None = None, qu
 
     opt = AdamW(param_groups(model, cfg.weight_decay), lr=cfg.lr, betas=(cfg.beta1, cfg.beta2))
     scaler = torch.amp.GradScaler("cuda") if amp.use_scaler else None
-    loader = MemmapLoader(data_dir / "train.bin", mcfg.ctx_len, cfg.batch_size, str(device), seed=cfg.seed)
+    loader = MemmapLoader(data_dir / "train.bin", mcfg.ctx_len, cfg.batch_size, str(device), seed=cfg.seed,
+                          on_device=cfg.data_on_gpu and device.type == "cuda")
     # fixed validation batches, the same at every eval
     vl = MemmapLoader(data_dir / "val.bin", mcfg.ctx_len, cfg.batch_size, str(device), seed=1234)
     val_batches = [vl.get_batch() for _ in range(cfg.eval_batches)]
