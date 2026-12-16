@@ -268,7 +268,7 @@ Each phase has: **Build**, **Tests (must pass)**, **Success check**, **Outputs**
 
 **Feature study**
 - For the best TopK SAE: top 20 activating contexts for 40 random live latents and the 10 most frequently active, with the firing token highlighted, written to `results/features/`.
-- Vishal labels them (Claude may propose labels, marked as proposals). Record how many are clearly single-meaning, mixed, or unclear.
+- Claude labels them (plan change approved by Vishal on 2026-12-16, to finish overnight); labels are marked as Claude's and Vishal reviews them afterwards. Record how many are clearly single-meaning, mixed, or unclear.
 - Activation histograms and logit effects (decoder direction × unembedding: top promoted and suppressed tokens) for each labelled feature.
 
 **Tests**
@@ -287,7 +287,7 @@ Each phase has: **Build**, **Tests (must pass)**, **Success check**, **Outputs**
 ### Phase 6: Causal steering and ablation
 
 **Experiments**
-1. Pick 5 clearly labelled features (Vishal approves the list). Examples of what to look for: sadness, a character name, dialogue/quotes, story endings.
+1. Pick 5 clearly labelled features (Claude picks them, plan change approved by Vishal on 2026-12-16; Vishal reviews afterwards and any swapped feature is re-run). Examples of what to look for: sadness, a character name, dialogue/quotes, story endings.
 2. **Pre-register the measures** in `results/steering_plan.md` **before** generating: for each feature, a fixed automatic measure (e.g. sadness: share of stories containing any word from a fixed list; name: share of stories using that name).
 3. **Steering:** during generation, add α × (feature decoder direction) to the residual stream at the SAE's layer at every position. α ∈ {0, 2, 4, 8, 16} × the feature's mean activation when active. 100 stories per setting from a fixed set of prompts and seeds.
 4. **Control:** a random direction with the same norm, same α values.

@@ -109,6 +109,7 @@ def main():
         (ROOT / "runs" / "sae_main" / "DONE").touch()
 
     run(["-m", "src.sae.eval_sae", "--run", "sae_main"])
+    run(["-m", "src.sae.features", "--run", "sae_main", "--sae", "topk_k32"])
     log("phase 5 training + eval finished")
 
     if xxl_proc is not None:
