@@ -1,0 +1,65 @@
+import json
+
+import numpy as np
+import torch
+
+from src.model.gpt import GPT, GPTConfig
+from src.optim.adamw import AdamW, param_groups
+from src.train import TrainConfig, train
+
+
+def make_data(d, n=50_000, vocab=256):
+    d.mkdir(parents=True, exist_ok=True)
+    rng = np.random.default_rng(0)
+    rng.integers(0, vocab, n).astype(np.uint16).tofile(d / "train.bin")
+    rng.integers(0, vocab, n // 10).astype(np.uint16).tofile(d / "val.bin")
+    (d / "meta.json").write_text(json.dumps({"vocab_size": vocab, "train_tokens": n, "val_tokens": n // 10}))
+
+
+def tiny_cfg(tmp_path, run_id):
+    return TrainConfig(
+        run_id=run_id, model=dict(d_model=32, n_layers=2, n_heads=2, ctx_len=16),
+        data_dir=str(tmp_path / "data"), out_dir=str(tmp_path / "ckpt"), runs_dir=str(tmp_path / "runs"),
+        batch_size=4, grad_accum=2, max_steps=50, lr=3e-3, eval_every=20, eval_batches=2, log_every=5,
+        ckpt_every=1000, sample_prompts=[], seed=0, device="cpu", compile=False, wandb=False,
+    )
+
+
+def test_overfit_one_batch():
+    torch.manual_seed(0)
+    model = GPT(GPTConfig(d_model=128, n_layers=2, n_heads=4, ctx_len=32, vocab_size=256))
+    opt = AdamW(param_groups(model, 0.0), lr=3e-3)
+    x = torch.randint(0, 256, (8, 32))
+    y = torch.randint(0, 256, (8, 32))
+    for _ in range(400):
+        _, loss = model(x, y)
+        opt.zero_grad()
+        loss.backward()
+        opt.step()
+        if loss.item() < 0.1:
+            break
+    assert loss.item() < 0.1, loss.item()
+
+
+def test_resume_matches_uninterrupted(tmp_path):
+    make_data(tmp_path / "data")
+    full = train(tiny_cfg(tmp_path, "full"), quiet=True)
+    first = train(tiny_cfg(tmp_path, "split"), stop_at=25, quiet=True)
+    second = train(tiny_cfg(tmp_path, "split"), resume=True, quiet=True)
+    assert len(full) == 50 and len(first) == 25 and len(second) == 25
+    np.testing.assert_allclose(first + second, full, rtol=0, atol=1e-6)
+    rows = (tmp_path / "runs" / "split" / "metrics.csv").read_text().strip().splitlines()
+    assert rows[0].startswith("step,") and rows[-1].startswith("50,")
+
+
+def test_training_reduces_loss_on_structured_data(tmp_path):
+    d = tmp_path / "data"
+    d.mkdir()
+    seq = np.tile(np.arange(64, dtype=np.uint16), 2000)     # perfectly predictable sequence
+    seq.tofile(d / "train.bin")
+    seq[:5000].tofile(d / "val.bin")
+    (d / "meta.json").write_text(json.dumps({"vocab_size": 256, "train_tokens": len(seq), "val_tokens": 5000}))
+    cfg = tiny_cfg(tmp_path, "learn")
+    cfg.max_steps = 200
+    losses = train(cfg, quiet=True)
+    assert np.mean(losses[-10:]) < 0.5 * losses[0], (losses[0], losses[-10:])
