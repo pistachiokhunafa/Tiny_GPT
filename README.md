@@ -4,9 +4,9 @@ A GPT-style language model written from scratch in PyTorch (own byte-level BPE t
 
 ## Headline results
 
-- **Scaling:** L(N) = a·N^(−α) + c with α = 0.218 (bootstrap 95% range 0.100–0.530), c = 0.913 nats; loss falls with size at every point: True.
+- **Scaling:** L(N) = a·N^(−α) + c with α = 0.234 (bootstrap 95% range 0.157–0.385), c = 0.969 nats; loss falls with size at every point: True.
 - **Induction heads (XL):** top heads 3.3, 4.2, 5.5; repeated random tokens first/second-half loss 13.831 / 12.293; ablating the top heads raises second-half loss to 12.954 vs 12.443 for random heads.
-- **SAEs:** l1: L0 3.2–30.7, CE recovered 0.801–0.980; topk: L0 16.0–128.0, CE recovered 0.984–0.996; batchtopk: L0 32.2–32.2, CE recovered 0.989–0.989 (see plot for matched-L0 comparison).
+- **SAEs:** l1: L0 3.2–385.9, CE recovered 0.801–0.995; topk: L0 16.0–128.0, CE recovered 0.984–0.996; batchtopk: L0 32.2–32.2, CE recovered 0.989–0.989 (see plot for matched-L0 comparison).
 - **Steering:** see dose-response plot and table below.
 
 ## What is written from scratch
@@ -69,8 +69,9 @@ Shared vocabulary entries: 4094 of 4095. Tokens: train 486,015,483, val 4,886,64
 | main_l | L | 0 | 4,820,224 | 0.0035 | 1.5381 |
 | main_l_seed1 | L | 1 | 4,820,224 | 0.0035 | 1.5369 |
 | xl_baseline | XL | 0 | 10,621,824 | 0.002 | 1.4467 |
+| main_xxl | XXL | 0 | 24,912,384 | 0.00264 | 1.3636 |
 
-Seed spread: {'xs': 0.003689999999999749, 'l': 0.0012400000000001299}; neighbour gaps: {'xs->s': 0.2567, 's->m': 0.1197, 'm->l': 0.0992, 'l->xl': 0.0914}.
+Seed spread: {'xs': 0.003689999999999749, 'l': 0.0012400000000001299}; neighbour gaps: {'xs->s': 0.2567, 's->m': 0.1197, 'm->l': 0.0992, 'l->xl': 0.0914, 'xl->xxl': 0.0831}.
 
 LR sweep (final val loss at 20% of a pass): XS {'1e-3': 2.2919, '2e-3': 2.18693, '4e-3': 2.13351, '8e-3': 2.16504}; M {'1e-3': 1.86875, '2e-3': 1.81507, '4e-3': 1.78641, '8e-3': 1.78613}; XL {'1e-3': 1.65275, '2e-3': 1.62901, '4e-3': 1.63184, '8e-3': 2.94483}.
 
@@ -115,6 +116,9 @@ Diagnostic variants of the repeat test (not the headline protocol):
 | topk_k64 | topk | 64 | 64.0 | 0.079 | 0.993 | 0.990 | 0.0% |
 | topk_k128 | topk | 128 | 128.0 | 0.051 | 0.996 | 0.994 | 0.0% |
 | batchtopk_k32 | batchtopk | 32 | 32.2 | 0.099 | 0.989 | 0.985 | 0.0% |
+| l1_lam1 | l1 | 1.0 | 56.6 | 0.114 | 0.985 | 0.980 | 0.0% |
+| l1_lam0.6 | l1 | 0.6 | 157.1 | 0.080 | 0.991 | 0.987 | 0.0% |
+| l1_lam0.35 | l1 | 0.35 | 385.9 | 0.050 | 0.995 | 0.993 | 0.0% |
 
 Feature study (`topk_k32`, 50 latents): 38 single-meaning, 8 mixed, 4 unclear. Labels by Claude (not yet reviewed by Vishal).
 
