@@ -21,3 +21,7 @@
 2026-12-16 22:48:35 XXL queue exit -15 (attempt 1)
 2026-12-16 23:25:06 STEERING_FINISHED exit 0
 2026-12-17 00:01:00 L1_EXTRA_FINISHED
+2026-12-17 00:13:15 XXL queue exit 0 (attempt 2)
+2026-12-17 00:13:15 re-running the scaling fit with XXL
+2026-12-17 00:13:23 scaling (with XXL) exit 0
+2026-12-17 00:13:23 ALL OVERNIGHT GPU WORK FINISHED

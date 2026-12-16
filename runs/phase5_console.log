@@ -347,3 +347,7 @@ step 24400/24414 32,251 tok/s | l1_L0target10: L0 3.1 FVU 0.45829 dead 0.0 | l1_
 wrote 50 feature reports to /root/tinylm-sae/results/features/topk_k32
 2026-12-16 22:48:35 phase 5 training + eval finished
 2026-12-16 22:48:35 XXL queue exit -15 (attempt 1)
+2026-12-17 00:13:15 XXL queue exit 0 (attempt 2)
+2026-12-17 00:13:15 re-running the scaling fit with XXL
+2026-12-17 00:13:23 scaling (with XXL) exit 0
+2026-12-17 00:13:23 ALL OVERNIGHT GPU WORK FINISHED

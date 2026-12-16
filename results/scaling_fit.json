@@ -1,14 +1,14 @@
 {
   "form": "L(N) = a * (N/1e6)^(-alpha) + c, N = non-embedding params",
-  "a": 0.8901422634070335,
-  "alpha": 0.21814804779644348,
-  "c": 0.9129141568490926,
+  "a": 0.8328684927834793,
+  "alpha": 0.2338189691423765,
+  "c": 0.9685970233973383,
   "alpha_bootstrap_95": [
-    0.09959813767984939,
-    0.5303639832894422
+    0.15738016073935074,
+    0.3848254399634606
   ],
-  "bootstrap_reps_ok": 1804,
-  "bootstrap_reps_failed": 196,
+  "bootstrap_reps_ok": 1958,
+  "bootstrap_reps_failed": 42,
   "bootstrap_method": "resample (N, L) points with replacement, refit; reps with < 3 distinct sizes skipped",
   "loss_decreases_with_size": true,
   "seed_spread": {
@@ -19,7 +19,8 @@
     "xs->s": 0.25670999999999977,
     "s->m": 0.11965000000000003,
     "m->l": 0.09921000000000002,
-    "l->xl": 0.09139999999999993
+    "l->xl": 0.09139999999999993,
+    "xl->xxl": 0.08311000000000002
   },
   "points": [
     {
@@ -46,6 +47,11 @@
       "size": "xl",
       "N": 10621824,
       "val_loss": 1.4467
+    },
+    {
+      "size": "xxl",
+      "N": 24912384,
+      "val_loss": 1.36359
     }
   ]
 }
