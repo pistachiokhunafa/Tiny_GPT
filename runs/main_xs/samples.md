@@ -302,3 +302,234 @@ Suddenly, the curtain started to rain. The music started to rain and it was gett
 They run to the hill. They reach the medal. They walk around the park. They run and jump and slide. They have a medal. They are happy.
 
 But then, Tim is not a medal. It is a medal. It is a medal. It is his medal. It is red and blue. It has a
+
+## step 4250 (val 2.1567)
+
+> Once upon a time, there was a girl. She was lonely. She wanted to be lonely. So she decided to go for a walk. She looked all around the meadow and found lots of trees and flowers. She was feeling special and happy.
+
+The girl continued walking until she heard a loud noise. She saw a big tree with a sign. It said, "Hello! I am here to be here!" The girl was so excited he said, "What's that?" The girl said, "That's my name, I am a lion. You will come up to the tree and help."
+
+
+> Lily and Tom are friends were friends. They liked to play with toys in the park. One day, they found a big box with many toys. They wanted to play with it.
+
+They ran to the box and looked for some toys. Lily wanted to play with them, but Tom did not have any toys. Lily felt angry and sad. She took Tom and Lily to him and they said, "Hey, stop, Tom!"
+
+Tom and Lily were scared. They did not like the fight. They did not listen.
+
+Mom smiled. She said, "No, I want Tom
+
+## step 4500 (val 2.14914)
+
+> Once upon a time, there was a little girl named Anna. Anna loved to play with her toys and draw with her toys. One day, Anna's mommy said it was time for bed. Anna was sad and didn't understand what she did. Her mommy said it was too hard for her.
+
+Anna tried to explain that the to herself, but her mommy said it was too loud. Anna felt sad and wanted to be her friend. The mommy told her that it was good to stay away from the window and not be so anxious. 
+
+The next day, Anna went to the store to buy a
+
+> Lily and Tom are playing in the park. She sees a swing on the ground. She wants to ride it.
+
+"Look, Tom, I can ride the swing and swing on the swings and slide down the slide. Can we go back to the park?" Sara says.
+
+"Sure, you can go!" Tom says.
+
+They run to the swing and slide on the swings. They play on the swings and slide down the slide. They slide down the slide, up the hill, and the sandbox. They go down the slide and climb the slide. They feel the wind on their
+
+## step 4750 (val 2.14834)
+
+> Once upon a time, there was a little girl named Lily. She loved to go on adventures with her mommy and daddy. One day, they went on a trip to a big hotel. They climbed up and down, feeling happy and proud.
+
+When they got to the hotel, they saw a big truck! Timmy was so excited and ran towards the truck. But when they were were, Timmy's mommy asked her to help her get the truck back. Together, they went to the truck and asked if they could go. Timmy was so excited and they agreed it would go.
+
+When they
+
+> Lily and Tom was playing in the kitchen with Mom. They liked to pretend they were making cookies and cookies. Lily had a cookie with her. Mom said they could make a cookie for them who liked to eat them and make cookies.
+
+"Mom, can we taste them?" she asked. They took a bite and said, "This is hot and tasty. It is big and loud. Let's wash it and let it eat."
+
+Tom and Lily went to get some cookies. Mom said, "Sure, let's go and find some cookies. And then, we can eat hot chocolate.
+
+## step 5000 (val 2.14472)
+
+> Once upon a time, there was a little girl. She was very excited because it was the most special thing she had ever seen. But when she got to the door, she found it was a beautiful box. She opened the box and found a tiny box inside. She opened the box and saw a shiny shiny toy inside. It was a shiny, shiny rock.
+
+The box opened open and inside was a shiny toy. The toy did not know what was inside. It was a key and the key and it was locked. The box opened open and the box was unlocked. Inside the box were a
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree. It has a picture of a star on it.
+
+"Wow, look at this!" Lily says. "It is so pretty!"
+
+"Wait to see it!" Tom says. "Maybe it is a star!"
+
+"Maybe it is a star," Lily says. "Or a star!"
+
+Tom is curious. He knows what is there is a star. He has a star on it. He points at it. It is the star. Tom
+
+## step 5250 (val 2.13532)
+
+> Once upon a time, there was a girl. She was very excited to explore the world around her. One day, she saw a shiny thing in the sky. It was a shiny object! It was a shiny penny! She was so excited. She picked it up and showed the penny to her mom.
+
+But as she was looking, her mom had to tell her what happened. "Oh, what happened?" she asked. 
+
+Her mom looked at her and said, "Oh, that's a coin. It's about an ancient metal object. You can't have any money." 
+
+Lily
+
+> Lily and Tom was playing in the kitchen. She put on her apron and her mom made the dishwasher. She took some pieces and made a picture with a spoon. She used the fork to make one for bed and a spoon.
+
+"Look at me, I made a big mess!" Lily said, holding the fork. "It is perfect!"
+
+Mom smiled and said, "Yes, Lily, it's warm and smooth. Do you want to help me make it even more?"
+
+Lily shook her head and said, "Yes, Mom. We can make a dish
+
+## step 5500 (val 2.12938)
+
+> Once upon a time, there was a girl who loved to play. Every day she would sit in her chair and take a nap. But one day, she made it very hot. Suddenly, a big storm came and the little girl was very scared. She didn't know what to do.
+
+The little girl was sad and went to get her new chair. The little girl was very sad, but she didn't have to get a little bit. The little girl was a bit sad.
+
+At first, the little girl knew that she needed something. She was sure the little girl wouldn't have a
+
+> Lily and Tom was playing in the kitchen with Mom's big brother Ben. He wants to go to the bathroom and see what is in the bathroom. Mom says, "Be careful, Lily, it will be fun and wash. Don't go out."
+
+"Wait, let's have a bath. Mom says, "Maybe the bathroom is something nice. It is a nice bathrobe. It helps people clean it."
+
+Ben puts the bathrobe on his bath, but he does not want to water water. He thinks the bathroom is very hot. He does not like the bathrobe
+
+## step 5750 (val 2.12461)
+
+> Once upon a time, there was a little girl. She was very excited because it was the most special thing she had ever seen. But when she looked in there it was and it was a bit cheap. She asked her friend, Jake, if she had it. Jake said the one would have to replace it for him.
+
+Jake was sad, but then he remembered his idea. She took a big hand and used the stick to replace it with a special treat. The treat was very surprised and delighted!
+
+He opened the pocket and found a beautiful candy inside. He was so happy
+
+> Lily and Tom were playing in the kitchen with their toys in the living room. Lily had a soft dress and a spoon. She took Tom with her and put them in a big box. She liked to draw pictures and draw pictures with her crayons.
+
+But Tom did not hear her war. He did not like to share. He did not care for her. She thought her mom would not see the door. She remembered how Tom had left his dolls in the box. She ran to Tom and said, "Tom, that is not easy if you want to play with me. You can't play with
+
+## step 6000 (val 2.1188)
+
+> Once upon a time, there was a little girl named Lily. She loved to go on adventures with her family. One day, she was walking in the forest when she came upon a big, black owl. The owl was very lazy and always made sure to be lazy. But the owl would always say "please" and "thank you".
+
+One day, the owl heard a grow sound. It was a hunter with a hat and a kind face. The hunter was very strong and made the bird feel like the sun.
+
+Lily was very curious and curious. She wanted to see what the
+
+> Lily and Tom were playing in the park with their mom and dad. They liked to slide and run and jump. They saw a big dog with a dog, a dog, and a dog who liked to slide down the street.
+
+"Look, Lily, a big dog!" she said. He ran towards the dog, barking. "It is so big and loud, and you scared me!"
+
+"No, it is!" Tom said, grabbing his mom's arms. He did not like his mom and dad.
+
+Mom and dad heard their scream and came to the park.
+
+## step 6250 (val 2.11625)
+
+> Once upon a time, there was a girl. She was very excited to see her amazing sights and things that she would get in. It was a special place to live and live in.
+
+One day, she came across a small village. She had never seen anything like them before. She saw an old man walking in the village. He was friendly and asked what was inside.
+
+The old man said, â€œI can be an old man for my family. I'm here to help you. What do you need to do?"
+
+The old man looked around and noticed that his old
+
+> Lily and Tom are friends. They like to play with their toys. One day, they go to the park with their mom and dad. They see a big slide.
+
+The slide is very hot. Lily and Tom want to touch the slide. They want to taste the slide. But their mom says, "No, let's go up!"
+
+But when they go back to the slide, they see that they have a big bite. It is slippery and slippery. They are very hot.
+
+"Tom, can we climb the ladder?" Lily asks.
+
+"
+
+## step 6500 (val 2.11351)
+
+> Once upon a time, there was a girl. She was very excited. She wanted to go out and explore new places. She hopped around, and she started to examine and discover new things. 
+
+Suddenly, she saw a big blackboard in the middle of the room was a big box. She wanted to explore it and explore it! She opened her eyes wide and saw a small mouse! She was so amazed.
+
+The mouse laughed and said, "I know how to solve this problem. Can I go find it?"
+
+The mouse was very excited. She opened her mouth to see what
+
+> Lily and Tom were friends. They liked to play in the park. One day, they saw a big tree with lots of leaves. Lily wanted to climb the tree, but Tom said, "Maybe there is a squirrel. The squirrel might bite us."
+
+"Maybe they can be dangerous," said Lily. "Let's climb the tree and climb it."
+
+They climbed the tree and looked up. They could see some leaves and rocks. They saw a squirrel squirrel. The squirrel was looking at the squirrel and he was amazed.
+
+"Wow, look at those branches!" Lily said. "
+
+## step 6750 (val 2.10585)
+
+> Once upon a time, there was a little girl. She was so excited to go to the beach and find new friends. She was so glad for the beach.
+
+One day, she saw a little girl and she was curious.
+
+The girl asked her mom, "What is that?"
+
+"I don't know," the girl said.
+
+"What does it mean?" the girl asked.
+
+The girl smiled and said, "I can't help but I still want to show you how to play.
+
+The girl was very happy. She asked the girl, "Why
+
+> Lily and Tom were friends. They liked to play together in the park. They liked to look at the swings, seeaw and the swings. They saw a big gate that said "Wait! That door is for the gate".
+
+One day, they saw a girl with a shiny crown and a new hat. She was wearing a crown and a hat. She looked very excited and wanted to share it with her.
+
+Lily said, "Let's make a crown, Ben. We can use it to make a crown and a flower. And we can use it, the flower will be
+
+## step 7000 (val 2.10298)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday because it was time to get home. She took a big bag and put them in the sack. 
+
+The little girl was very excited about her surprise that she got to the store. She saw other animals in the market, and so they all asked for help. The little girl was very excited and excited. 
+
+When they got to the store, the little girl asked her dad for a surprise. Her dad said yes! He was so excited! She took out a basket and opened the basket. Inside were
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food for each other. They pretended they were pirates, pirates, and super pirates, and knights and more.
+
+One day, they saw a big pot in the kitchen. They wanted to see what was inside. They ran to the pot and saw some big machines with water. They wanted to learn how to cook them.
+
+"Let's stirr it!" Sara said, pointing at the pot. "Maybe if we use it," Tom said.
+
+They reached for
+
+## step 7250 (val 2.10062)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, shiny bow and arrow. She was so happy and excited to show her friend her. Her friend, Timmy, said, "Hello, I'm Danny. What are you doing?" Lily said, "I'm learning about your own bow, but I just have to ask for you."
+
+Timmy smiled and said, "Thank you, Timmy. I like to play with you." And she took a bow and arrow from her mom. When they
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches and flowers. They want to climb the tree to the top of the tree.
+
+"Can we swing, please?" Lily asks Ben.
+
+"OK, but only for a little while. And you have to be careful with the tree."
+
+They run to the tree and climb up, up, up, up and down. They are scared, but they hear their mom calling them.
+
+"Are you okay, kids?" Mom asks. "I'm sorry
+
+## step 7500 (val 2.0943)
+
+> Once upon a time, there was a girl named Lily. She loved to play in the yard. One day, she saw a big tree with a long trunk. Lily wanted to climb it and climb the tree. She climbed the tree and climbed the tree.
+
+When she was almost at the top, she noticed a red ball in a tree. She tried to grab it, but she could not lift it. She felt a little sad. The tree was not her. Lily tried to climb the tree, but she was too strong.
+
+Lily started to climb the tree. She was very brave and kept
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches and flowers. They want to climb the tree to the top of the tree.
+
+"Can we be a squirrel, Lily?" Ben asks.
+
+"Yes, but we can go near the tree. It is hot and scary," Lily says.
+
+They run to the tree and sit next to the tree. They see a small bird. The bird is big and fluffy. It has a long neck and a long tail. It hops up and down.
+
+
