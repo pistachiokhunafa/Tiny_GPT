@@ -1,0 +1,8 @@
+dataset: roneneldan/TinyStories
+vocab_size: 4096
+train_bytes: 40000000   # 40 MB of TRAIN text (spec: 20-50 MB)
+seed: 0
+out_dir: checkpoints/tokenizer
+data_dir: data
+num_workers: 8
+batch_stories: 2000
