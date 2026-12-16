@@ -70,6 +70,14 @@ def main():
     lm_ckpt = f"checkpoints/{xl}/ckpt_latest.pt"
     log(f"XL done; LM checkpoint {lm_ckpt}")
 
+    # XXL (approved by Vishal after the sweep) trains alongside the SAEs; its memory is outside the SAE process
+    xxl_proc = None
+    if (ROOT / "configs" / "main" / "main_xxl.yaml").exists() and not (ROOT / "runs" / "main_xxl" / "DONE").exists():
+        log("starting XXL main run alongside the SAEs")
+        xxl_proc = subprocess.Popen([sys.executable, "-u", "scripts/run_queue.py", "--parallel", "1",
+                                     "configs/main/main_xxl.yaml"], cwd=ROOT,
+                                    stdout=open(ROOT / "runs" / "queue_xxl.log", "a"), stderr=subprocess.STDOUT)
+
     # Phase 3 + 4 analyses first (minutes); failures are logged but do not block the SAEs
     for step in (["-m", "src.analysis.scaling"],
                  ["-m", "src.analysis.induction", "--runs", f"xl={xl}", "xs=main_xs", "l=main_l", "--main", "xl"]):
@@ -102,6 +110,21 @@ def main():
 
     run(["-m", "src.sae.eval_sae", "--run", "sae_main"])
     log("phase 5 training + eval finished")
+
+    if xxl_proc is not None:
+        for attempt in range(3):
+            rc = xxl_proc.wait()
+            log(f"XXL queue exit {rc} (attempt {attempt + 1})")
+            if (ROOT / "runs" / "main_xxl" / "DONE").exists():
+                break
+            xxl_proc = subprocess.Popen([sys.executable, "-u", "scripts/run_queue.py", "--parallel", "1",
+                                         "configs/main/main_xxl.yaml"], cwd=ROOT,
+                                        stdout=open(ROOT / "runs" / "queue_xxl.log", "a"), stderr=subprocess.STDOUT)
+        log("re-running the scaling fit with XXL")
+        rc = subprocess.call([sys.executable, "-u", "-m", "src.analysis.scaling"], cwd=ROOT,
+                             stdout=open(ROOT / "runs" / "analysis.log", "a"), stderr=subprocess.STDOUT)
+        log(f"scaling (with XXL) exit {rc}")
+    log("ALL OVERNIGHT GPU WORK FINISHED")
 
 
 if __name__ == "__main__":

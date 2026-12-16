@@ -33,13 +33,16 @@
     "s": 0.004393110667939709,
     "m": 0.008,
     "l": 0.0034983446830157113,
-    "xl": 0.002
+    "xl": 0.002,
+    "xxl": 0.0026422367691792993
   },
   "non_embedding_params": {
     "xs": 377472,
     "s": 1271200,
     "m": 2656704,
     "l": 4820224,
-    "xl": 10621824
-  }
+    "xl": 10621824,
+    "xxl": 24912384
+  },
+  "xxl_note": "XXL approved by Vishal 2026-12-16 after the sweep; LR extrapolated from the same log-log fit, clipped to the swept range"
 }
