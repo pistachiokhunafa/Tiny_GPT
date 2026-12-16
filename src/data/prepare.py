@@ -74,6 +74,19 @@ def train_hf_reference(slice_texts, vocab_size: int):
     return tok
 
 
+def hf_vocab_bytes(hf) -> set[bytes]:
+    """Decode HF byte-level vocab strings (GPT-2 byte-to-unicode map) back to raw bytes."""
+    bs = list(range(ord("!"), ord("~") + 1)) + list(range(ord("¡"), ord("¬") + 1)) + list(range(ord("®"), ord("ÿ") + 1))
+    cs, n = bs[:], 0
+    for b in range(256):
+        if b not in bs:
+            bs.append(b)
+            cs.append(256 + n)
+            n += 1
+    to_byte = {chr(c): b for b, c in zip(bs, cs)}
+    return {bytes(to_byte[ch] for ch in t) for t in hf.get_vocab() if t != EOT}
+
+
 # ---------------------------------------------------------------- parallel encode
 _TOK: BPETokenizer | None = None
 
@@ -153,6 +166,7 @@ def main():
             "val_bytes_per_token_hf": round(hf_bpt, 4),
             "compression_ratio_ours_over_hf": round(ours_bpt / hf_bpt, 4),
             "hf_vocab_size": hf.get_vocab_size(),
+            "vocab_entries_shared_with_hf": len(hf_vocab_bytes(hf) & {v for i, v in tok.vocab.items() if i != tok.eot_id}),
             "first_merges": [tok.token_str(256 + i) for i in range(50)],
             "longest_tokens": sorted((tok.token_str(i) for i in range(256, 256 + len(tok.merges))),
                                      key=len, reverse=True)[:30],
