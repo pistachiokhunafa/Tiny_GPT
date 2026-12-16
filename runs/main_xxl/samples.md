@@ -569,3 +569,137 @@ The next day, she felt much better. She started playing
 They go near the dog and say hello. The dog wags its tail and licks their faces. Lily and Tom laugh and hug the dog.
 
 Then, they go to the swings and the slide. They take turns pushing each other.
+
+## step 8750 (val 1.46539)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, round ball and decided to throw it up in the air. She watched it fly up high and it flew away.
+
+Lily saw a boy with a big red ball. She wanted to play with it, so she threw it as hard as she could. The ball flew high up into the air and landed in a bowl of soup. 
+
+Lily was very happy that she found the ball. She wanted to throw it back, but her mom said
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green leaves. They want to climb the tree and see the sky.
+
+They run to the tree and try to touch the leaves. But the leaves are too high and they fall off. Lily and Tom are sad. They want to see the sky.
+
+They see a man walking his dog. The man is big and strong. He says, "I can help you. I can lift you up and touch the leaves if you want. And then, you can see the world from
+
+## step 9000 (val 1.45984)
+
+> Once upon a time, there was a girl. She was very excited because she was going to the park with her mom. When she got there, she saw an orange door and she was very excited.
+
+The door was special because it was purple. When she opened the door, she saw a big surprise! All around the yard were purple flowers, purple birds and purple flowers. 
+
+The girl was so amazed. She wanted to get closer to the purple flowers, but her mom said, "No, not now." 
+
+The girl was sad. She wanted to see the purple flowers. But then
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. Lily wants to climb the tree and see the sky. Tom is scared and wants to stay on the ground.
+
+"Come on, Tom, it is fun!" Lily says. She holds Tom's hand and pulls him up. Tom looks up and smiles. He is brave. He likes to try new things.
+
+"OK, Lily, I will go first!" Tom says. He runs to the tree and tries to climb it. But it is hard. The branches
+
+## step 9250 (val 1.45317)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic seed and planted it in the ground. 
+
+Every day, the seed got bigger and bigger until it was a big, beautiful flower. Lily was so happy and proud of herself for planting such a magical flower. 
+
+One day, Lily's friend arrived and asked her to come over and play. Lily was a bit nervous because she had never brought her friend to play before. 
+
+But when they arrived at the field, Lily's friend said
+
+> Lily and Tom were playing in the park with their ball. They liked to kick the ball to each other and run after it. Sometimes they would laugh and have fun.
+
+One day, they saw a big truck with a sign that said "Big Main". They ran to see what it was. They saw a man in a blue suit and a hat. He was a firefighter. He was very nice and had a big truck.
+
+"Hello, little ones," he said. "Do you like my truck?"
+
+"Yes, we do!" Lily said. "
+
+## step 9500 (val 1.44657)
+
+> Once upon a time, there was a girl. She was very excited because she was going to a meeting. She was very happy.
+
+When she got there, she saw lots of people and heard lots of noise. Everything was very quiet. She listened carefully and heard the other people talking.
+
+Then she saw a man. He was talking about his job. She was very curious, so she asked him what he was doing. The man said he was feeling a bit lonely.
+
+The girl asked him why he was so sad. He said that he had done not had a meeting and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog. The dog is friendly. He wags his tail and licks their faces.
+
+"Hi, dog!" Lily says. "What is your name?"
+
+The dog barks and runs to them. He wants to play.
+
+"Can we play with you?" Tom asks. "I am Tom and this is Lily."
+
+The dog barks again. He wants to play too. He jumps on the dog and tries to catch him.
+
+"Stop!" Tom
+
+## step 9750 (val 1.44174)
+
+> Once upon a time, there was a girl. She was very excited because it was her first time meeting new people. She was so glad to be in an amazing place and she was hopping around the house. 
+
+Suddenly, she stumbled and fell. She quickly got up and started to run, but then noticed a door in the ground. She opened it and saw a big room filled with people, all smiling and laughing. She was so glad she found out why there was so much tour in the world.
+
+The girl kept exploring the room and found lots of things. She found a big bed
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red and green grapes. Lily wants to eat some grapes, but Tom says no.
+
+"Those are grapes, Lily. They are not grapes. They are vineaches. They are made of grapes that are sweet and yummy. You can eat some, but not too many. They are not good for you. They make your mouth sting and your eyes sting. You have to eat the grapes or they will die. They will make you
+
+## step 10000 (val 1.43572)
+
+> Once upon a time, there was a girl. She was very excited because it was her first time meeting new people. She was so glad that she had grown up to be so smart.
+
+One day, she went to the park. Her friends were there too. She was so excited to meet them. All the kids were happy to see her.
+
+They played together and had lots of fun. They ran around and laughed. The girl felt so glad. She was glad to be part of the fun.
+
+At the end of the day, the girl went home with a big smile on
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+They find a branch that is low and strong. They climb on the branch and sit on the branch. They are happy and proud. They look around the tree and see the birds, the squirrels, the flowers and the cars.
+
+"Look, Lily, I found a shiny thing!" Tom says, holding a round thing that looks like a diamond.
+
+"Wow, Tom, that is a pretty
+
+## step 10250 (val 1.43069)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her mommy. One day, they found a big, round melon and decided to take a bite. But the melon was spoiled and tasted yucky.
+
+Lily said, "Mommy, this melon is yucky! Can we eat other food?"
+
+Mommy said, "Not today, Lily. Let's just eat the melon and have a nice time."
+
+Lily was still sad and asked, "Can we go play outside?"
+
+Mommy said, "No, Lily. We can
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green and yellow fruits. They want to pick some fruits to eat.
+
+They run to the tree and pick some fruits. They are happy and hungry. They hear a loud roar. They see a lion in the tree. The lion is big and black and has a loud roar. The lion looks scary.
+
+"Look, a lion!" Lily says. "Can we take some fruits?"
+
+Tom shakes his head. "No, Lily. We cannot. The lion is too
+
+## step 10500 (val 1.42434)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the woods near her house. One day, while she was wandering around, she saw a big owl. The owl had a long neck and was very tall.
+
+Lily was curious and went closer to the owl. She said hello, but the owl didn't talk back. Lily got upset and decided to go home. On her way home, she saw a nosy squirrel who wanted to climb the tree. The owl said no, it was too dangerous.
+
+Lily was upset and went back to the woods
+
+> Lily and Tom were playing in the park. They liked to swing on the monkey bars and slide on the slide. The slide was soft and colorful. It made a fun sound.
+
+But then a big dog came. It saw the swing and wanted to play. It ran to the slide and jumped on it. It pulled the swing and made it swing. It made a loud sound with its tail.
+
+Lily and Tom were scared. They did not like the dog. They did not want it to break the swing. They ran to the swing and tried to get it away. But the dog
