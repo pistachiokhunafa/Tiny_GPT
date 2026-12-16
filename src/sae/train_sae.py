@@ -84,12 +84,16 @@ class ActivationSource:
         return r[:, 1:].reshape(-1, r.shape[-1]).float()
 
     def take(self, n: int) -> torch.Tensor:
-        out, got = [], 0
+        """n scaled activation rows, written into one preallocated tensor (no concatenation spike)."""
+        out, got = None, 0
         while got < n:
             a = self.raw_batch()
-            out.append(a)
-            got += a.shape[0]
-        return torch.cat(out)[:n] * self.scale
+            if out is None:
+                out = torch.empty(n, a.shape[1], device=a.device)
+            m = min(a.shape[0], n - got)
+            out[got:got + m] = a[:m] * self.scale
+            got += m
+        return out
 
     def fit_scale(self, n: int) -> float:
         a = self.take(n) / self.scale
