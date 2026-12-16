@@ -79,7 +79,7 @@ Write this as one function `get_amp_settings()` in `src/utils.py` and use it eve
 
 ## 2. Hard rules for Claude Code
 
-1. **Never create, delete, resize, stop or start E2E nodes or volumes**, and never touch billing. Those cost money. If a run needs a different GPU or more disk, tell Vishal and stop.
+1. **E2E nodes (rule approved by Vishal on 2026-12-16, replaces the original no-touch rule).** Claude may list nodes at any time. Claude may **delete** the GPU node only after all checkpoints and results are copied to the T7 Shield and verified, and must say so in chat when it does. Claude may **create** a node only of the same type (1x L4, `GDC3.L4-25.110GB_v1`, Ubuntu 24.04 GPU image, Delhi) and only when the next phase needs a GPU. Anything else (other GPU types, volumes, resizing, billing) needs Vishal's OK first. API credentials live outside the repo in `~/.e2e/credentials` (chmod 600) and are never printed, logged or committed.
 2. **Never commit secrets** (tokens, `.env`, `~/.e2e/credentials`, `wandb` keys). Add a `.gitignore` before the first commit. Never print tokens in logs.
 3. **Never commit data or checkpoints.** `data/`, `checkpoints/`, `activations/` are gitignored. Small result files (CSV, JSON, PNG under 1 MB) are committed.
 4. **Write it ourselves.** No copying model, tokenizer, optimizer or SAE code from nanoGPT, nanochat, minbpe, SAELens or anywhere else. Read them for understanding only. Libraries are used as test references.
