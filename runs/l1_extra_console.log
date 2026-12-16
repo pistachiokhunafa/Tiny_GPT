@@ -1,0 +1,4 @@
+activation scale 0.313850
+step 200/24414 37,206 tok/s | l1_lam1: L0 3087.38 FVU 36.21421 dead 0.0 | l1_lam0.6: L0 3088.9 FVU 36.24125 dead 0.0 | l1_lam0.35: L0 3089.38 FVU 36.34247 dead 0.0
+step 400/24414 36,716 tok/s | l1_lam1: L0 2893.05 FVU 13.22014 dead 0.0 | l1_lam0.6: L0 2890.54 FVU 13.13301 dead 0.0 | l1_lam0.35: L0 2894.07 FVU 13.21726 dead 0.0
+step 600/24414 37,028 tok/s | l1_lam1: L0 1699.39 FVU 1.75119 dead 0.0 | l1_lam0.6: L0 1759.73 FVU 1.86387 dead 0.0 | l1_lam0.35: L0 1803.87 FVU 1.98224 dead 0.0

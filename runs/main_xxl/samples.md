@@ -275,3 +275,21 @@ They ran to the tent and knocked on it. They were very surprised and curious.
 "Maybe we can touch the tent if we are careful," Lily said.
 
 "Maybe we
+
+## step 4500 (val 1.58232)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and run around in the grass. One day, she saw a big, hairy dog and she got scared. She hid behind her mommy and said, "Mommy, I don't like the hairy dog. It's not nice."
+
+Mommy said, "Don't worry, Lily. I'll encourage you to be brave and say hello to the hairy dog."
+
+Mommy held Lily's hand and they walked together towards the dog. The dog sniffed at Lily's hand and she felt happy again. She started playing
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. They want to go up the hill and see what is on the other side.
+
+"Come on, Tom, let's go up the hill!" Lily says.
+
+"OK, Lily, but be careful. The hill is very high and steep," Tom says.
+
+They hold hands and start to climb up the hill. They are careful not to fall. They hear the bell ring. They are having fun. They are climbing the hill.
+
+But then,
