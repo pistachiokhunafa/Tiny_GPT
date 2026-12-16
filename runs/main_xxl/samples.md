@@ -227,3 +227,31 @@ Lily nodded and continued playing with the shiny thing. She didn't
 One day, they find a new train in the box. It is big and brown and has many colors. It can make noises and move its engine. It can make sounds and move its engine. Lily and Tom want to play with the train.
 
 They take turns to ride the train, and make noises and move it and the engine. Lily goes first. She pushes the engine along
+
+## step 3750 (val 1.61324)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her toys. One day, she found a pretty dress that she thought was attractive. She wanted to wear it all the time, but her mom said it was too private.
+
+One day, Lily went outside to play with her friends. She was so excited to show them her pretty dress. But when she got to her friend, her friend, Max, wanted to wear the dress too. They both argued about what to do.
+
+Lily's mom came outside and said, "
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food with the pots and pans. They made funny noises with the pots and pans and spoons and forks. They made a big mess and pretended to be chefs. They laughed and had fun.
+
+But then they heard their mom coming. She was not happy. She was angry. She came into the kitchen and saw the mess. She grabbed a broom and a mop and pours away all the pots and pans. She threw them in the trash.
+
+## step 4000 (val 1.60402)
+
+> Once upon a time, there was a little girl. She was very excited because it was her first time going to school. She was so glad that she had gone to school and was looking forward to the next day. 
+
+She got ready for school and went to the bus stop. She saw other children in the classroom and was so excited to see her first day of school. When she got on the bus, she couldn't wait to get there.
+
+The bus driver was very kind and he brought lots of animals to help her. He showed her how to hold the ticket and then he gave
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food with the pots and pans. They made cakes, cakes, and more on the floor of the cabin.
+
+"Look, Lily, I made a funny face for us!" Tom said. He waved his hand in the air and moved his arms and legs in a funny way.
+
+"Oops!" Lily said. She clapped her hands and laughed.
+
+They had a lot of fun making funny faces and making funny faces. They did not hear the doorbell
