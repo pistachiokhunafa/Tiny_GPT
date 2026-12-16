@@ -28,6 +28,18 @@ def mem_estimate(cfg_path: str) -> float:
     return MEM_GB.get(d, 8.0)
 
 
+def running_elsewhere(rid: str) -> bool:
+    """True if another queue process is training this run right now (runs/<id>/RUNNING holds a live pid)."""
+    lock = ROOT / "runs" / rid / "RUNNING"
+    if not lock.exists():
+        return False
+    try:
+        os.kill(int(lock.read_text().split()[0]), 0)
+        return True
+    except (ValueError, ProcessLookupError, PermissionError):
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("configs", nargs="+")
@@ -53,11 +65,20 @@ def main():
                 break
             c, rid = pending.pop(fit[0])
             mem = mem_estimate(c)
+            if running_elsewhere(rid):
+                # another queue owns this run: wait for it, then skip if it finished
+                print(f"{time.strftime('%H:%M:%S')} {rid} is running in another queue; waiting", flush=True)
+                while running_elsewhere(rid):
+                    time.sleep(30)
+                if (ROOT / "runs" / rid / "DONE").exists():
+                    print(f"{time.strftime('%H:%M:%S')} skip {rid} (finished elsewhere)", flush=True)
+                    continue
             (ROOT / "runs" / rid).mkdir(parents=True, exist_ok=True)
             log = open(ROOT / "runs" / rid / "train.log", "a")
             env = {**os.environ, "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"}
             p = subprocess.Popen([sys.executable, "-u", "-m", "src.train", "--config", c, "--resume"],
                                  cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=env)
+            (ROOT / "runs" / rid / "RUNNING").write_text(f"{p.pid}\n")
             running.append((p, rid, log, mem))
             print(f"{time.strftime('%H:%M:%S')} start {rid} (pid {p.pid}, ~{mem} GB)", flush=True)
         time.sleep(10)
@@ -66,6 +87,7 @@ def main():
             if p.poll() is not None:
                 log.close()
                 running.remove(item)
+                (ROOT / "runs" / rid / "RUNNING").unlink(missing_ok=True)
                 if p.returncode == 0:
                     (ROOT / "runs" / rid / "DONE").touch()
                     print(f"{time.strftime('%H:%M:%S')} done  {rid}", flush=True)
