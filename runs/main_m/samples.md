@@ -919,3 +919,179 @@ The girl was scared. She did not want the storm to go away. But her mom encourag
 
 "I will be careful, Lily!" Tom says. He reaches the top and sits on the ground. He holds Lily's hand and they feel the ground.
 
+
+## step 12750 (val 1.65895)
+
+> Once upon a time, there was a girl. She was three years old and loved to play. One day, she was playing outside when she saw a big, hairy dog. It was hopping around and running around. 
+
+The girl smiled. She had never seen a hairy dog before. She wanted to pet it but she didn't want to disobey her mom. 
+
+The girl's mom said it was ok to discuss things. She held the dog's hand and said, "Let's go find something to do."
+
+So they went to the park. There, the girl
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. It is very high and fast.
+
+"Look, a hill!" Lily says. "Let's go and see it!"
+
+"OK, let's go!" Tom says. They run to the hill. They climb the hill and sit on the grass.
+
+"Be careful, Tom!" Lily says. She holds his hand. "The hill is steep and we might fall."
+
+But Tom does not listen. He climbs higher and higher. He does not see
+
+## step 13000 (val 1.6543)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore. One day, she saw a shiny thing on the ground. It was a shiny object! 
+
+Lily picked it up and showed it to her mom. "Look, Mommy! I found a pretty object!" she said. 
+
+Her mom looked at the shiny object and said, "Wow, that's a pretty object. Do you know what it is?" 
+
+Lily shook her head and said, "It's a shiny object. It looks like a toy." 
+
+Her mom smiled and said,
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see the sky.
+
+They run to the tree and climb the branches. They walk up and down. They feel happy and strong. But then, they hear a loud noise. It is a dog. The dog is loud and angry. It barks loud and runs away.
+
+"Help, help!" Lily and Tom cry. They are scared. They are trapped. They want to save their home.
+
+They try to
+
+## step 13250 (val 1.65128)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and eat yummy snacks. One day, she was playing with her mommy when she saw a shiny object in the grass. She picked it up and showed it to her mommy.
+
+"Look mommy, a pretty flower!" said Lily.
+
+Her mommy looked at the flower and said, "That's a very pretty flower, Lily. Do you want to try it?"
+
+Lily was excited to try the flower and put it in her pocket. She took it outside and put it in the grass. She watered
+
+> Lily and Tom were playing in the park with their ball. They liked to kick the ball and run after it. Sometimes they got lost and the ball went into the street. They did not know the street. It was a road with a big road over it.
+
+"Look, Lily, a car!" Tom said, pointing to a big red car that was on the road. "Let's go and see what it is."
+
+"OK, Tom, but we have to be quick and patient," Lily said. They ran across the road and looked at the road. They saw many cars and
+
+## step 13500 (val 1.64687)
+
+> Once upon a time, there was a girl. She was very excited. She wanted to go outside and find new friends. She hopped around her house, looking for something special.
+
+She found a hidden room. It was a big box. She had never seen such a thing before. She opened the box and inside she found a big box of toys. She was so excited!
+
+She opened the box and saw a box. Inside the box was a fun game. She could jump and kick the ball. She was so happy she ran around the room.
+
+The girl had a great time playing
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog. The dog is brown and furry. It has a long tail and sharp teeth.
+
+"Wow, look at the dog!" Lily says. "Can we take it home?"
+
+Tom nods. They run to the dog. They say hello to the dog. The dog wags its tail. It lets them touch its fur.
+
+"Let's take it home!" Tom says. He purrs and licks the dog's mouth.
+
+"No, Tom
+
+## step 13750 (val 1.64474)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic seed and it became her heart filled with joy.
+
+Lily decided to take the seed outside and plant it in the garden. She watered it every day and waited patiently. Soon, her heart started to grow into a beautiful flower.
+
+But one night, a big storm came and the sun was very high in the sky. The wind blew and blew very hard. The days went by and the vase was getting torn. Lily was very sad and
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food with pots and pans and spoons. Lily found a big pot and put it on the stove. She said, "Let's see what's inside!"
+
+Tom agreed. He opened the pot and saw a red pan. It smelled yummy. He wanted to taste it. He reached for the pot and opened it. He smelled something bad. He was scared. He tried to release the pot from the pot. But it was slippery and slippery. He slipped and fell
+
+## step 14000 (val 1.64275)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the woods near her house. One day, she found a shiny key on the ground. She picked it up and put it in her pocket.
+
+As she was walking through the woods, she saw a squirrel running around. "Hello, little squirrel!" she said. The squirrel was very friendly and wagged its tail. "That's amazing!" he said.
+
+Lily felt happy to have met the squirrel and that made her feel welcome. She continued to explore and find more treasures in the woods. She
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red fruits. Lily and Tom want to pick some fruits and let them grow.
+
+But one of the fruits is not for them. The fruits taste like fruits and nuts. They are not good to eat. They break the fruits and make a mess.
+
+"Look, Tom! The fruits are bad! They are not food! They are yummy!" Lily says.
+
+Tom is sad. He does not want to eat the fruits. He thinks they are dirty and sour.
+
+## step 14250 (val 1.63943)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, round rock and decided to take it home.
+
+As she was walking back home, she met a friendly bunny who said, "Hello, Lily! You look like a big, white rabbit!" Lily was so happy and said, "Thank you, bunny. Can I see you again?" The bunny smiled and said, "Of course, you can come with me anytime." 
+
+The next day, Lily went back to the rock and saw
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. They want to go up the hill and look at the sky.
+
+"Let's go, Tom!" Lily says. "Maybe we can make a kite."
+
+"OK!" Tom says. "But be careful. The hill is steep and slippery."
+
+They run up the hill, holding hands. They jump and laugh and make a kite. They are happy.
+
+Then, they see a big bird. The big bird is tall and brown. It has
+
+## step 14500 (val 1.63839)
+
+> Once upon a time, there was a girl. She was very excited. She wanted to go out and explore. She asked her mom if she could go. 
+
+Her mom said yes and so the girl went outside. She saw many new things and had lots of fun. She also saw a big dog in the distance. 
+
+The girl asked her mom, "Can I go and play?" Her mom said it was a nice idea. The girl happily ran after the dog. 
+
+The dog came and barked with joy. He ran around in circles and barked with joy. They had a great time playing
+
+> Lily and Tom were playing in the park with their ball. They liked to throw the ball and run after it. They did not see the big dog that was coming towards them. The dog was black and furry and had a loud bark.
+
+"Run, Tom, run!" Lily shouted.
+
+"No, Lily, run!" Tom said.
+
+They ran as fast as they could. The dog followed them and tried to chase them. The dog was faster, but it was faster. It chased them and bit them.
+
+"Tom, Lily, wake up!" they shouted.
+
+## step 14750 (val 1.6374)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the woods near her house. One day, she found a shiny key on the ground. She picked it up and showed it to her mom.
+
+"Mommy, look what I found!" Lily exclaimed.
+
+Her mom laughed and said, "Yes, that's a magic key. But remember, things are fragile and can break easily."
+
+Lily thought about what her mom meant and decided to be careful with the key. She ran around the woods and caught up to the unknown things. But then
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. They want to go up the hill and see the river.
+
+"Let's go, Lily!" Tom says. "It will be fun!"
+
+"OK, Tom!" Lily says. "But we have to hurry. Mom and Dad will be angry if we go up the hill."
+
+They hold hands and run to the hill. They hold hands and walk up the hill. They see many things. They see animals, flowers, cars, and noises. They hear a bird
+
+## step 14832 (val 1.63731)
+
+> Once upon a time, there was a little girl named Lily. She loved to play with her toys and draw with her crayons. One day, Lily's mommy made her a yummy sandwich with peanut butter and jelly on it. Lily was so happy and couldn't wait to eat it. 
+
+But, something bad happened. Lily's mommy noticed that her sandwich had spoiled and made her sad. She told Lily that she would have to buy a new one at the store. Lily felt sad but she still wanted a yummy sandwich. 
+
+The next day, Lily's mommy gave her a big piece of her sandwich and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red fruits. Lily says, "Wow, look at those fruits! I want to eat them!"
+
+Tom says, "Me too! They taste good too! But we have to be careful. We don't want the tree to fall."
+
+They climb up the tree and pick some fruits. One of the fruits is red and juicy. They are sweet and juicy. They eat and talk and laugh.
+
+But then, Lily sees something yellow in the grass. She runs
