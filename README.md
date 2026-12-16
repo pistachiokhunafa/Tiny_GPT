@@ -4,10 +4,10 @@ A GPT-style language model written from scratch in PyTorch (own byte-level BPE t
 
 ## Headline results
 
-- **Scaling:** L(N) = a·N^(−α) + c with α = 0.234 (bootstrap 95% range 0.157–0.385), c = 0.969 nats; loss falls with size at every point: True.
-- **Induction heads (XL):** top heads 3.3, 4.2, 5.5; repeated random tokens first/second-half loss 13.831 / 12.293; ablating the top heads raises second-half loss to 12.954 vs 12.443 for random heads.
-- **SAEs:** l1: L0 3.2–385.9, CE recovered 0.801–0.995; topk: L0 16.0–128.0, CE recovered 0.984–0.996; batchtopk: L0 32.2–32.2, CE recovered 0.989–0.989 (see plot for matched-L0 comparison).
-- **Steering:** see dose-response plot and table below.
+- **Scaling:** L(N) = a·N^(−α) + c with α = 0.234 (bootstrap 95% range 0.157–0.385), c = 0.969 nats, from 6 sizes; loss falls with size at every point: yes; seed spread ≤ 0.0037 vs neighbour gaps ≥ 0.083.
+- **Induction heads (XL):** top heads 3.3, 4.2, 5.5; repeated random tokens first/second-half loss 13.831 / 12.293; ablating the top heads raises second-half loss to 12.954 vs 12.443 for random heads; on repeated real held-out text the loss drops 2.060 → 1.368; max induction score 0.014 at 2M tokens → 0.160 by 146M.
+- **SAEs (6,144 latents, XL residual, block 4):** at matched L0, CE loss recovered is L0 16: TopK 0.984 vs L1 0.972; L0 32: TopK 0.989 vs L1 0.981; L0 64: TopK 0.993 vs L1 0.986; L0 128: TopK 0.996 vs L1 0.990 (TopK higher at every matched L0; L1 interpolated in log L0). Dead latents: 0% for every TopK SAE, at most 4.4% overall.
+- **Steering (share of 100 stories with the feature's words, α=0 → best α):** story ending 0.00 → 0.11 at α=4 (random ≤ 0.00); cat character 0.01 → 1.00 at α=2 (random ≤ 0.01); bugs and spiders 0.02 → 1.00 at α=4 (random ≤ 0.02); winning a contest 0.03 → 1.00 at α=8 (random ≤ 0.04); falling asleep 0.01 → 0.69 at α=2 (random ≤ 0.08).
 
 ## What is written from scratch
 
