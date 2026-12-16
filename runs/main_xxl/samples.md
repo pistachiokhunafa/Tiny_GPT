@@ -377,3 +377,89 @@ The
 "That's a nice balloon, Lily. But how can we get some?" Tom asked.
 
 Lily had an idea. She saw a man who was passing by and said, "Quickly, Tom,
+
+## step 6000 (val 1.53617)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday and she was going to get a present. She ran to the kitchen and saw a big bowl of ice. She grabbed it and gave it a big squeeze. She squeezed the ice with all her might but it didn't give in. She squeezed again and again until it was freezing. She squeezed it again until the freezer was freezing. She was so happy that she had squeezed the ice. She opened the freezer and it was the perfect present. She opened
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big balloon in the sky. It was red and yellow and blue. They wanted to touch it and make balloon.
+
+"Look, a balloon!" Lily said. "Maybe it can fly for us."
+
+"Let's go and get the balloon," Tom said. They ran to the balloon and tried to grab it. But the balloon was stuck in a cage. It was too big and heavy for them.
+
+They tried to open the cage, but it was too hard. They looked around for
+
+## step 6250 (val 1.52915)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world. One day, she saw a big, green field with lots of flowers. She ran towards the field and saw a bunny hopping around.
+
+"Hello, bunny!" said Lily.
+
+"Hello, Lily!" said the bunny.
+
+"Hello, bunny!" said Lily.
+
+The bunny hopped around the field and Lily chased after it. She felt happy and excited. 
+
+After a while, Lily knew it was time to go back home. She said goodbye to the bunny and
+
+> Lily and Tom were playing in the park with their mom. They saw a big dog with a long tail and a long tail. The dog was friendly and wagged his tail.
+
+"Can we pet the dog, mom?" Lily asked.
+
+"Sure, sweetie. He is very friendly. But you have to be careful. The dog is very big and might bite you," mom said.
+
+Lily and Tom nodded and walked slowly to the dog. They petted him softly and talked to him. The dog licked their hands and made a happy sound.
+
+"This is a dog,"
+
+## step 6500 (val 1.52475)
+
+> Once upon a time, there was a girl. She was lonely. One day, she wanted to learn how to dance. She asked her mom for help. Her mom came and said, â€œMy sweet girl, you can learn how to dance.â€
+
+The girl smiled. She took her mom's hand and went to get her dancing shoes. She put on her nice dress and skipped across the room. She twirled and hopped and said, â€œI can do it!â€
+
+Her mom laughed. â€œThatâ€™s a beautiful idea!â€ said her mom
+
+> Lily and Tom were friends. They liked to play in the park. One day, they saw a big hill. It was very high and had many rocks.
+
+Lily said, "Let's go down the hill. It is fun. Press the rocks and hold them in her hand."
+
+Tom said, "OK. But the rocks are very strong. I am scared."
+
+Lily said, "Don't be afraid. I will hold your hand and hold my hand. It will be very tight. We are strong and brave."
+
+Tom said, "OK. I will hold
+
+## step 6750 (val 1.51595)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, shiny key and decided to open it up. But as she tried to turn it, it wouldn't open. 
+
+Lily decided to ask her grandpa for help. "Grandpa, can you unlock the treasure box please?" she demanded. "Sure, Lily," her grandpa said. "I'll unlock the box for you." 
+
+Lily was so excited about the treasure that she forgot to ask her grandpa. The next day, Lily
+
+> Lily and Tom were playing in the park. They liked to swing on the swings, slide on the slide, and see the animals. Lily had a doll that she loved very much. She liked to be her friend and give her nice things.
+
+But then, a big dog came running towards them. He was black and black and had sharp teeth and angry eyes. He jumped on Lily and grabbed her dress. Lily screamed and cried. She held her doll tight and tried to run away.
+
+"Help! Help!" Lily and Tom shouted. "Go away, dog! You are mean!"
+
+## step 7000 (val 1.51107)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden. One day, she saw a beautiful butterfly flying in the sky. She wanted to catch it, but it was too high up in a tree. 
+
+Lily continued to play in the garden, but then she saw a big hole in the ground. She wanted to see what was inside, so she stepped on it. It was a little hole, but she didn't notice. 
+
+Suddenly, a big wind swept her away. She tried to turn back, but the hole was too strong.
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog. The dog is friendly and wags its tail.
+
+"The dog is friendly," Lily says to Tom. "He wants to play with us."
+
+"OK," Tom says. He holds the dog's collar and walks to the dog. The dog is friendly and licks his hand.
+
+"Hello, doggy," Lily says. She pets the dog's head and purrs. The dog is happy and friendly.
+
+"Hi, dog
