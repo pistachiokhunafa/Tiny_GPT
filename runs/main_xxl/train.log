@@ -165,3 +165,4 @@ step=3950 tokens=129433600 train_loss=1.56599 lr=0.0022904934078296097 grad_norm
 step=3975 tokens=130252800 train_loss=1.63472 lr=0.0022859199544710803 grad_norm=0.1173 tokens_per_sec=71105 gpu_mem_gb=7.332
 step=4000 tokens=131072000 train_loss=1.57127 lr=0.0022813221912426876 grad_norm=0.1251 tokens_per_sec=71521 gpu_mem_gb=7.332 val_loss=1.60402
 step=4025 tokens=131891200 train_loss=1.58005 lr=0.0022767002523700714 grad_norm=0.1164 tokens_per_sec=62987 gpu_mem_gb=7.332
+step=4050 tokens=132710400 train_loss=1.59856 lr=0.0022720542727846463 grad_norm=0.1088 tokens_per_sec=73163 gpu_mem_gb=7.332
