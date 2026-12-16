@@ -146,6 +146,34 @@ def analyse(model, eot: int, device, n_top: int = 3, n_random_draws: int = 5, ba
     return {"summary": summary, "rows": rows}
 
 
+@torch.no_grad()
+def variants(model, eot: int, device, batch: int = 64, seed: int = 0) -> dict:
+    """Extra diagnostics (not the headline metric): the same repeat test with tokens drawn (a) uniformly
+    (the CLAUDE.md protocol), (b) from the training unigram distribution, (c) as real 50-token chunks from
+    the held-out train slice (last 2.5% of train.bin)."""
+    data = np.memmap(ROOT / "data" / "train.bin", dtype=np.uint16, mode="r")
+    counts = np.bincount(np.asarray(data[:20_000_000]), minlength=model.cfg.vocab_size).astype(float)
+    counts[eot] = 0
+    rng = np.random.default_rng(seed)
+    lo = int(len(data) * 0.975)
+
+    def rep(r):
+        r = torch.as_tensor(np.asarray(r, dtype=np.int64))
+        return torch.cat([torch.full((batch, 1), eot), r, r], 1).to(device)
+
+    real = np.stack([data[i:i + HALF] for i in rng.integers(lo, len(data) - HALF, batch)])
+    out = {}
+    for name, idx in (("uniform_random", repeated_tokens(batch, model.cfg.vocab_size, eot, seed, device)),
+                      ("unigram_random", rep(rng.choice(model.cfg.vocab_size, (batch, HALF), p=counts / counts.sum()))),
+                      ("real_text_chunk", rep(real))):
+        f, s = half_losses(per_position_loss(model, idx))
+        ind, _ = head_scores(model, idx)
+        top = np.argsort(-ind, axis=None)[:3]
+        out[name] = {"first_half_loss": f, "second_half_loss": s, "max_induction_score": float(ind.max()),
+                     "top_heads": [f"{t // ind.shape[1]}.{t % ind.shape[1]}" for t in top]}
+    return out
+
+
 def phase_change(run_id: str, eot: int, device, batch: int = 64) -> list[dict]:
     from src.train import load_model_from_ckpt
     ck = sorted((ROOT / "checkpoints" / run_id).glob("ckpt_step*.pt"))
@@ -217,7 +245,8 @@ def main():
         model = load_model_from_ckpt(ROOT / "checkpoints" / run_id / "ckpt_latest.pt", device)
         res = analyse(model, eot, device)
         series[tag] = phase_change(run_id, eot, device)
-        results[tag] = {"run_id": run_id, **res["summary"], "phase_change": series[tag]}
+        results[tag] = {"run_id": run_id, **res["summary"], "phase_change": series[tag],
+                        "variants_diagnostic": variants(model, eot, device)}
         suffix = "" if tag == args.main else f"_{tag}"
         plot_heatmaps(res["summary"], f"{tag.upper()} ({run_id}): attention scores on repeated random tokens",
                       out / f"induction_heatmap{suffix}.png")
