@@ -146,7 +146,12 @@ class Logger:
         if cfg.wandb:
             try:
                 import wandb
-                self.wandb = wandb.init(project=cfg.wandb_project, group=cfg.wandb_group, name=cfg.run_id,
+                netrc = Path.home() / ".netrc"
+                logged_in = bool(os.environ.get("WANDB_API_KEY")) or (
+                    netrc.exists() and "api.wandb.ai" in netrc.read_text())
+                # never block on a login prompt: without credentials, log offline (sync later with `wandb sync`)
+                mode = os.environ.get("WANDB_MODE") or ("online" if logged_in else "offline")
+                self.wandb = wandb.init(mode=mode, project=cfg.wandb_project, group=cfg.wandb_group, name=cfg.run_id,
                                         id=cfg.run_id, resume="allow", config={**dataclasses.asdict(cfg), **meta},
                                         tags=[cfg.run_id, meta.get("git_hash", "")])
             except Exception as e:  # not logged in / offline: keep going on CSV
