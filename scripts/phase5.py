@@ -70,6 +70,14 @@ def main():
     lm_ckpt = f"checkpoints/{xl}/ckpt_latest.pt"
     log(f"XL done; LM checkpoint {lm_ckpt}")
 
+    # Phase 3 + 4 analyses first (minutes); failures are logged but do not block the SAEs
+    for step in (["-m", "src.analysis.scaling"],
+                 ["-m", "src.analysis.induction", "--runs", f"xl={xl}", "xs=main_xs", "l=main_l", "--main", "xl"]):
+        log("analysis: " + " ".join(step))
+        rc = subprocess.call([sys.executable, "-u", *step], cwd=ROOT,
+                             stdout=open(ROOT / "runs" / "analysis.log", "a"), stderr=subprocess.STDOUT)
+        log(f"analysis exit {rc}")
+
     from src.sae.train_sae import choose_l1_lambdas
     lambdas = [0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0]
     cal = ROOT / "configs" / "sae" / "l1_calibrate.yaml"
