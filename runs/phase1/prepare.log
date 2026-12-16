@@ -1,0 +1,55 @@
+loading dataset...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train stories 2,119,719, val stories 21,990
+merge 250/3839: (115, 420) -> 505 (count 17909)
+merge 500/3839: (464, 603) -> 755 (count 7169)
+merge 750/3839: (492, 961) -> 1005 (count 3959)
+merge 1000/3839: (296, 797) -> 1255 (count 2605)
+merge 1250/3839: (599, 107) -> 1505 (count 1824)
+merge 1500/3839: (467, 442) -> 1755 (count 1312)
+merge 1750/3839: (1181, 121) -> 2005 (count 979)
+merge 2000/3839: (1871, 301) -> 2255 (count 755)
+merge 2250/3839: (726, 302) -> 2505 (count 600)
+merge 2500/3839: (267, 647) -> 2755 (count 493)
+merge 2750/3839: (332, 330) -> 3005 (count 413)
+merge 3000/3839: (755, 1752) -> 3255 (count 364)
+merge 3250/3839: (726, 1623) -> 3505 (count 317)
+merge 3500/3839: (510, 1271) -> 3755 (count 280)
+merge 3750/3839: (522, 100) -> 4005 (count 247)
+trained ours in 3s
+bytes/token on val: ours 3.9506, HF 3.9506
+  val.bin: batch 1/11, 399,296 tokens, 2s
+  train.bin: batch 1/1060, 431,536 tokens, 3s
+  train.bin: batch 51/1060, 22,941,930 tokens, 4s
+  train.bin: batch 101/1060, 46,555,074 tokens, 6s
+  train.bin: batch 151/1060, 69,848,413 tokens, 8s
+  train.bin: batch 201/1060, 92,574,551 tokens, 10s
+  train.bin: batch 251/1060, 115,595,268 tokens, 11s
+  train.bin: batch 301/1060, 138,480,988 tokens, 13s
+  train.bin: batch 351/1060, 161,968,482 tokens, 15s
+  train.bin: batch 401/1060, 185,212,393 tokens, 16s
+  train.bin: batch 451/1060, 207,614,456 tokens, 18s
+  train.bin: batch 501/1060, 230,665,854 tokens, 20s
+  train.bin: batch 551/1060, 253,517,786 tokens, 22s
+  train.bin: batch 601/1060, 276,003,535 tokens, 23s
+  train.bin: batch 651/1060, 299,286,625 tokens, 25s
+  train.bin: batch 701/1060, 322,136,832 tokens, 27s
+  train.bin: batch 751/1060, 344,582,887 tokens, 29s
+  train.bin: batch 801/1060, 367,374,241 tokens, 31s
+  train.bin: batch 851/1060, 390,326,605 tokens, 33s
+  train.bin: batch 901/1060, 413,000,376 tokens, 34s
+  train.bin: batch 951/1060, 435,829,926 tokens, 36s
+  train.bin: batch 1001/1060, 458,766,054 tokens, 38s
+  train.bin: batch 1051/1060, 481,740,061 tokens, 40s
+{
+  "vocab_size": 4096,
+  "eot_id": 4095,
+  "dtype": "uint16",
+  "train_tokens": 486015483,
+  "val_tokens": 4886647,
+  "train_stories": 2119719,
+  "val_stories": 21990,
+  "train_bytes_per_token": 3.932544462199508,
+  "val_bytes_per_token": 3.9506074117866894,
+  "tokenizer": "checkpoints/tokenizer/bpe.json"
+}

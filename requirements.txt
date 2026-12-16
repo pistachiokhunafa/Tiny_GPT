@@ -6,7 +6,7 @@ pytest==9.2.0
 PyYAML==6.0.5
 regex==2026.12.10
 scipy==1.18.1
-tokenizers==1.0.0
+tokenizers==0.23.3  # reference only; 1.0 removed trainers
 torch==2.15.0
 tqdm==4.70.2
 wandb==0.31.3
