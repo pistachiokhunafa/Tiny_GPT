@@ -82,3 +82,7 @@ skip main_xs (done)
 skip main_l_seed1 (done)
 skip main_xs_seed1 (done)
 21:25:32 main_l is running in another queue; waiting
+21:41:02 skip main_l (finished elsewhere)
+queue finished; failed: none
+2026-12-16 21:41:12 queue end, exit 0
+2026-12-16 21:41:12 autopilot finished (all ok)

@@ -11,3 +11,5 @@
 2026-12-16 20:09:11 queue start (6 configs, parallel 6, attempt 1)
 2026-12-16 21:25:32 queue end, exit 1
 2026-12-16 21:25:32 queue start (6 configs, parallel 6, attempt 2)
+2026-12-16 21:41:12 queue end, exit 0
+2026-12-16 21:41:12 autopilot finished (all ok)
