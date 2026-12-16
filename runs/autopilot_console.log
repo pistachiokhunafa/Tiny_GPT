@@ -1,0 +1,70 @@
+2026-12-16 18:48:24 queue start (13 configs, parallel 4)
+18:48:24 start xl_baseline (pid 21693)
+18:48:24 start sweep_xl_lr1e-3 (pid 21694)
+18:48:24 start sweep_xl_lr2e-3 (pid 21695)
+18:48:24 start sweep_xl_lr4e-3 (pid 21696)
+18:51:14 FAIL  sweep_xl_lr2e-3 (exit 1), see runs/sweep_xl_lr2e-3/train.log
+18:51:14 start sweep_xl_lr8e-3 (pid 23090)
+18:51:24 FAIL  sweep_xl_lr8e-3 (exit 1), see runs/sweep_xl_lr8e-3/train.log
+18:51:24 start sweep_m_lr1e-3 (pid 23286)
+2026-12-16 18:54:20 queue start (13 configs, parallel 6, attempt 1)
+18:54:20 start xl_baseline (pid 43078, ~6.5 GB)
+18:54:20 start sweep_xl_lr1e-3 (pid 43079, ~6.5 GB)
+18:54:20 start sweep_xl_lr2e-3 (pid 43080, ~6.5 GB)
+18:54:30 FAIL  xl_baseline (exit 1), see runs/xl_baseline/train.log
+18:54:30 FAIL  sweep_xl_lr1e-3 (exit 1), see runs/sweep_xl_lr1e-3/train.log
+18:54:30 start sweep_xl_lr4e-3 (pid 43387, ~6.5 GB)
+18:54:30 start sweep_xl_lr8e-3 (pid 43388, ~6.5 GB)
+18:54:40 FAIL  sweep_xl_lr4e-3 (exit 1), see runs/sweep_xl_lr4e-3/train.log
+18:54:40 start sweep_m_lr1e-3 (pid 43629, ~3.5 GB)
+18:54:40 start sweep_m_lr2e-3 (pid 43630, ~3.5 GB)
+19:07:40 done  sweep_m_lr1e-3
+19:07:40 done  sweep_m_lr2e-3
+19:07:40 start sweep_m_lr4e-3 (pid 47214, ~3.5 GB)
+19:07:40 start sweep_m_lr8e-3 (pid 47215, ~3.5 GB)
+19:20:41 done  sweep_xl_lr2e-3
+19:20:41 done  sweep_m_lr4e-3
+19:20:41 done  sweep_m_lr8e-3
+19:20:41 start sweep_xs_lr1e-3 (pid 109810, ~2.5 GB)
+19:20:41 start sweep_xs_lr2e-3 (pid 109811, ~2.5 GB)
+19:20:41 start sweep_xs_lr4e-3 (pid 109812, ~2.5 GB)
+19:20:41 start sweep_xs_lr8e-3 (pid 109813, ~2.5 GB)
+19:20:51 done  sweep_xl_lr8e-3
+19:25:31 done  sweep_xs_lr1e-3
+19:25:31 done  sweep_xs_lr2e-3
+19:25:31 done  sweep_xs_lr4e-3
+19:25:31 done  sweep_xs_lr8e-3
+queue finished; failed: ['xl_baseline', 'sweep_xl_lr1e-3', 'sweep_xl_lr4e-3']
+2026-12-16 19:25:31 queue end, exit 1
+2026-12-16 19:25:31 queue start (13 configs, parallel 6, attempt 2)
+skip sweep_xl_lr2e-3 (done)
+skip sweep_xl_lr8e-3 (done)
+skip sweep_m_lr1e-3 (done)
+skip sweep_m_lr2e-3 (done)
+skip sweep_m_lr4e-3 (done)
+skip sweep_m_lr8e-3 (done)
+skip sweep_xs_lr1e-3 (done)
+skip sweep_xs_lr2e-3 (done)
+skip sweep_xs_lr4e-3 (done)
+skip sweep_xs_lr8e-3 (done)
+19:25:31 start xl_baseline (pid 132321, ~6.5 GB)
+19:25:31 start sweep_xl_lr1e-3 (pid 132322, ~6.5 GB)
+19:25:31 start sweep_xl_lr4e-3 (pid 132323, ~6.5 GB)
+19:43:01 done  sweep_xl_lr1e-3
+19:43:01 done  sweep_xl_lr4e-3
+20:09:11 done  xl_baseline
+queue finished; failed: none
+2026-12-16 20:09:11 queue end, exit 0
+2026-12-16 20:09:11 best LR xs: 4e-3; final val losses {'1e-3': 2.2919, '2e-3': 2.18693, '4e-3': 2.13351, '8e-3': 2.16504}
+2026-12-16 20:09:11 best LR m: 8e-3 (edge of grid); final val losses {'1e-3': 1.86875, '2e-3': 1.81507, '4e-3': 1.78641, '8e-3': 1.78613}
+2026-12-16 20:09:11 best LR xl: 2e-3; final val losses {'1e-3': 1.65275, '2e-3': 1.62901, '4e-3': 1.63184, '8e-3': 2.94483}
+2026-12-16 20:09:11 LRs for main runs: {'xs': '4.000e-03', 's': '4.393e-03', 'm': '8.000e-03', 'l': '3.498e-03', 'xl': '2.000e-03'}
+2026-12-16 20:09:11 XL best LR is 2e-3: xl_baseline doubles as the XL main run
+2026-12-16 20:09:11 queue start (6 configs, parallel 6, attempt 1)
+20:09:11 start main_l (pid 143164, ~4.5 GB)
+20:09:11 start main_m (pid 143165, ~3.5 GB)
+20:09:11 start main_s (pid 143166, ~3.0 GB)
+20:09:11 start main_xs (pid 143167, ~2.5 GB)
+20:09:11 start main_l_seed1 (pid 143168, ~4.5 GB)
+20:09:11 start main_xs_seed1 (pid 143169, ~2.5 GB)
+20:09:41 FAIL  main_l (exit 1), see runs/main_l/train.log

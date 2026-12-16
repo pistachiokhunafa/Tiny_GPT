@@ -1,0 +1,6 @@
+2026-12-16 20:09:18 XL model run: xl_baseline; waiting for it to finish
+2026-12-16 20:09:18 XL done; LM checkpoint checkpoints/xl_baseline/ckpt_latest.pt
+2026-12-16 20:09:19 run: -m src.sae.train_sae --config configs/sae/l1_calibrate.yaml --resume
+2026-12-16 20:09:32 STOP: exit 1
+2026-12-16 20:11:10 XL model run: xl_baseline; waiting for it and for the whole Phase 3 autopilot to finish (GPU memory)
+2026-12-16 20:13:19 XL model run: xl_baseline; waiting for it and for the whole Phase 3 autopilot to finish (GPU memory)
