@@ -219,7 +219,7 @@ def train(cfg: TrainConfig, resume: bool = False, stop_at: int | None = None, qu
 
     start = 0
     if resume and latest.exists():
-        obj = torch.load(latest, map_location=device, weights_only=False)
+        obj = torch.load(latest, map_location="cpu", weights_only=False)  # RNG states must stay on CPU
         model.load_state_dict(obj["model"])
         opt.load_state_dict(obj["optimizer"])
         if scaler is not None and obj["scaler"] is not None:
