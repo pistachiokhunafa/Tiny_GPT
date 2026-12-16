@@ -1,0 +1,15 @@
+datasets==5.2.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+pytest==9.2.0
+PyYAML==6.0.5
+regex==2026.12.10
+scipy==1.18.1
+tokenizers==1.0.0
+torch==2.15.0
+tqdm==4.70.2
+wandb==0.31.3
+# reference-only (tests), installed when Phases 4-5 start:
+# transformer-lens
+# sae-lens
