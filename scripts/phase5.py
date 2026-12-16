@@ -29,12 +29,18 @@ def log(msg):
         f.write(line + "\n")
 
 
-def run(args: list[str]) -> None:
-    log("run: " + " ".join(args))
-    rc = subprocess.call([sys.executable, "-u", *args], cwd=ROOT)
-    if rc != 0:
-        log(f"STOP: exit {rc}")
-        sys.exit(rc)
+def run(args: list[str], retries: int = 2) -> None:
+    """Run a step; on failure retry (training steps use --resume, so they continue from the last checkpoint)."""
+    for attempt in range(retries + 1):
+        log(f"run (attempt {attempt + 1}): " + " ".join(args))
+        rc = subprocess.call([sys.executable, "-u", *args], cwd=ROOT,
+                             env={**__import__("os").environ, "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"})
+        if rc == 0:
+            return
+        log(f"step failed with exit {rc}")
+        time.sleep(30)
+    log("STOP: step failed after retries")
+    sys.exit(1)
 
 
 def xl_run_id() -> str:
@@ -57,8 +63,9 @@ def write_cfg(path: Path, run_id: str, lm_ckpt: str, saes: list[dict], total_tok
 
 def main():
     xl = xl_run_id()
-    log(f"XL model run: {xl}; waiting for it to finish")
-    while not (ROOT / "runs" / xl / "DONE").exists():
+    log(f"XL model run: {xl}; waiting for it and for the whole Phase 3 autopilot to finish (GPU memory)")
+    ap_log = ROOT / "runs" / "autopilot.log"
+    while not (ROOT / "runs" / xl / "DONE").exists() or "autopilot finished" not in (ap_log.read_text() if ap_log.exists() else ""):
         time.sleep(60)
     lm_ckpt = f"checkpoints/{xl}/ckpt_latest.pt"
     log(f"XL done; LM checkpoint {lm_ckpt}")
