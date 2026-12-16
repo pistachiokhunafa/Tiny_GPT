@@ -1,0 +1,1 @@
+step,tokens,train_loss,val_loss,lr,grad_norm,tokens_per_sec,gpu_mem_gb
