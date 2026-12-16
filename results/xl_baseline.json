@@ -1,0 +1,22 @@
+{
+  "run": "xl_baseline",
+  "git_hash": "ffe2e68",
+  "gpu": "NVIDIA L4",
+  "non_embedding_params": 10621824,
+  "total_params": 12194688,
+  "steps": 14832,
+  "tokens": 486014976,
+  "tokens_per_step": 32768,
+  "lr": 0.002,
+  "amp_dtype": "torch.bfloat16",
+  "final_val_loss": 1.4467,
+  "final_train_loss_logged": 1.42645,
+  "n_evals": 60,
+  "val_loss_increases_between_evals": [],
+  "tokens_per_sec_solo_median": 272037.0,
+  "tokens_per_sec_solo_intervals": 346,
+  "tokens_per_sec_note": "median over logged intervals from step 4000 on, when the run had the GPU to itself; intervals containing eval/sampling excluded. Earlier steps shared the GPU.",
+  "peak_gpu_memory_gb": 4.907,
+  "peak_memory_note": "torch.cuda.max_memory_allocated; the process also holds ~1 GB CUDA context and the on-GPU token data",
+  "resumed_from_step": 500
+}

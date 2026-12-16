@@ -23,7 +23,8 @@ class MemmapLoader:
         self.dev_data = None
         if on_device:
             assert int(self.data.max()) < 32768, "ids must fit in int16 for on-device storage"
-            self.dev_data = torch.from_numpy(np.asarray(self.data).view(np.int16)).to(self.device)
+            # np.array makes a writable host copy (silences the non-writable warning), then one copy to the device
+            self.dev_data = torch.from_numpy(np.array(self.data).view(np.int16)).to(self.device)
             self.offsets = torch.arange(ctx_len + 1, device=self.device)
 
     def get_batch(self) -> tuple[torch.Tensor, torch.Tensor]:
