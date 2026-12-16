@@ -1,0 +1,54 @@
+{
+  "form": "L(N) = a * (N/1e6)^(-alpha) + c, N = non-embedding params",
+  "a": 0.8901422634070335,
+  "alpha": 0.21814804779644348,
+  "c": 0.9129141568490926,
+  "alpha_bootstrap_95": [
+    0.09959813767984939,
+    0.5303639832894422
+  ],
+  "bootstrap_reps_ok": 1804,
+  "bootstrap_reps_failed": 196,
+  "bootstrap_method": "resample (N, L) points with replacement, refit; reps with < 3 distinct sizes skipped",
+  "loss_decreases_with_size": true,
+  "seed_spread": {
+    "xs": 0.003689999999999749,
+    "l": 0.0012400000000001299
+  },
+  "neighbour_gaps": {
+    "xs->s": 0.25670999999999977,
+    "s->m": 0.11965000000000003,
+    "m->l": 0.09921000000000002,
+    "l->xl": 0.09139999999999993
+  },
+  "points": [
+    {
+      "size": "xs",
+      "N": 377472,
+      "val_loss": 2.01367
+    },
+    {
+      "size": "s",
+      "N": 1271200,
+      "val_loss": 1.75696
+    },
+    {
+      "size": "m",
+      "N": 2656704,
+      "val_loss": 1.63731
+    },
+    {
+      "size": "l",
+      "N": 4820224,
+      "val_loss": 1.5381
+    },
+    {
+      "size": "xl",
+      "N": 10621824,
+      "val_loss": 1.4467
+    }
+  ]
+}
+xl: rep loss first 13.831 second 12.293; top heads [{'head': '3.3', 'score': 0.1458248645067215}, {'head': '4.2', 'score': 0.12273792177438736}, {'head': '5.5', 'score': 0.049079861491918564}]; ablate top -> 12.954, random -> 12.443
+xs: rep loss first 14.658 second 14.023; top heads [{'head': '1.2', 'score': 0.0212247371673584}, {'head': '0.1', 'score': 0.002326827496290207}, {'head': '0.2', 'score': 0.0007506037945859134}]; ablate top -> 13.949, random -> 13.663
+l: rep loss first 14.462 second 13.255; top heads [{'head': '2.4', 'score': 0.12403556704521179}, {'head': '2.6', 'score': 0.03806722164154053}, {'head': '5.7', 'score': 0.03626031428575516}]; ablate top -> 13.544, random -> 13.228

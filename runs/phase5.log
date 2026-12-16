@@ -6,3 +6,10 @@
 2026-12-16 20:13:19 XL model run: xl_baseline; waiting for it and for the whole Phase 3 autopilot to finish (GPU memory)
 2026-12-16 20:21:18 XL model run: xl_baseline; waiting for it and for the whole Phase 3 autopilot to finish (GPU memory)
 2026-12-16 20:27:26 XL model run: xl_baseline; waiting for it and for the whole Phase 3 autopilot to finish (GPU memory)
+2026-12-16 21:41:26 XL done; LM checkpoint checkpoints/xl_baseline/ckpt_latest.pt
+2026-12-16 21:41:26 starting XXL main run alongside the SAEs
+2026-12-16 21:41:26 analysis: -m src.analysis.scaling
+2026-12-16 21:41:36 analysis exit 0
+2026-12-16 21:41:36 analysis: -m src.analysis.induction --runs xl=xl_baseline xs=main_xs l=main_l --main xl
+2026-12-16 21:42:05 analysis exit 0
+2026-12-16 21:42:07 run (attempt 1): -m src.sae.train_sae --config configs/sae/l1_calibrate.yaml --resume

@@ -123,3 +123,107 @@ Lily's
 "Look, Lily, there is a sign in the bushes. It says, "Home Tubs the leaves for something else. A big hole in the fence."
 
 Lily and Tom were curious. They wanted to see what was behind the fence. They climbed over the fence and into the hole. It was dark and dusty. They saw some bugs and dirt
+
+## step 2250 (val 1.70585)
+
+> Once upon a time, there was a little girl. She was very excited because it was her first time going to school. She was so glad that she had gone to school and made lots of friends.
+
+One day, she was in the classroom when she saw something sparkle. It was a magical light! It was so pretty! She wanted to get closer to it.
+
+So, she ran towards the light. But when she got close, her teacher said â€œNo, you canâ€™t go to school today!â€ The little girl felt sad and she didnâ€™t
+
+> Lily and Tom were playing in the park. They saw a swing on a tree. They wanted to swing on the swing. They ran to the swing and climbed on the slide. They had fun.
+
+But then they heard a loud noise. It was a bird. The bird was very scared. It flew away from the tree. It flew to the park near the swings.
+
+Lily and Tom stopped swinging. They looked at the bird. The bird was not scary. It was just curious. They wanted to say hello.
+
+They ran to their moms. They told them about the bird.
+
+## step 2500 (val 1.68532)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic seed and it made her happy. She put the seed on the ground and watched it grow. Her friend, Emma, came over to play.
+
+Lily said, "Wow, your seed is so beautiful! Can I play with it?" Emma replied, "Sure, we can play catch!" They played catch for a while, but then Lily noticed that the seed was starting to grow. She said, "Oh no! I can't sleep."
+
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food with the spoon. They had pots, pans, spoons and spoons. They also had a big pot with a pot on it.
+
+"Look, I found a gold pot!" Lily said, holding up a gold pot. "It looks gold and shiny and loud. Let's cook something with it!"
+
+"No, don't!" Tom said, grabbing a gold pot from the pot. "We can't use it. It is not ours. We can
+
+## step 2750 (val 1.66694)
+
+> Once upon a time, there was a girl. She was very excited to dress up in her room. She grabbed her favorite pink dress and put it on. She looked so pretty.
+
+But when she went to the store, she found a toy that she wanted. It was a cute doll, with yellow eyes and red hair. She was so happy!
+
+She put the doll in her room. She wanted to show it to her family. She put her new doll in her room and went to show it to her family. Everyone who saw it was very happy.
+
+The girl was so proud
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches. They want to climb the tree and see what is on the other side.
+
+"Can we climb the tree?" Lily asks Tom.
+
+"OK, but be careful," Tom says.
+
+They climb the tree and look for things to climb. They see a house with cars and people. They also see some old and dirty things.
+
+"Wow, look what this is!" Lily says.
+
+"Let's go and see!" Tom says.
+
+
+## step 3000 (val 1.6516)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world. One day, she found a box under a big tree. She was curious and wanted to see what was inside the box.
+
+Lily tried to open the box, but it was too heavy. She pushed and pushed, but it wouldn't budge. So, she decided to try to open the lid. She pulled and pulled, but the lid wouldn't budge.
+
+Suddenly, a big bird appeared and said, "Don't worry, little girl. I can help you open the
+
+> Lily and Tom were playing in the park. They liked to swing on the swings and slide on the slide. But today, it was rain. Water spilled on the grass and the grass and the grass. Lily and Tom were bored.
+
+"Let's go to the park," Tom said. "We can swing and slide."
+
+"OK," Lily said.
+
+They ran to the house. They saw a big sign on the wall. It said "Do not walk there".
+
+"Can we look at the sign?" Tom asked.
+
+"Maybe, if you are good
+
+## step 3250 (val 1.63866)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore her neighborhood. One day, she found a big, hairy bug and decided to take it home.
+
+As the sun began to set, Lily's mom told her it was time to wash the dishes in the sink. Lily didn't like to wash the dishes because they were dirty and scary, but her mom promised to help. 
+
+After the dish was clean, Lily's mom suggested they take a napkin to rest. Lily snuggled in the chair and her mom helped her nap. They both enjoyed
+
+> Lily and Tom are friends. They like to play with toys and books. Today, they go to the park with Mom and Dad. The park has a big yard with many trees and flowers. There are many flowers and trees and birds.
+
+"Look, Mom!" Lily says. "I have a new ball!"
+
+"Me too!" Mom says. She gives Lily and Tom a book of poems. "You can read them to me after you are done."
+
+"Yay!" Lily and Tom say. They go to the kitchen and see Mom sitting on a chair. She has a
+
+## step 3500 (val 1.62557)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine. One day, she saw a shiny thing on the ground. It was a shiny thing and she wanted to take it.
+
+Lily picked up the shiny thing and showed it to her mommy. "Look, mommy! I found a pretty thing!" she said.
+
+Her mommy smiled and said, "That's a pretty thing, Lily. But be careful, it can be dangerous. Sometimes things that seem pretty can be dangerous."
+
+Lily nodded and continued playing with the shiny thing. She didn't
+
+> Lily and Tom are friends. They like to play with trains. They have many toy trains of different colors and sizes. They make roads on the tracks and made loud noises.
+
+One day, they find a new train in the box. It is big and brown and has many colors. It can make noises and move its engine. It can make sounds and move its engine. Lily and Tom want to play with the train.
+
+They take turns to ride the train, and make noises and move it and the engine. Lily goes first. She pushes the engine along
