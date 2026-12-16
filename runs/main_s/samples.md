@@ -308,3 +308,166 @@ Anna took a deep breath and opened the book. Inside,
 "Let of climb the tree and touch the branch." Lily says. She is independent. She takes a branch and holds the branch. She gives the branch to Tom. She holds her arm and wears a little bit. She holds the branch and walks it gently.
 
 Tom walks slowly to the branch. He holds the branch and pulls it down. He feels the branch shake. He falls to the ground
+
+## step 4750 (val 1.92534)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world. One day, she was playing in the park when she saw a big statue of a beautiful butterfly. She thought it was so pretty.
+
+Lily wanted to take the statue home, so she asked her mommy to give it a try. Her mommy gave her a tissue and said, "Be careful, it will be easy to walk around." Lily was a bit nervous but she listened to her mommy.
+
+Later that day, Lily's mommy told her to stay patient while going on a
+
+> Lily and Tom were playing in the kitchen with their mom. They wanted to make soup for their mom. They had a big box with many pots and pans.
+
+"Let's make soup, Lily!" Tom said. He grabbed a small pot and pretended to cook soup on the stove.
+
+"OK, let's go!" Lily said. She was careful and followed her mom to the garden.
+
+They took the pots and pans and started to potter. They put the pots on the stove and waited for Mom to come back. Mom was waiting for them.
+
+
+## step 5000 (val 1.9212)
+
+> Once upon a time, there was a girl. She was very excited because it was a special day. She was walking by a pond. It was filled with delicious sweets and juicy treats. 
+
+Suddenly, the little girl heard a voice. It was her mom calling her the little girl. She quickly turned back and saw a little boy! He was crying and asked what was wrong. 
+
+The little girl said, â€œI can help you get out of there. What should I do?â€ The boy smiled and knew he needed help. He grabbed her tight and gave her a big hug.
+
+> Lily and Tom are friends. They like to play in the park. It is a sunny day. The sky is green and blue. It has many colors.
+
+Lily and Tom like to play with matches. They make matches and matches. They also have a toy car for a car and a ball. They are happy.
+
+They run to the car and play with it. They have fun. They make a new friend.
+
+"Look at our matches!" Lily says. "Can we play with them?"
+
+"Yes, they can. But remember, no one
+
+## step 5250 (val 1.91349)
+
+> Once upon a time, there was a little girl named Lily. She loved to go outside and play and explore. One day, she saw a big, green bird in the sky. The bird was brown and had wings. Lily watched the bird fly in the sky and the birds fly in the sky.
+
+Lily's mommy was making a spicy food for her dinner. Lily was happy and ate her dinner. She felt good knowing that she did the right thing. To her dinner, she ate and drank her dinner. But after dinner, Lily felt sick too. She couldn't go outside again.
+
+Lily
+
+> Lily and Tom are friends. They like to play together and swing. One day, they go to the park with their mom and dad. They see a big hill with grass and flowers.
+
+"Look, dad, a hill!" Lily says. "Let's climb it!"
+
+"Me too!" dad says. "You will see it here!"
+
+They go to the hill and start to climb. But they see something else. It is dark and scary.
+
+"Maybe we can find a place to hide," dad says. "We can find a spot, mom, dad.
+
+## step 5500 (val 1.90635)
+
+> Once upon a time, there was a girl named Lily. She loved to play in the yard with her friends. One day, she saw a big, green ball in the yard. She ran to the bike and pushed it with all her might. Her friends listened and continued playing the big blue ball.
+
+Lily's friends noticed that the ball was broken and they asked what was wrong. They told them about the ball and how they couldn't get it back. Lily's friends understood and they suggested that they buy a new foot. They all went to the store and bought it. Lily's friends were happy and
+
+> Lily and Tom were playing in the park with their ball. They liked to throw the ball and the ball. Lily was very happy when Tom threw it. She threw the ball and he made a loud noise.
+
+"Look, Tom, this is my ball!" she shouted.
+
+Tom looked at the ball and said, "That is not nice. This is our ball. You can't play with it. It is not yours."
+
+"No, you are not," Tom said. "That is our ball. You can't play with it."
+
+He threw the ball too far
+
+## step 5750 (val 1.90308)
+
+> Once upon a time, there was a girl. She was three. She wanted to show her name and find new friends. She was so glad to have all of them.
+
+Her family was always smiling and looking at the special toys. They loved to play with the toys, their books and other things. The girl was so envious to herself and she would never forget what she had to take care of.
+
+One day, she decided to go exploring with her new friends. As she was walking, she heard a loud noise. She ran closer and saw a little boy. He had a big smile and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red and green leaves. They want to climb the tree and find a nut under a tree.
+
+"Let's go up, Tom!" Lily says. She grabs a nut and puts it in her mouth. "Maybe the nut is something fun to eat!"
+
+Tom nods. He likes nuts. One nut is too high and too slippery. He tries to reach the nut with his teeth, but he can't reach it. He feels proud.
+
+"Look,
+
+## step 6000 (val 1.89682)
+
+> Once upon a time, there was a girl who loved to play. She wanted to show her mom and dad how she used to get her favorite toys. Her mom and dad were so proud of her and her house. 
+
+One day, the girl had a surprise for her mom. She saw a big surprise! A red ball was a mixer with lots of colors. She was so excited! She grabbed the mixer and started to mix it. It was her favorite colour! 
+
+The girl was surprised and asked her mom about the mixer. Her mom was very happy and said she could make a
+
+> Lily and Tom were playing in the park with their toys. They liked to pretend they were heroes and shootge each other in the park. They made funny noises and had a lot of fun.
+
+But one day, the sky became dark and the wind was blowing fast. Lily and Tom were scared. They did not like the rain. They did not want to go back. They wanted to be friends with each other.
+
+"Tom, what is that?" Lily asked. She looked at Tom and Lily.
+
+"It is a very big balloon. It can fly high in the
+
+## step 6250 (val 1.89164)
+
+> Once upon a time, there was a little girl. She was very excited because it was the day she had to go to school. But first, she had an extra special day.
+
+When she arrived at school, the little girl was feeling very sad. She was sad, but then she had an idea. She decided to organize a new game. She asked her mom if she could take her favorite book.
+
+When her mom brought her an old book, she said â€œNo, you canâ€™ll have it all first!â€ The little girl was so excited! She started playing
+
+> Lily and Tom are friends. They like to play on the swing. It is a fun day outside.
+
+## step 6500 (val 1.885)
+
+> Once upon a time, there was a little girl. She was very excited because it was a sunny day.
+
+The little girl was glad. She had an extra special bag. With one hand and one on the door, she thought about how much she had never done it before.
+
+She decided to try and find out why it was so important. She asked her mom if she could try, and her mom said, "No, it will get dark."
+
+The little girl was disappointed. She asked her mom, "What can we do?"
+
+Her mom said, "We have a
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. It is very steam. They want to climb the hill and find a hill.
+
+They start to climb the hill. They climb up the hill and sit on the trail. They laugh and scream. They feel happy and strong.
+
+"Come on, Tom, it is fun!" Lily says.
+
+"Yes, Lily, let's get on the trail!" Tom says.
+
+They go across the trail. They see yellow rocks, green rocks, and
+
+## step 6750 (val 1.88101)
+
+> Once upon a time, there was a girl. She was three years old. She loved to play and explore new places.
+
+One sunny day, she decided to go for a walk in the park. She walked and walked until she found a beautiful tree. She was so excited to explore it, so she stepped back and admired it.
+
+The girl continued to walk around the park, enjoying the sunshine and the sun shining down. 
+
+Suddenly, she saw a big purple tree. She looked up and saw a big, purple tree. She was so curious and she leaned over to get a closer look
+
+> Lily and Tom were playing in the kitchen see Mom. She saw a big jar on the table. She was curious and wanted to open it. She climbed up the chair to grab the jar. But there was a big jar with many numbers on it.
+
+"Wait! We have to wait!" Tom said. He tried to open the jar, but it was hard and loud. He was very frustrated and frustrated. He wanted to open it. He reached for a piece, but he slipped it too tight.
+
+"Tom! Stay! That's my piece!" Lily cried. She
+
+## step 7000 (val 1.87615)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday and she was ready to get her birthday present.
+
+The little girl and her family went to the store and there were lots of balloons. They were all out of nowhere and the little girl saw a big surprise. She ran over to it and asked, "What's this surprise?"
+
+Her dad smiled and said, "That's a surprise, the little girl. Let's go get it!"
+
+The little girl was so excited. She ran outside and grabbed it. Inside, she found a surprise
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food. Lily had a big jar of flour and one cucet that she used to mix the flour, sugar and sugar. Tom put the milk on the stove and said they were ready for it.
+
+"Let's eat the milk!" Lily said. She was careful and careful. She looked at the cucumbers and spoons. She also saw a small jar of flour, a spoon, some cucumbers and some cucumbers. She liked the mix. She put the cucumber

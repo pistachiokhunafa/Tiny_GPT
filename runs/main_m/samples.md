@@ -217,3 +217,129 @@ The dog was so happy
 "Let's go on the slide!" Tom said. "Maybe we can have some fun if we want!"
 
 "OK, but we have to
+
+## step 3250 (val 1.89433)
+
+> Once upon a time, there was a girl named Lily. She loved to play in her yard and watch the birds dance. One day, she saw a big bird flying above and she felt scared. 
+
+Suddenly, she saw a big bird flying high in the sky. She was so scared that she quickly tried to get away from the bird. But the bird flew away and Lily was very sad. She realized that it was just a little bird who had a problem. 
+
+Lily decided to go outside and play in the cloud. She flew to the bird's tree and it felt safe again. Lily felt safe
+
+> Lily and Tom are friends. They like to play with trains. They have a big box of trains. They can make them go fast and make noises.
+
+One day, they find a big box in the garage. The box has a hole and some wires in it. They wonder what is inside.
+
+"Maybe the raccoon is for us," Tom says. "We can use it as a big engine."
+
+"That is a steer key," Lily says. "We can use it and take it to the factory."
+
+They put the box in
+
+## step 3500 (val 1.88914)
+
+> Once upon a time, there was a girl who loved to play. Every day, she would go and find new shapes. She was very flexible and she made an extra special circle. Eventually, she made her own triangle and gave it a big smiley hug. She looked around and saw that everything was in the middle of the world. She knew that her creation made her feel amazing.
+
+The girl wanted to show her friends her new triangle, so she went to her friends and asked them and asked them to come and play. They all took turns playing with the triangle and made a circle
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog. It is brown and furry. It is brown and furry.
+
+"Look, a dog!" Tom says. "He wants to pet it.
+
+"OK, but be gentle," Lily says. "He is cold and soft."
+
+Tom nods. "Can we touch him?"
+
+"Sure, but be gentle," Tom says. "He might be playful. He likes dogs."
+
+They go to the dog. The dog likes balls. He likes balls too.
+
+## step 3750 (val 1.87926)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, hairy bear and decided to take a bath. She put on the cleanest clothes and ran outside.
+
+As the sun got bigger, Lily realized that the fur was making a spicy food. She didn't know what it was, so she decided to keep it. She walked away and had a great time feeling the sweetest food on her skin and her clothes melted.
+
+Lily left the smelly food on the stove with her mom and dad
+
+> Lily and Tom were playing in the kitchen with their toys. They liked to pretend they were chefs and make noises. They had pots, pans, and spoons. They used the pots of the pots and spoons for the pots.
+
+"Look, Sara, I can make a car!" Tom said. He pointed to a table with dolls and a table. "We can make our own cars!"
+
+"OK, Tom, let's make a car with the scale," Sara said. She put the scale to the counter. She put the scale on the
+
+## step 4000 (val 1.87159)
+
+> Once upon a time, there was a girl named Maria. She was three years old and very curious. One day, Maria was outside playing with her friends in the park when she saw a kite. She wanted to try it, but it was too high for her. She asked the owner if she could have it. The owner said yes, but her hand was too high for her. 
+
+Emily was so amazed. She asked the owner if she could try her new kite. The owner said yes and brought it to the park. She ran around and sang her beautiful beautiful kite. 
+
+As she got
+
+> Lily and Tom are friends. They like to play on the swing. The swing is fun and soft. They laugh and smile and laugh.
+
+One day, they see a man with a toy car. The car has a broken car. The car has a red car. The car looks sad.
+
+"Let's play on the swings instead," Tom says.
+
+"OK, but only for a little bit. We have to take some," Lily says.
+
+They go on the swings. They sit on the swings and the slide. They play on the swings. They have fun.
+
+## step 4250 (val 1.86216)
+
+> Once upon a time, there was a girl. She was three years old. She loved to play and explore. One day, she was walking in the forest when she came upon a big bear. 
+
+The bear was feeling lazy so he never stopped moving. He was sad and worried.
+
+But then he remembered something special. He saw a rabbit hopping around and made a cute little rabbit hopping around. 
+
+The bear then gave the little rabbit a hug and said, â€œSee?â€ The rabbit smiled, and the bear hopped closer.
+
+The bear was so happy that he had
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big balloon in the sky. It was so high that they could not see it.
+
+"Wow, look at that balloon!" Lily said. "It was so high and pretty!"
+
+"Can we go closer, Mom?" Tom asked. "It is so high and pretty!"
+
+"Be careful, Tom!" mom said. "It might be dark and scary."
+
+They ran to the balloon and tried to touch it. It was rough and round. They pulled and pushed, but they
+
+## step 4500 (val 1.85398)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and run around in the grass. One day, she found a big, shiny bow and decided to take it home.
+
+As she gave the bow to her mom, she started to play with it. Suddenly, she lost her bow and ran to get her mom. Her mom found her walking and showed her the bow. Lily was so happy to see her bow back! She held it tightly in her hair and ran away.
+
+Later that day, Lily went outside and saw her friend, a little boy named Timmy
+
+> Lily and Tom are friends. They like to play together and swing. One day, they go to the park with Mom and Dad. The park is blue and soft.
+
+The park is big and blue. Lily and Tom see a big dog. The dog is hungry. They run to the dog and shout. They call the dog.
+
+"Stop, dog, stop!" Mom says. "The dog is hungry. He wants to eat some ice cream."
+
+"Can we take a picture?" Lily asks.
+
+"Nice to see the dog. He is nice. He likes
+
+## step 4750 (val 1.84648)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world. One day, she was playing with her mommy when she came home. Her mommy was busy cooking on the stove, but Lily didn't want to wait for the stove to come out.
+
+Later that day, Lily's mommy noticed her running outside and asked what was wrong. "Lily, what's wrong?" asked her mommy. "I want to play outside," said Lily. "I have a toy car."
+
+"Don't worry, Lily," said her mommy. "I'll supp
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog in the park. The dog is black and has a long tail and a red collar. It looks like a bone.
+
+"Look, Lily, a dog!" Tom says. He runs to the dog.
+
+"Hello, dog!" Lily says. She is scared of the dog. She wants to be his friend.
+
+"Hello, doggy, are you?" Lily asks. She shows the dog herses.
+
+"I'm Max, the dog is nice

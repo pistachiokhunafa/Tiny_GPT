@@ -170,3 +170,87 @@ When she
 "Can we go closer and see the moon?" Lily asks. She is curious. She loves the moon and wants to see the moon up close.
 
 "I don't know. Maybe it is too big or too dark," Tom says. He is not intelligent. He is curious. He wants to see the moon up close
+
+## step 2500 (val 1.82606)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her mom. One day, they went to the garden to play and Lily saw a big, dark cloud. She wanted to find her way home but it was dark and dark. 
+
+Lily and her mom walked around the garden looking for her way back. Finally, they found her mommy's house. Lily was so happy to see her mom and her mom. Together, they walked to the garden and saw that the cloud was very big and made of a hot sun. 
+
+Lily and her mom sat
+
+> Lily and Tom are friends. They like to play in the park. They see a big sign on the wall. It says "Do not touch. Who popped that man?"
+
+The man says, "That is a special word. It says Many people love to eat it for dinner. We don't want to go to other people's houses. They are too loud and loud."
+
+Lily and Tom are sad. They like to eat pasta. They want to eat it and eat it.
+
+One day, the man has a big truck. He says, "This is
+
+## step 2750 (val 1.81555)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the woods behind her house. One day, while she was wandering, she found an old stick on her house. She tried to find it, but it didn't belong there. 
+
+Lily tried to remove the stick from a tree, but it didn't budge. She felt sad and miserable. Then, a kind old man saw her and came over to help her. He climbed up the tree and rescued the stick. 
+
+Lily was happy and thanked the old man. She continued walking and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green apples. They run to the tree and pick some apples.
+
+"Look, Lily, one apples!" Tom says. He picks a blue apple and gives one to Lily. They are happy.
+
+But then, the tree is broken. It is broken and has pieces everywhere. The boys are sad.
+
+"What kind of your friend?" Lily asks.
+
+"I don't know, Lily. Maybe the tree is broken," Tom says.
+
+They look around
+
+## step 3000 (val 1.80047)
+
+> Once upon a time, there was a little girl. She was very excited because today was her birthday and she was very excited. She was waiting for a special surprise!
+
+On her birthday, she heard a bright sound. Everything was so colourful and colorful. She was so excited that she couldn't help but smile.
+
+She sat down on her table and began to play. She played with the things and it was so fun. 
+
+Suddenly, she heard a voice. It was coming from the window. She looked up and saw a big, white bird perched in the window. The bird said
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. It is very high and fast.
+
+"Look, Lily, look!" Tom says. "I want to go up the hill!"
+
+"Wait, Tom!" Lily says. "It is too high and the hill is too hard. I can do it!"
+
+Tom helps Lily stand up and climb up the hill. He holds on tight to the top of the hill. He paces down and the hill. He feels the sun on his face.
+
+
+
+## step 3250 (val 1.7847)
+
+> Once upon a time, there was a girl who loved to design. Every day she designed something special with her design. She made a beautiful box of paper and it made her eyes bright and beautiful.
+
+One day, she thought about how beautiful it would be to design the box. She thought and thought until she decided to design a special paper. It was very important to her and she thought she could design it.
+
+The little girl had a special idea. She wrote her name on the paper and made it perfect. She placed pieces of paper and crayons on it. Then she made her way back
+
+> Lily and Tom are friends. They like to play with toys and books. Today, they go to the fair with their mom and dad. They want to see their friends, and their friends, and their family.
+
+But Tom is mean. His room is messy and has many toys. His dad is not happy. He likes his toys and his books. He tells them to stop playing with everything he wants. He says, "Tom, this is enough. You have to listen to me. You can't play with your toys. You have to clean up and put them away. You have to play
+
+## step 3500 (val 1.77501)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, hairy dog and it started to bark. Suddenly, the door shut, so she could go outside and check it out. 
+
+Lily tried to open the door, but it was locked shut. She asked her mom for help, but her mom was busy in the kitchen. Lily felt sad and wanted to go outside and play. 
+
+Suddenly, a big bird appeared and tried to take the door shut. It swamped and locked, and Lily
+
+> Lily and Tom are friends. They like to play in the park. The sun is bright and soft. The sky makes a bright light. Lily and Tom like the light. They find a blue toy car.
+
+"Look, a blue car!" Lily says. She picks up the car. It is red and shiny. She wants to play with it. Tom picks up the car. It is a little bit small. But they can touch the light.
+
+"Maybe we can make the light go very fast," Tom says. He is curious. He wants to see what happens.
+
+
