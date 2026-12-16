@@ -147,11 +147,11 @@ def plot(rows: list[dict], path: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--run", required=True)
+    ap.add_argument("--run", required=True, nargs="+", help="one or more SAE training runs (same LM and layer)")
     ap.add_argument("--dead-tokens", type=int, default=10_000_000)
     ap.add_argument("--ce-tokens", type=int, default=2_000_000)
     args = ap.parse_args()
-    rows = evaluate(args.run, args.dead_tokens, args.ce_tokens)
+    rows = [r for run in args.run for r in evaluate(run, args.dead_tokens, args.ce_tokens)]
     out = ROOT / "results"
     with open(out / "sae_sweep.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
