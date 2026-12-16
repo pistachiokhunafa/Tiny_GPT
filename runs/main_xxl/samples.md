@@ -255,3 +255,23 @@ The bus driver was very kind and he brought lots of animals to help her. He show
 "Oops!" Lily said. She clapped her hands and laughed.
 
 They had a lot of fun making funny faces and making funny faces. They did not hear the doorbell
+
+## step 4250 (val 1.59014)
+
+> Once upon a time, there was a girl who loved to design. Every day she would work hard and make things out. She made cars, houses, and even a house and even a family. 
+
+One day, the girl thought about how much she could design her design. She decided to make something with paper and crayons. She was so excited to make something special. 
+
+The girl grabbed the paper and crayons and started to design. She had a lot of fun cutting out shapes and colors. She made hearts, hearts, and flowers. She was so happy when she made her design.
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big tent in the park. It was blue and colorful and had a gate that went around it.
+
+"Wow, look at the tent!" Lily said. "It is so pretty and fun!"
+
+"Can we go inside?" Tom asked. "Maybe there is treasure or toys or candy everywhere."
+
+They ran to the tent and knocked on it. They were very surprised and curious.
+
+"Maybe we can touch the tent if we are careful," Lily said.
+
+"Maybe we
