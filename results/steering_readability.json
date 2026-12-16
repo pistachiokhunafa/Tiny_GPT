@@ -1,0 +1,14 @@
+{
+  "method": "Claude read the first steered samples per setting (results/steering_samples.md) and judged readability; perplexity at that alpha is from results/steering.csv. A judgement, not a measurement.",
+  "largest_readable_alpha": {
+    "5581 story ending": 4,
+    "3079 cat character": 2,
+    "1879 bugs and spiders": 4,
+    "4971 winning a contest": 16,
+    "5192 falling asleep": 2
+  },
+  "notes": {
+    "4971": "still readable at the largest alpha tested (16), so the true limit may be higher",
+    "5581": "weak effect: at most 11% of stories at alpha 4"
+  }
+}

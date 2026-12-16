@@ -206,6 +206,10 @@ def readme() -> str:
         for r in steer:
             a(f"| {r['label']} ({r['latent']}) | {r['direction']} | {r['alpha']} | {f(r['measure'], 2)} | {f(r['perplexity'], 2)} |")
         a("")
+    rd = jload("steering_readability.json")
+    if rd:
+        a("Largest alpha that still gives readable stories (judged by Claude from the samples): " +
+          ", ".join(f"{k} α={v}" for k, v in rd["largest_readable_alpha"].items()) + ".", "")
     if abl:
         a("Feature ablation (zeroing the feature in the SAE reconstruction where it fires; probability of its top-10 promoted tokens):", "",
           "| Latent | Contexts | P with | P without | Mean drop |", "| --- | --- | --- | --- | --- |")
