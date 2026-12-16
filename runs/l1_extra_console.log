@@ -57,3 +57,15 @@ step 11000/24414 27,121 tok/s | l1_lam1: L0 94.63 FVU 0.128 dead 0.0 | l1_lam0.6
 step 11200/24414 27,120 tok/s | l1_lam1: L0 92.17 FVU 0.12657 dead 0.0 | l1_lam0.6: L0 245.83 FVU 0.08517 dead 0.0 | l1_lam0.35: L0 512.37 FVU 0.05265 dead 0.0
 step 11400/24414 27,095 tok/s | l1_lam1: L0 90.73 FVU 0.12661 dead 0.0 | l1_lam0.6: L0 242.6 FVU 0.08512 dead 0.0 | l1_lam0.35: L0 509.68 FVU 0.05252 dead 0.0
 step 11600/24414 27,062 tok/s | l1_lam1: L0 88.69 FVU 0.12677 dead 0.0002 | l1_lam0.6: L0 238.16 FVU 0.08552 dead 0.0002 | l1_lam0.35: L0 501.5 FVU 0.05323 dead 0.0
+step 11800/24414 27,062 tok/s | l1_lam1: L0 84.72 FVU 0.12523 dead 0.0002 | l1_lam0.6: L0 228.96 FVU 0.08547 dead 0.0002 | l1_lam0.35: L0 493.31 FVU 0.05272 dead 0.0
+step 12000/24414 27,033 tok/s | l1_lam1: L0 83.59 FVU 0.12212 dead 0.0002 | l1_lam0.6: L0 227.86 FVU 0.08303 dead 0.0003 | l1_lam0.35: L0 490.27 FVU 0.05144 dead 0.0
+step 12200/24414 27,031 tok/s | l1_lam1: L0 83.88 FVU 0.12278 dead 0.0002 | l1_lam0.6: L0 228.87 FVU 0.08366 dead 0.0003 | l1_lam0.35: L0 492.65 FVU 0.05137 dead 0.0
+step 12400/24414 27,002 tok/s | l1_lam1: L0 82.07 FVU 0.12197 dead 0.0002 | l1_lam0.6: L0 225.12 FVU 0.08276 dead 0.0003 | l1_lam0.35: L0 486.8 FVU 0.05129 dead 0.0
+step 12600/24414 26,976 tok/s | l1_lam1: L0 79.47 FVU 0.12176 dead 0.0002 | l1_lam0.6: L0 220.25 FVU 0.08296 dead 0.0005 | l1_lam0.35: L0 479.92 FVU 0.05127 dead 0.0
+step 12800/24414 26,976 tok/s | l1_lam1: L0 78.61 FVU 0.12065 dead 0.0002 | l1_lam0.6: L0 217.81 FVU 0.0825 dead 0.0003 | l1_lam0.35: L0 477.57 FVU 0.05091 dead 0.0
+step 13000/24414 26,950 tok/s | l1_lam1: L0 76.94 FVU 0.1195 dead 0.0002 | l1_lam0.6: L0 213.72 FVU 0.08196 dead 0.0003 | l1_lam0.35: L0 471.82 FVU 0.05056 dead 0.0
+step 13200/24414 26,925 tok/s | l1_lam1: L0 76.52 FVU 0.11823 dead 0.0002 | l1_lam0.6: L0 212.16 FVU 0.08125 dead 0.0003 | l1_lam0.35: L0 470.77 FVU 0.04996 dead 0.0002
+step 13400/24414 26,925 tok/s | l1_lam1: L0 74.43 FVU 0.11976 dead 0.0002 | l1_lam0.6: L0 208.08 FVU 0.08191 dead 0.0002 | l1_lam0.35: L0 464.93 FVU 0.05022 dead 0.0
+step 13600/24414 26,903 tok/s | l1_lam1: L0 73.62 FVU 0.1174 dead 0.0 | l1_lam0.6: L0 205.13 FVU 0.08127 dead 0.0002 | l1_lam0.35: L0 458.38 FVU 0.05046 dead 0.0
+step 13800/24414 26,982 tok/s | l1_lam1: L0 72.38 FVU 0.11911 dead 0.0 | l1_lam0.6: L0 202.24 FVU 0.08219 dead 0.0002 | l1_lam0.35: L0 455.89 FVU 0.0507 dead 0.0
+step 14000/24414 27,093 tok/s | l1_lam1: L0 71.19 FVU 0.11736 dead 0.0 | l1_lam0.6: L0 200.14 FVU 0.08094 dead 0.0003 | l1_lam0.35: L0 450.21 FVU 0.05017 dead 0.0

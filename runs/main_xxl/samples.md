@@ -463,3 +463,35 @@ Suddenly, a big wind swept her away. She tried to turn back, but the hole was to
 "Hello, doggy," Lily says. She pets the dog's head and purrs. The dog is happy and friendly.
 
 "Hi, dog
+
+## step 7250 (val 1.50414)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic wand on the ground. It was shiny and made her very excited. She waved it around and said "Fall!" But the magic wand didn't make her feel like she was in a dream.
+
+Lily was so ignorant that she didn't know what to do. She tried to turn the wand around and the sky became dark. But then, the magic wand started to float away. Lily was sad and confused. She tried again and again, but
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches and leaves. They want to climb the tree to see what is on the leaves.
+
+They run to the tree and start to climb. But they hear a loud noise. It is the wind. It is cold and windy. It makes their faces and clothes fly everywhere. It makes them cry.
+
+Lily and Tom are scared. They hold on to the branch and hope the wind will stop. They look at each other and decide to give up. They want their mom
+
+## step 7500 (val 1.4973)
+
+> Once upon a time, there was a girl who loved to design. Every day she would design something new and exciting.
+
+One day, the girl made an amazing design and she was so excited. She wanted to design something special so she asked her Mom for help. 
+
+"Mom, I design a map," she said.
+
+"Yes!", said her mom. "That's great. You just have to get the pieces in shape."
+
+The girl was so excited and couldn't wait to go on her adventure. 
+
+The next day, she went on her very first adventure.
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green fruits. Lily and Tom want to pick some fruits to eat.
+
+They run to the tree and pick some fruits. They are sweet and juicy. They pick some fruits and eat them. They make funny noises. They laugh and have fun.
+
+But then, they see a little bird. The bird is blue and yellow. It is on a branch. The branch is thin and thin. The branch is thin and thin. The branch is thin and strong. It does not fall

@@ -19,3 +19,4 @@
 2026-12-16 22:48:11 run (attempt 1): -m src.sae.features --run sae_main --sae topk_k32
 2026-12-16 22:48:35 phase 5 training + eval finished
 2026-12-16 22:48:35 XXL queue exit -15 (attempt 1)
+2026-12-16 23:25:06 STEERING_FINISHED exit 0

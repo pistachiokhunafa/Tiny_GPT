@@ -39,3 +39,12 @@
 {'latent': 4971, 'label': 'winning a contest', 'direction': 'random', 'alpha': 8, 'measure': 0.03, 'perplexity': 4.182694064766755, 'n_stories': 100, 'mean_act': 1.0047351121902466, 'vector_norm': 25.610593795776367}
 {'latent': 4971, 'label': 'winning a contest', 'direction': 'random', 'alpha': 16, 'measure': 0.0, 'perplexity': 113.79249981666054, 'n_stories': 100, 'mean_act': 1.0047351121902466, 'vector_norm': 51.221187591552734}
 {'latent': 5192, 'label': 'falling asleep', 'direction': 'feature', 'alpha': 0, 'measure': 0.01, 'perplexity': 2.8964597378009285, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 0.0}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'feature', 'alpha': 2, 'measure': 0.69, 'perplexity': 7.026535045938883, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 25.976247787475586}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'feature', 'alpha': 4, 'measure': 0.39, 'perplexity': 118.55671509975498, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 51.95249557495117}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'feature', 'alpha': 8, 'measure': 0.38, 'perplexity': 1854.5491625735517, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 103.90499114990234}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'feature', 'alpha': 16, 'measure': 0.41, 'perplexity': 3858.690092293701, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 207.8099822998047}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'random', 'alpha': 0, 'measure': 0.01, 'perplexity': 2.8964597378009285, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 0.0}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'random', 'alpha': 2, 'measure': 0.06, 'perplexity': 4.019676972103631, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 25.976245880126953}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'random', 'alpha': 4, 'measure': 0.08, 'perplexity': 12.667242166318372, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 51.952491760253906}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'random', 'alpha': 8, 'measure': 0.02, 'perplexity': 150.6548242295732, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 103.90498352050781}
+{'latent': 5192, 'label': 'falling asleep', 'direction': 'random', 'alpha': 16, 'measure': 0.0, 'perplexity': 1423.2008924549982, 'n_stories': 100, 'mean_act': 4.076321125030518, 'vector_norm': 207.80996704101562}
