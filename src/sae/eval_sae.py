@@ -135,10 +135,11 @@ def plot(rows: list[dict], path: Path):
     for ax, key, lab in ((axes[0], "ce_recovered_zero", "CE loss recovered (vs zero ablation)"),
                          (axes[1], "ce_recovered_mean", "CE loss recovered (vs mean ablation)")):
         for i, kind in enumerate(sorted({r["kind"] for r in rows})):
-            pts = sorted((r["l0"], r[key], r["name"]) for r in rows if r["kind"] == kind)
+            tag = lambda r: (f"λ={float(r['l1_coeff']):.3g}" if r["kind"] == "l1" else f"k={r['k']}")
+            pts = sorted((float(r["l0"]), float(r[key]), tag(r)) for r in rows if r["kind"] == kind)
             ax.plot([p[0] for p in pts], [p[1] for p in pts], "o-", color=f"C{i}", label=kind.upper() if kind != "batchtopk" else "BatchTopK")
             for x, y, n in pts:
-                ax.annotate(n.split("_", 1)[-1], (x, y), fontsize=6, textcoords="offset points", xytext=(3, -8))
+                ax.annotate(n, (x, y), fontsize=6, textcoords="offset points", xytext=(3, -8))
         ax.set_xscale("log"); ax.set_xlabel("L0 (mean active latents per token)"); ax.set_ylabel(lab)
         ax.grid(True, which="both", alpha=0.3); ax.legend(fontsize=8)
     fig.suptitle("SAEs on XL residual stream (entering block 4), 6,144 latents", fontsize=10)
@@ -147,10 +148,14 @@ def plot(rows: list[dict], path: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--run", required=True, nargs="+", help="one or more SAE training runs (same LM and layer)")
+    ap.add_argument("--run", nargs="+", default=["sae_main", "sae_l1_extra"], help="one or more SAE training runs (same LM and layer)")
     ap.add_argument("--dead-tokens", type=int, default=10_000_000)
     ap.add_argument("--ce-tokens", type=int, default=2_000_000)
+    ap.add_argument("--plot-only", action="store_true", help="redraw the plot from results/sae_sweep.csv")
     args = ap.parse_args()
+    if args.plot_only:
+        plot(list(csv.DictReader(open(ROOT / "results" / "sae_sweep.csv"))), ROOT / "results" / "sae_l0_vs_ce.png")
+        return
     rows = [r for run in args.run for r in evaluate(run, args.dead_tokens, args.ce_tokens)]
     out = ROOT / "results"
     with open(out / "sae_sweep.csv", "w", newline="") as f:
