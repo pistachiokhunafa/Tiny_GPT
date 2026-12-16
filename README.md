@@ -4,7 +4,7 @@ A GPT-style language model written from scratch in PyTorch (own byte-level BPE t
 
 ## Headline results
 
-- **Scaling:** TBD
+- **Scaling:** L(N) = a·N^(−α) + c with α = 0.218 (bootstrap 95% range 0.100–0.530), c = 0.913 nats; loss falls with size at every point: True.
 - **Induction heads (XL):** top heads 3.3, 4.2, 5.5; repeated random tokens first/second-half loss 13.831 / 12.293; ablating the top heads raises second-half loss to 12.954 vs 12.443 for random heads.
 - **SAEs:** TBD
 - **Steering:** TBD
@@ -56,9 +56,21 @@ Shared vocabulary entries: 4094 of 4095. Tokens: train 486,015,483, val 4,886,64
 
 ### 3. Scaling
 
-*Loss vs parameters: TBD*
+![Loss vs parameters](results/scaling_loss_vs_params.png)
 
-*Loss vs compute: TBD*
+![Loss vs compute](results/scaling_loss_vs_compute.png)
+
+| Run | Size | Seed | Non-embedding params | LR | Final val loss |
+| --- | --- | --- | --- | --- | --- |
+| main_xs | XS | 0 | 377,472 | 0.004 | 2.0137 |
+| main_xs_seed1 | XS | 1 | 377,472 | 0.004 | 2.0100 |
+| main_s | S | 0 | 1,271,200 | 0.00439 | 1.7570 |
+| main_m | M | 0 | 2,656,704 | 0.008 | 1.6373 |
+| main_l | L | 0 | 4,820,224 | 0.0035 | 1.5381 |
+| main_l_seed1 | L | 1 | 4,820,224 | 0.0035 | 1.5369 |
+| xl_baseline | XL | 0 | 10,621,824 | 0.002 | 1.4467 |
+
+Seed spread: {'xs': 0.003689999999999749, 'l': 0.0012400000000001299}; neighbour gaps: {'xs->s': 0.2567, 's->m': 0.1197, 'm->l': 0.0992, 'l->xl': 0.0914}.
 
 LR sweep (final val loss at 20% of a pass): XS {'1e-3': 2.2919, '2e-3': 2.18693, '4e-3': 2.13351, '8e-3': 2.16504}; M {'1e-3': 1.86875, '2e-3': 1.81507, '4e-3': 1.78641, '8e-3': 1.78613}; XL {'1e-3': 1.65275, '2e-3': 1.62901, '4e-3': 1.63184, '8e-3': 2.94483}.
 
@@ -71,11 +83,22 @@ LR sweep (final val loss at 20% of a pass): XS {'1e-3': 2.2919, '2e-3': 2.18693,
 | Model | First-half loss | Second-half loss | Top heads | Ablate top → 2nd half | Ablate random → 2nd half |
 | --- | --- | --- | --- | --- | --- |
 | XL | 13.831 | 12.293 | 3.3 (0.15), 4.2 (0.12), 5.5 (0.05) | 12.954 | 12.443 |
+| XS | 14.658 | 14.023 | 1.2 (0.02), 0.1 (0.00), 0.2 (0.00) | 13.949 | 13.663 |
+| L | 14.462 | 13.255 | 2.4 (0.12), 2.6 (0.04), 5.7 (0.04) | 13.544 | 13.228 |
 
 Diagnostic variants of the repeat test (not the headline protocol):
 
 | Model | Variant | First half | Second half | Max induction score |
 | --- | --- | --- | --- | --- |
+| XL | uniform_random | 13.831 | 12.293 | 0.146 |
+| XL | unigram_random | 10.371 | 8.535 | 0.159 |
+| XL | real_text_chunk | 2.060 | 1.368 | 0.180 |
+| XS | uniform_random | 14.658 | 14.023 | 0.021 |
+| XS | unigram_random | 11.342 | 11.137 | 0.019 |
+| XS | real_text_chunk | 2.668 | 2.008 | 0.052 |
+| L | uniform_random | 14.462 | 13.255 | 0.124 |
+| L | unigram_random | 10.891 | 9.684 | 0.082 |
+| L | real_text_chunk | 2.133 | 1.538 | 0.087 |
 
 ### 5. Sparse autoencoders
 
@@ -98,6 +121,7 @@ Feature labels: TBD
 - 2026-12-16: Phase 4 (XL): repeat-test second-half loss is only modestly below first half on uniform random tokens (13.83 -> 12.29; first half is above ln V = 8.32, i.e. confidently wrong on OOD tokens). Same top heads (3.3, 4.2, 5.5; prev-token head 2.4) on unigram-sampled tokens (10.37 -> 8.54) and real held-out text chunks (2.06 -> 1.37). Kept the CLAUDE.md protocol as the headline; added the two variants as labelled diagnostics. Reported to Vishal.
 - 2026-12-16: Vishal approved XXL after the sweep. LR 2.642e-3 from the same log(lr)~log(N) fit (extrapolated beyond XL, inside the swept range); XL's 2e-3 and 4e-3 differed by 0.003 val loss, so this sits in the flat region. Runs alongside the SAEs.
 - 2026-12-16: Plan change approved by Vishal: Claude labels the SAE features and picks the 5 steering features so Phase 6 runs overnight; Vishal reviews in the morning (swapped features get re-run).
+- 2026-12-16: TransformerLens cross-check: trained XL weights loaded into HookedTransformer (TL 3.9.0; TL 4.0 removed HookedTransformer) reproduce our logits, max |diff| 2.24e-05 (< 1e-4).
 
 ## References
 
