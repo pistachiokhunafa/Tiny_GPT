@@ -9,3 +9,5 @@
 2026-12-16 20:09:11 LRs for main runs: {'xs': '4.000e-03', 's': '4.393e-03', 'm': '8.000e-03', 'l': '3.498e-03', 'xl': '2.000e-03'}
 2026-12-16 20:09:11 XL best LR is 2e-3: xl_baseline doubles as the XL main run
 2026-12-16 20:09:11 queue start (6 configs, parallel 6, attempt 1)
+2026-12-16 21:25:32 queue end, exit 1
+2026-12-16 21:25:32 queue start (6 configs, parallel 6, attempt 2)
