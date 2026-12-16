@@ -149,3 +149,201 @@ step 19800/24414 32,287 tok/s | l1_L0target10: L0 3.16 FVU 0.45404 dead 0.0 | l1
 step 20000/24414 32,293 tok/s | l1_L0target10: L0 3.13 FVU 0.46307 dead 0.0 | l1_L0target30: L0 7.91 FVU 0.22927 dead 0.0 | l1_L0target70: L0 15.29 FVU 0.16846 dead 0.0 | l1_L0target150: L0 30.91 FVU 0.13591 dead 0.0 | topk_k16: L0 16.0 FVU 0.12506 dead 0.0 | topk_k32: L0 32.0 FVU 0.10181 dead 0.0 | topk_k64: L0 64.0 FVU 0.07967 dead 0.0 | topk_k128: L0 128.0 FVU 0.05202 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09966 dead 0.0
 step 20200/24414 32,287 tok/s | l1_L0target10: L0 3.21 FVU 0.46654 dead 0.0 | l1_L0target30: L0 8.02 FVU 0.23129 dead 0.0 | l1_L0target70: L0 15.26 FVU 0.16994 dead 0.0 | l1_L0target150: L0 31.07 FVU 0.13754 dead 0.0 | topk_k16: L0 16.0 FVU 0.1265 dead 0.0 | topk_k32: L0 32.0 FVU 0.10326 dead 0.0 | topk_k64: L0 64.0 FVU 0.08057 dead 0.0 | topk_k128: L0 128.0 FVU 0.05281 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.10118 dead 0.0
 step 20400/24414 32,286 tok/s | l1_L0target10: L0 3.12 FVU 0.4677 dead 0.0 | l1_L0target30: L0 7.79 FVU 0.23149 dead 0.0 | l1_L0target70: L0 15.08 FVU 0.16929 dead 0.0 | l1_L0target150: L0 30.55 FVU 0.13642 dead 0.0 | topk_k16: L0 16.0 FVU 0.12539 dead 0.0 | topk_k32: L0 32.0 FVU 0.10189 dead 0.0 | topk_k64: L0 64.0 FVU 0.07957 dead 0.0 | topk_k128: L0 128.0 FVU 0.05197 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09938 dead 0.0
+step 20600/24414 32,285 tok/s | l1_L0target10: L0 3.17 FVU 0.46874 dead 0.0 | l1_L0target30: L0 7.97 FVU 0.22961 dead 0.0 | l1_L0target70: L0 15.24 FVU 0.16899 dead 0.0 | l1_L0target150: L0 30.89 FVU 0.1365 dead 0.0 | topk_k16: L0 16.0 FVU 0.12593 dead 0.0 | topk_k32: L0 32.0 FVU 0.10241 dead 0.0 | topk_k64: L0 64.0 FVU 0.08011 dead 0.0 | topk_k128: L0 128.0 FVU 0.05226 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.0999 dead 0.0
+step 20800/24414 32,283 tok/s | l1_L0target10: L0 3.08 FVU 0.45784 dead 0.0 | l1_L0target30: L0 7.74 FVU 0.22596 dead 0.0 | l1_L0target70: L0 15.01 FVU 0.16603 dead 0.0 | l1_L0target150: L0 30.39 FVU 0.13424 dead 0.0 | topk_k16: L0 16.0 FVU 0.12338 dead 0.0 | topk_k32: L0 32.0 FVU 0.10027 dead 0.0 | topk_k64: L0 64.0 FVU 0.07858 dead 0.0 | topk_k128: L0 128.0 FVU 0.05119 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09801 dead 0.0
+step 21000/24414 32,281 tok/s | l1_L0target10: L0 3.07 FVU 0.46062 dead 0.0 | l1_L0target30: L0 7.73 FVU 0.22619 dead 0.0 | l1_L0target70: L0 14.93 FVU 0.16614 dead 0.0 | l1_L0target150: L0 30.25 FVU 0.13384 dead 0.0 | topk_k16: L0 16.0 FVU 0.12281 dead 0.0 | topk_k32: L0 32.0 FVU 0.10011 dead 0.0 | topk_k64: L0 64.0 FVU 0.07828 dead 0.0 | topk_k128: L0 128.0 FVU 0.05098 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09769 dead 0.0
+step 21200/24414 32,287 tok/s | l1_L0target10: L0 3.21 FVU 0.45786 dead 0.0 | l1_L0target30: L0 7.76 FVU 0.22691 dead 0.0 | l1_L0target70: L0 14.99 FVU 0.16687 dead 0.0 | l1_L0target150: L0 30.29 FVU 0.13423 dead 0.0 | topk_k16: L0 16.0 FVU 0.12437 dead 0.0 | topk_k32: L0 32.0 FVU 0.10103 dead 0.0 | topk_k64: L0 64.0 FVU 0.07858 dead 0.0 | topk_k128: L0 128.0 FVU 0.05121 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09831 dead 0.0
+step 21400/24414 32,286 tok/s | l1_L0target10: L0 3.1 FVU 0.45219 dead 0.0 | l1_L0target30: L0 7.69 FVU 0.22235 dead 0.0 | l1_L0target70: L0 14.86 FVU 0.16398 dead 0.0 | l1_L0target150: L0 30.25 FVU 0.13197 dead 0.0 | topk_k16: L0 16.0 FVU 0.12189 dead 0.0 | topk_k32: L0 32.0 FVU 0.09875 dead 0.0 | topk_k64: L0 64.0 FVU 0.0769 dead 0.0 | topk_k128: L0 128.0 FVU 0.05019 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09645 dead 0.0
+step 21600/24414 32,284 tok/s | l1_L0target10: L0 3.1 FVU 0.46377 dead 0.0 | l1_L0target30: L0 7.89 FVU 0.23001 dead 0.0002 | l1_L0target70: L0 15.06 FVU 0.16747 dead 0.0 | l1_L0target150: L0 30.57 FVU 0.13518 dead 0.0 | topk_k16: L0 16.0 FVU 0.12477 dead 0.0 | topk_k32: L0 32.0 FVU 0.10106 dead 0.0 | topk_k64: L0 64.0 FVU 0.07866 dead 0.0 | topk_k128: L0 128.0 FVU 0.05121 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.0985 dead 0.0
+step 21800/24414 32,290 tok/s | l1_L0target10: L0 3.12 FVU 0.45872 dead 0.0 | l1_L0target30: L0 7.84 FVU 0.22534 dead 0.0002 | l1_L0target70: L0 15.11 FVU 0.16531 dead 0.0 | l1_L0target150: L0 30.6 FVU 0.13376 dead 0.0 | topk_k16: L0 16.0 FVU 0.12322 dead 0.0 | topk_k32: L0 32.0 FVU 0.09988 dead 0.0 | topk_k64: L0 64.0 FVU 0.07812 dead 0.0 | topk_k128: L0 128.0 FVU 0.05077 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09788 dead 0.0
+step 22000/24414 32,268 tok/s | l1_L0target10: L0 3.13 FVU 0.45571 dead 0.0 | l1_L0target30: L0 7.84 FVU 0.22397 dead 0.0005 | l1_L0target70: L0 15.03 FVU 0.16447 dead 0.0 | l1_L0target150: L0 30.52 FVU 0.13333 dead 0.0 | topk_k16: L0 16.0 FVU 0.12271 dead 0.0002 | topk_k32: L0 32.0 FVU 0.10015 dead 0.0 | topk_k64: L0 64.0 FVU 0.07786 dead 0.0 | topk_k128: L0 128.0 FVU 0.05077 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09763 dead 0.0
+step 22200/24414 32,258 tok/s | l1_L0target10: L0 3.12 FVU 0.46082 dead 0.0 | l1_L0target30: L0 7.89 FVU 0.22724 dead 0.0007 | l1_L0target70: L0 15.13 FVU 0.16668 dead 0.0 | l1_L0target150: L0 30.45 FVU 0.13466 dead 0.0 | topk_k16: L0 16.0 FVU 0.12404 dead 0.0 | topk_k32: L0 32.0 FVU 0.10109 dead 0.0 | topk_k64: L0 64.0 FVU 0.07856 dead 0.0 | topk_k128: L0 128.0 FVU 0.05125 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09865 dead 0.0
+step 22400/24414 32,257 tok/s | l1_L0target10: L0 3.21 FVU 0.46295 dead 0.0 | l1_L0target30: L0 7.91 FVU 0.22826 dead 0.0003 | l1_L0target70: L0 15.14 FVU 0.16804 dead 0.0 | l1_L0target150: L0 30.6 FVU 0.13516 dead 0.0 | topk_k16: L0 16.0 FVU 0.12479 dead 0.0 | topk_k32: L0 32.0 FVU 0.10163 dead 0.0 | topk_k64: L0 64.0 FVU 0.07924 dead 0.0 | topk_k128: L0 128.0 FVU 0.05153 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09918 dead 0.0
+step 22600/24414 32,255 tok/s | l1_L0target10: L0 3.13 FVU 0.4666 dead 0.0 | l1_L0target30: L0 7.88 FVU 0.22737 dead 0.0 | l1_L0target70: L0 15.16 FVU 0.16697 dead 0.0 | l1_L0target150: L0 30.77 FVU 0.13517 dead 0.0 | topk_k16: L0 16.0 FVU 0.12531 dead 0.0 | topk_k32: L0 32.0 FVU 0.102 dead 0.0 | topk_k64: L0 64.0 FVU 0.07945 dead 0.0 | topk_k128: L0 128.0 FVU 0.05145 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09916 dead 0.0
+step 22800/24414 32,261 tok/s | l1_L0target10: L0 3.1 FVU 0.45426 dead 0.0 | l1_L0target30: L0 7.94 FVU 0.22513 dead 0.0003 | l1_L0target70: L0 15.27 FVU 0.1651 dead 0.0 | l1_L0target150: L0 30.8 FVU 0.13324 dead 0.0 | topk_k16: L0 16.0 FVU 0.12349 dead 0.0 | topk_k32: L0 32.0 FVU 0.10026 dead 0.0 | topk_k64: L0 64.0 FVU 0.07807 dead 0.0 | topk_k128: L0 128.0 FVU 0.05065 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09793 dead 0.0
+step 23000/24414 32,260 tok/s | l1_L0target10: L0 3.1 FVU 0.46327 dead 0.0 | l1_L0target30: L0 7.8 FVU 0.23096 dead 0.0013 | l1_L0target70: L0 15.11 FVU 0.1702 dead 0.0002 | l1_L0target150: L0 30.37 FVU 0.1365 dead 0.0 | topk_k16: L0 16.0 FVU 0.12622 dead 0.0 | topk_k32: L0 32.0 FVU 0.10218 dead 0.0 | topk_k64: L0 64.0 FVU 0.07958 dead 0.0 | topk_k128: L0 128.0 FVU 0.05156 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09969 dead 0.0
+step 23200/24414 32,259 tok/s | l1_L0target10: L0 3.13 FVU 0.45325 dead 0.0 | l1_L0target30: L0 7.8 FVU 0.22438 dead 0.0021 | l1_L0target70: L0 15.03 FVU 0.16536 dead 0.0 | l1_L0target150: L0 30.48 FVU 0.13308 dead 0.0 | topk_k16: L0 16.0 FVU 0.12342 dead 0.0 | topk_k32: L0 32.0 FVU 0.1004 dead 0.0 | topk_k64: L0 64.0 FVU 0.07806 dead 0.0 | topk_k128: L0 128.0 FVU 0.05058 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09744 dead 0.0
+step 23400/24414 32,264 tok/s | l1_L0target10: L0 3.2 FVU 0.46006 dead 0.0 | l1_L0target30: L0 7.93 FVU 0.22544 dead 0.0024 | l1_L0target70: L0 15.13 FVU 0.16545 dead 0.0002 | l1_L0target150: L0 30.76 FVU 0.13376 dead 0.0 | topk_k16: L0 16.0 FVU 0.12392 dead 0.0 | topk_k32: L0 32.0 FVU 0.10101 dead 0.0 | topk_k64: L0 64.0 FVU 0.0785 dead 0.0 | topk_k128: L0 128.0 FVU 0.05091 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09813 dead 0.0
+step 23600/24414 32,251 tok/s | l1_L0target10: L0 3.16 FVU 0.46707 dead 0.0 | l1_L0target30: L0 7.89 FVU 0.22788 dead 0.0031 | l1_L0target70: L0 15.2 FVU 0.16753 dead 0.0002 | l1_L0target150: L0 30.75 FVU 0.13514 dead 0.0 | topk_k16: L0 16.0 FVU 0.12517 dead 0.0002 | topk_k32: L0 32.0 FVU 0.10163 dead 0.0 | topk_k64: L0 64.0 FVU 0.079 dead 0.0 | topk_k128: L0 128.0 FVU 0.05125 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.099 dead 0.0
+step 23800/24414 32,244 tok/s | l1_L0target10: L0 3.1 FVU 0.45196 dead 0.0 | l1_L0target30: L0 7.82 FVU 0.222 dead 0.0052 | l1_L0target70: L0 15.16 FVU 0.16329 dead 0.0002 | l1_L0target150: L0 30.52 FVU 0.13192 dead 0.0 | topk_k16: L0 16.0 FVU 0.12186 dead 0.0 | topk_k32: L0 32.0 FVU 0.09908 dead 0.0 | topk_k64: L0 64.0 FVU 0.07689 dead 0.0 | topk_k128: L0 128.0 FVU 0.0498 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09592 dead 0.0
+step 24000/24414 32,250 tok/s | l1_L0target10: L0 3.14 FVU 0.47537 dead 0.0 | l1_L0target30: L0 7.85 FVU 0.23319 dead 0.0054 | l1_L0target70: L0 15.13 FVU 0.17214 dead 0.0003 | l1_L0target150: L0 30.55 FVU 0.13897 dead 0.0 | topk_k16: L0 16.0 FVU 0.1277 dead 0.0 | topk_k32: L0 32.0 FVU 0.10396 dead 0.0 | topk_k64: L0 64.0 FVU 0.08082 dead 0.0 | topk_k128: L0 128.0 FVU 0.05237 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.10123 dead 0.0
+step 24200/24414 32,246 tok/s | l1_L0target10: L0 3.16 FVU 0.45938 dead 0.0 | l1_L0target30: L0 7.9 FVU 0.22562 dead 0.0065 | l1_L0target70: L0 15.1 FVU 0.16665 dead 0.0 | l1_L0target150: L0 30.57 FVU 0.13453 dead 0.0 | topk_k16: L0 16.0 FVU 0.12478 dead 0.0 | topk_k32: L0 32.0 FVU 0.10105 dead 0.0 | topk_k64: L0 64.0 FVU 0.07873 dead 0.0 | topk_k128: L0 128.0 FVU 0.05092 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09834 dead 0.0
+step 24400/24414 32,251 tok/s | l1_L0target10: L0 3.1 FVU 0.45829 dead 0.0 | l1_L0target30: L0 7.79 FVU 0.22598 dead 0.0106 | l1_L0target70: L0 14.93 FVU 0.16566 dead 0.0 | l1_L0target150: L0 30.36 FVU 0.13357 dead 0.0 | topk_k16: L0 16.0 FVU 0.1231 dead 0.0 | topk_k32: L0 32.0 FVU 0.1 dead 0.0 | topk_k64: L0 64.0 FVU 0.07756 dead 0.0 | topk_k128: L0 128.0 FVU 0.05017 dead 0.0 | batchtopk_k32: L0 32.0 FVU 0.09741 dead 0.0
+2026-12-16 22:43:11 run (attempt 1): -m src.sae.eval_sae --run sae_main
+[
+  {
+    "name": "l1_L0target10",
+    "kind": "l1",
+    "k": "",
+    "l1_coeff": 6.115286,
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 3.1525309471259955,
+    "fvu": 0.46386159243339253,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 2.978900743121489,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.8008837720292803,
+    "ce_recovered_mean": 0.7268377621992816,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "l1_L0target30",
+    "kind": "l1",
+    "k": "",
+    "l1_coeff": 3.424742,
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 7.891485042222436,
+    "fvu": 0.2281409290963367,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.7928998788533614,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9466500449231895,
+    "ce_recovered_mean": 0.9268106207923326,
+    "dead_frac": 0.043619751930236816,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "l1_L0target70",
+    "kind": "l1",
+    "k": "",
+    "l1_coeff": 2.129965,
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 15.186380665643092,
+    "fvu": 0.16769362454563544,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.5901666383234734,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9715671168698297,
+    "ce_recovered_mean": 0.9609936866416244,
+    "dead_frac": 0.0006510019302368164,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "l1_L0target150",
+    "kind": "l1",
+    "k": "",
+    "l1_coeff": 1.374931,
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 30.743034897482648,
+    "fvu": 0.13518399067803918,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.5177525641876821,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9804672197364083,
+    "ce_recovered_mean": 0.9732035001785136,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "topk_k16",
+    "kind": "topk",
+    "k": 16,
+    "l1_coeff": "",
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 15.99999780091482,
+    "fvu": 0.1251318575727819,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.4926346379048037,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.983554356185789,
+    "ce_recovered_mean": 0.9774386602631704,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "topk_k32",
+    "kind": "topk",
+    "k": 32,
+    "l1_coeff": "",
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 31.999997900873236,
+    "fvu": 0.10161477462062078,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.451234899923443,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9886426201880679,
+    "ce_recovered_mean": 0.984419113818105,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "topk_k64",
+    "kind": "topk",
+    "k": 64,
+    "l1_coeff": "",
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 63.99999870054057,
+    "fvu": 0.07897713734665263,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.419460670017462,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9925478543299734,
+    "ce_recovered_mean": 0.9897766002882459,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "topk_k128",
+    "kind": "topk",
+    "k": 128,
+    "l1_coeff": "",
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 127.9999994002495,
+    "fvu": 0.05112177139750228,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.3916126063428487,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9959705402414761,
+    "ce_recovered_mean": 0.9944720917225883,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  },
+  {
+    "name": "batchtopk_k32",
+    "kind": "batchtopk",
+    "k": 32,
+    "l1_coeff": "",
+    "n_latents": 6144,
+    "train_tokens": 99999744,
+    "l0": 32.23237123356684,
+    "fvu": 0.09882607376787286,
+    "ce_clean": 1.3588276372188781,
+    "ce_sae": 1.4463531765694517,
+    "ce_zero": 9.495146421546416,
+    "ce_mean": 7.2896368110861385,
+    "ce_recovered_zero": 0.9892426118407296,
+    "ce_recovered_mean": 0.9852422263497813,
+    "dead_frac": 0.0,
+    "dead_check_tokens": 10004160,
+    "ce_tokens": 2015232
+  }
+]
+2026-12-16 22:48:11 run (attempt 1): -m src.sae.features --run sae_main --sae topk_k32
+wrote 50 feature reports to /root/tinylm-sae/results/features/topk_k32
+2026-12-16 22:48:35 phase 5 training + eval finished
+2026-12-16 22:48:35 XXL queue exit -15 (attempt 1)
