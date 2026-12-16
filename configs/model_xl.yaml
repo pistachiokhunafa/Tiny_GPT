@@ -1,0 +1,21 @@
+# Phase 2 baseline: XL, one full pass over train.bin (486,015,483 tokens).
+# LR 2e-3 is a starting value; Phase 3's sweep picks the tuned LR.
+run_id: xl_baseline
+model: {d_model: 384, n_layers: 6, n_heads: 6, ctx_len: 256, use_sdpa: true}
+batch_size: 64
+grad_accum: 2            # 64 * 2 * 256 = 32,768 tokens per step -> 14,831 steps
+total_tokens: null       # one full pass
+lr: 2.0e-3
+warmup_frac: 0.02
+min_lr_frac: 0.1
+weight_decay: 0.1
+grad_clip: 1.0
+eval_every: 250
+eval_batches: 40
+log_every: 25
+ckpt_every: 500
+ckpt_fractions: [0.005, 0.01, 0.02, 0.03, 0.05, 0.075, 0.1, 0.15, 0.2, 0.3, 0.5, 0.75, 1.0]
+seed: 0
+compile: true
+wandb: true
+wandb_group: phase-2
