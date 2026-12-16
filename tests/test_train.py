@@ -21,7 +21,7 @@ def tiny_cfg(tmp_path, run_id):
         run_id=run_id, model=dict(d_model=32, n_layers=2, n_heads=2, ctx_len=16),
         data_dir=str(tmp_path / "data"), out_dir=str(tmp_path / "ckpt"), runs_dir=str(tmp_path / "runs"),
         batch_size=4, grad_accum=2, max_steps=50, lr=3e-3, eval_every=20, eval_batches=2, log_every=5,
-        ckpt_every=1000, sample_prompts=[], seed=0, device="cpu", compile=False, wandb=False,
+        ckpt_every=1000, sample_prompts=[], seed=0, device="auto", compile=False, wandb=False,  # auto: CUDA on the node
     )
 
 
