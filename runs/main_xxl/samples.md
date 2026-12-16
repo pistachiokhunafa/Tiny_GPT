@@ -825,3 +825,51 @@ From that day
 "Yes, let's climb the tree!" Tom says. They run to the tree and start to climb. It is hard and rough. They have to use their hands and feet.
 
 "Be careful, Lily!" Tom says. He sees a thin piece of lumber on the ground. He picks it up and puts it in his pocket.
+
+## step 12500 (val 1.38606)
+
+> Once upon a time, there was a girl named Lily. She loved to dress up in costumes and pretend to be a princess. One day, she went to the park and saw a boy playing with a ball. 
+
+Lily thought it was foolish to play with the boy, but he saw her and asked, "What are you doing?" 
+
+"I'm playing with my cardboard box," the boy replied. 
+
+Lily smiled and said, "I can teach you how to play with it and make your own fun game." 
+
+The boy was happy and they played together for hours. Lily
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green things on it. They are curious.
+
+"What are those?" Lily asks.
+
+"I don't know. Let's go and taste them," Tom says.
+
+They go to the tree and pick the green things. They taste them and make faces. They are very sour and bitter.
+
+"Yuck! This is not good!" Lily says.
+
+"Maybe we should call someone for help," Tom says.
+
+They see a man sitting on
+
+## step 12750 (val 1.3829)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore. One day, she found a shiny rock on the ground. She picked it up and showed it to her mom. 
+
+"Look, Mommy! I found a pretty rock!" said Lily.
+
+"That's wonderful, Lily. What else do you want to put in the rock?" asked her mom.
+
+Lily thought for a moment and then said, "I want to pack my toys and put them in my new dress." 
+
+So, Lily and her mom packed her toys and went outside
+
+> Lily and Tom are friends. They like to play together in the park. One day, they see a big slide. The slide is shiny and colorful. Lily and Tom want to go on the slide.
+
+"Can we go on the slide, please?" they ask the lady who is sitting on the bench.
+
+The lady smiles and says, "Sure, you can go on the slide. But be careful. It is very fast."
+
+Lily and Tom are happy. They run to the slide and take turns to go down. They laugh and have fun.
+
+But then, Tom
