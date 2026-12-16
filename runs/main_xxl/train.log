@@ -166,3 +166,18 @@ step=3975 tokens=130252800 train_loss=1.63472 lr=0.0022859199544710803 grad_norm
 step=4000 tokens=131072000 train_loss=1.57127 lr=0.0022813221912426876 grad_norm=0.1251 tokens_per_sec=71521 gpu_mem_gb=7.332 val_loss=1.60402
 step=4025 tokens=131891200 train_loss=1.58005 lr=0.0022767002523700714 grad_norm=0.1164 tokens_per_sec=62987 gpu_mem_gb=7.332
 step=4050 tokens=132710400 train_loss=1.59856 lr=0.0022720542727846463 grad_norm=0.1088 tokens_per_sec=73163 gpu_mem_gb=7.332
+resumed from step 4000
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /root/tinylm-sae/wandb/offline-run-20261216_224839-main_xxl
+wandb: View this run in the terminal with `wandb leet`
+{"git_hash": "ffe2e68", "gpu": "NVIDIA L4", "seed": 0, "max_steps": 14832, "tokens_per_step": 32768, "non_embedding_params": 24912384, "total_params": 27009536, "amp_dtype": "torch.bfloat16"}
+step=4025 tokens=131891200 train_loss=1.58002 lr=0.0022767002523700714 grad_norm=0.1162 tokens_per_sec=110648 gpu_mem_gb=7.332
+step=4050 tokens=132710400 train_loss=1.59843 lr=0.0022720542727846463 grad_norm=0.1086 tokens_per_sec=146753 gpu_mem_gb=7.332
+step=4075 tokens=133529600 train_loss=1.56266 lr=0.002267384388119665 grad_norm=0.1081 tokens_per_sec=147639 gpu_mem_gb=7.332
+step=4100 tokens=134348800 train_loss=1.56385 lr=0.0022626907347062563 grad_norm=0.107 tokens_per_sec=146096 gpu_mem_gb=7.332
+step=4125 tokens=135168000 train_loss=1.55866 lr=0.002257973449569447 grad_norm=0.1108 tokens_per_sec=145579 gpu_mem_gb=7.332
+step=4150 tokens=135987200 train_loss=1.59035 lr=0.00225323267042416 grad_norm=0.1116 tokens_per_sec=144989 gpu_mem_gb=7.332
+step=4175 tokens=136806400 train_loss=1.62427 lr=0.002248468535671197 grad_norm=0.1119 tokens_per_sec=145369 gpu_mem_gb=7.332
+step=4200 tokens=137625600 train_loss=1.57205 lr=0.002243681184393193 grad_norm=0.1076 tokens_per_sec=145044 gpu_mem_gb=7.332
+step=4225 tokens=138444800 train_loss=1.55365 lr=0.002238870756350561 grad_norm=0.1091 tokens_per_sec=144883 gpu_mem_gb=7.332
