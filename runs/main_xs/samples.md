@@ -533,3 +533,275 @@ Lily started to climb the tree. She was very brave and kept
 They run to the tree and sit next to the tree. They see a small bird. The bird is big and fluffy. It has a long neck and a long tail. It hops up and down.
 
 
+
+## step 7750 (val 2.09362)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore and find new shapes. One day, she found a big box in the forest. She was so excited.
+
+"Look, Mommy! A purple!" she exclaimed. 
+
+"Yes, it is!" said Lily.
+
+As they were walking, they saw a big tree and wanted to climb up. Mommy picked a book from the tree and told Lily that it was very important to be safe. 
+
+Lily was so happy to see her mom and they walked up to the tree. They were very
+
+> Lily and Tom were friends. They liked to play together in the park. One day, they saw a big bird in a cage with a sign that said "wink". The man was kind and said, "I am sorry, Tom. Peekes make people happy." Tom and Tom were very happy. They played with the bird in the cage and took a sign for Tom and his mouth. They said, "Hello, Tom!"
+
+Tom and Tom were surprised. They did not like the sign. They said, "Woof and dear. And you are a nice man. That is
+
+## step 8000 (val 2.0876)
+
+> Once upon a time, there was a little girl named Lily. She loved to go on adventures and explore the world around her. One day, while they were walking in the forest, they saw a beautiful butterfly. 
+
+Suddenly, they stumbled and fell down. Lily was sad, but she saw a little squirrel named Max. Max was a squirrel and he had no friends to play with. 
+
+Lily said, "Don't worry, Max! I will be here and let your friends stay here." 
+
+Max said, "Thank you, no more noise. Let's go on an adventure to explore the
+
+> Lily and Tom were playing in the park with their mom and dad. They liked to slide and run to the slide, but they saw they also also wanted to play with him.
+
+"Look, a red one, this is a coin for us!" Lily said.
+
+"Yes, it is. We can keep it. It is our turn and where they can go and see it go up! We can play with it!" Dad said, giving them their toys.
+
+They ran to the slide and slid down. They felt the wind and the sun on their faces. They looked up at
+
+## step 8250 (val 2.08298)
+
+> Once upon a time, there was a little girl named Lily. She loved to go outside and play in the sunshine. One day, she found a magic spike in the garden. She was so happy.
+
+"Hello, little girl," said Lily. "I love the spike. It will help you."
+
+Lily was sad and didn't know what to do. She wanted to see what was inside the spike. 
+
+Suddenly, she saw a big purple rock. She tried to reverse the spike from the rock, but it was too big for her. 
+
+Lily
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree. It is big and shiny. They want to climb the tree and find a branch.
+
+"I want to climb the tree!" Lily says.
+
+"Me too!" Tom says. He holds his hand. "Maybe the tree is tall and strong."
+
+"OK," Tom says. "But we have to be careful. The tree is big and strong. It can climb the tree or break a branch."
+
+Lily and Tom decide to climb the tree. They start to
+
+## step 8500 (val 2.0809)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world near her house. One day, while playing in the garden, she found a wire lying on the ground. She picked it up and looked at it. It was shiny and pretty.
+
+But then, a little girl came to pick her up. She was so sad because she could not lift the wire. The wire flew away and Lily had a great idea. She wanted to climb the wire again and play with the wire.
+
+Lily started to climb the wall. She climbed up the wire and
+
+> Lily and Tom are friends. They like to play with their toys. Lily has a toy car. Ben has a car that can zoom and cras on the floor.
+
+The car hit the car with a bump. The car zooms around the room and people. Lily and Tom do not want to play. They do not listen to the driver.
+
+"Come on, Lily, it's time to go home. We can't drive home or your truck," Lily says.
+
+They drive home and sit on the couch. Lily sees a picture of a car with a car. She likes
+
+## step 8750 (val 2.07582)
+
+> Once upon a time, there was a girl named Lily. She loved to play in the yard with her friends. One day, she found a box of yarn on the ground and decided to be careful with her net. 
+
+Lily thought about how to make it for her friends, but they didn't like how to use it. Then, they disagreed and said, "I like your net, Lily. It will be fun to ask for help."
+
+Lily felt sad for the string, but she knew her friends would help her. They all sat and watched the yarn roll and made her happy.
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big slide. It is very high and it is very tall.
+
+"Let's go on the slide of the slide!" Tom says. He climbs up the stairs to the slide.
+
+"OK, but be careful. It is hot and scary," Lily says.
+
+They sit on the slide and sit on the slide. They slide down and slide down. They wait until Mom comes back. Then they find a jar of jelly.
+
+"Let's go, mom!" Tom says
+
+## step 9000 (val 2.07078)
+
+> Once upon a time, there was a girl named Lily. She loved to play in the yard and eat salad. One day, she saw a big, green bird in a tree. The bird was hungry.
+
+Lily tried to find some food, but it was too high. She tried to fly and tried to get the food. But the food was too big and made a trap. The trap was stuck in a trap. Lily was scared and said, "I can't soar anymore. I can't fly anymore."
+
+The trap was too big and very smart. Lily was very smart. She kept
+
+> Lily and Tom are playing in the kitchen. They see a big pot on the stove. They want to mix the pot and eat the pot. Mom is cooking on the stove and they look like a machine.
+
+"Look, Tom, look!" Lily says.
+
+"Look, it's a pot! It's so big and the pot is so strong!" Tom says.
+
+"Wow! The pot hurts!" Lily says.
+
+"Let's make a pot, we can make it very big," Tom says.
+
+They use the pot to pour water into the pot. They
+
+## step 9250 (val 2.06766)
+
+> Once upon a time, there was a girl who loved to explore. One day, she decided she wanted to find something very fun. But she was a careless little girl came and took a look. 
+
+Suddenly, she saw a big black butterfly. She picked it up and the butterfly flew away. She tried to catch it, but it was too heavy. 
+
+Just then, a big, dark cloud came by. It was a ghost! The girl was sad and couldn't see what was happening. The girl decided to help. She ran around and the ghost was getting close to her. 
+
+The
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of fruits. Lily wants to eat the fruits, but Tom says no. He wants to eat one.
+
+"No, Lily, this is my fruit. I can eat it." Tom says.
+
+"But the tree is big and strong. It is loud and angry. It makes a loud noise and breaks. You have to wait until it is gone."
+
+Lily and Tom stop and look at the fruits. They see the fruits. They feel the fruits fall.
+
+## step 9500 (val 2.06339)
+
+> Once upon a time, there was a little girl named Lily. She loved to go to the beach and collect minerals. One day, while they were playing in the water, Lily saw a beautiful butterfly. She thought the butterfly was very pretty and had a pretty pink shell. 
+
+As they were playing in the water, Lily noticed that her pink shell was buried in the sand. She felt sorry for it because it was so pretty and had a nice look. 
+
+Lily decided to take the pink shell with her, so she ran back to the shore and brought it back to her. As she
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of fruits. Lily and Tom want to eat.
+
+"Let's eat apples!" Lily says.
+
+"OK!" Tom says.
+
+They run to the tree and peek. They reach the fruits and the apples and eat them. They are very happy.
+
+But then, they hear a big loud noise. It is their dog. His dog is looking at it. He drops the fruits and the fruits. Lily and Tom run to the tree and sit on
+
+## step 9750 (val 2.06005)
+
+> Once upon a time, there was a girl. She was very excited because she was going to do lots of fun. She put on her shoes and went outside. She laughed and laughed and shouted at the butterfly. 
+
+Suddenly, she heard a sound that disturbed her. She looked around and saw something in the corner. It was a big, tall tree. The girl was so excited she shouted, "I found a bush!" 
+
+The girl looked around for a hiding spot but she couldn't find it. She felt so anxious and sad. She quickly ran back up the tree and gave her a big
+
+> Lily and Tom were playing in the park with their toys in the living room. Lily had a soft blanket that was soft and warm. Tom liked to play with the toys that Lily and Tom liked to play with.
+
+"Let's go for a hide and hide!" they said to each other.
+
+"No, let's go!" said Mom. "You can't find a secret spot," Tom said. "But they are not there. It is for you. I want to find a secret underground."
+
+Lily and Tom looked under the bed. They saw a big, dark cave
+
+## step 10000 (val 2.05688)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the funnies. One day, while playing in the park, she found a wire stick and hid it in her pocket. 
+
+Lily asked her mom for the wire, but they didn't have enough money. Lily didn't want to share, so she asked her mom if she could have the wire. Her mom said no, but Lily had a plan. 
+
+Lily was sad because she didn't know how to play with the wire. She sat next to it and looked at the wire. Suddenly
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog. The dog is brown and has a hole in their mouth. The dog looks angry and runs after the dog.
+
+"Hey, stop!" Lily says. "That is for us!"
+
+"No, let's go!" Tom says. He picks up a piece of the dog and holds it in his mouth.
+
+"No, you are mean!" Lily says. She does not like the dog. She grabs the dog away and puts it on the head.
+
+"No
+
+## step 10250 (val 2.05183)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had a big smile on her face. She took all her things and put in it.
+
+One day, she went to the park. Her mum said it was time to take a bath. But when she got there, she noticed that her face had no water. She was very sad. She started to cry and asked her mum what happened. Her mum smiled and said â€œI was just glad and that it's okay.â€
+
+So, her mum took the nice things. She gave
+
+> Lily and Tom were playing in the park. They liked to swing on the swings and slide and run. They also liked to slide and run. They saw a big puddle that looked like a rainbow.
+
+"Look, Tom, a big slide!" Lily said.
+
+"Look, it is so pretty! Let's go on it!" Tom said.
+
+They ran to the swing and went outside. They saw some ducks and squirrels and ducks. They were so happy.
+
+They looked very happy. They wanted to see the ducks and the ducks. But they also felt hot and thirsty
+
+## step 10500 (val 2.04844)
+
+> Once upon a time, there was a girl named Lily. She loved to dress up in pretty clothes and shoes. One day, she went to the store with her mommy to buy a new one. 
+
+While they were walking, they found a toy that Amy loved very much. She asked her mommy if she could buy it. Her mommy said yes, but they had to wait until the next day, Lily's mommy asked her to help her get the new toy for the toy. 
+
+Lily was glad and said yes. She went to the store and bought a new toy. They went to the store and
+
+> Lily and Tom are friends. They like to play with toys and books. One day, they go to the park with their mom. The park has many toys, but they also find a toy toy car. Lily and Tom think the toy is for them.
+
+They take turns to pull the car and shout. They do not listen to the other cars. They yell and shout and call for help. The box is very dangerous and dangerous. There is a dark and scary place for Lily and Tom. They are scared.
+
+They look at Mom and Dad. They see they are scared. They hug
+
+## step 10750 (val 2.04644)
+
+> Once upon a time, there was a girl named Lily. She loved to dress up in costumes and wear fancy clothes. One day, she went to the park to play and found a beautiful necklace. She picked it up and gave it to her mom.
+
+When she was done, she looked around but she didn't see anyone. She saw a beautiful necklace and made a beautiful necklace. She felt happy and amazed.
+
+Lily's mom said, "I can't keep your necklace, but you can hang it."
+
+The little girl was happy and hugged her mom. From that day on,
+
+> Lily and Tom are friends. They like to play with toys and books. One day, they go to the library with their mom. The library has many books on the shelf.
+
+"Can I read the book?" Tom asks.
+
+"No, you can't." Lily says. They are sad.
+
+They walk around the library and see many books.
+
+"Look, Tom! The library is so big!" Lily says.
+
+They find a bookshelf in the corner. They sit on the shelf and look at each other. They feel happy.
+
+"A
+
+## step 11000 (val 2.0433)
+
+> Once upon a time, there was a girl named Lily. She loved to dress up in costumes and wear fancy clothes. One day, she went to the park to play and she saw a big ice. She ran to the ice-cream shop and had so much fun.
+
+But when she got there, she saw a big jar! It was very hot and made her feel very hot. She was scared because she didn't want to wear the jar because her grandma said no.
+
+Lily was sorry and asked her what happened. Her grandma said the jar was very weird. Lily told her that it
+
+> Lily and Tom are friends. They like to play together in the park. Today, they go to the park with their mom and dad. They want to go on the bus and find a path to be safe.
+
+"Can we go for a walk?" Lily asks.
+
+"Yes, we can go to the park. But the park is far away. We have to call our grandma and grandpa. She will teach us."
+
+Tom and Lily nod. They are glad they are safe.
+
+"OK, we will. We will be safe. You will stay in the park,"
+
+## step 11250 (val 2.04098)
+
+> Once upon a time, there was a girl named Lily. She loved to dress up in costumes and wear fancy clothes. One day, she went to the park to play and she saw a big ice. She wanted to try it on her dress, but it was too high for her.
+
+Lily tried to grab the ice-cream, but she slipped and fell into the ice-cream. She was so sad and didn't know what to do. Her mommy helped her score a goal and brought her some ice-cream. 
+
+But then, her mommy took the ice-cream and gave
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree in the park. The tree has a hole in it.
+
+The tree is big and strong. Lily and Tom want to go looking for a place to hide. They ask for help.
+
+"Let's go to the tree and look for a place to hide," Lily says.
+
+"OK, but be careful," Tom says. He is careful.
+
+They take turns to hide behind the tree. They look and see many birds and flowers. They feel the warm sun on
