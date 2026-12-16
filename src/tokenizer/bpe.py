@@ -113,6 +113,7 @@ class BPETokenizer:
             if best is None:
                 break  # nothing left to merge
             new_id = 256 + len(merges)
+            best_count = pair_counts[best]
             merges.append(best)
 
             touched: set[tuple[int, int]] = set()
@@ -137,7 +138,7 @@ class BPETokenizer:
                     pair_counts.pop(q, None)
                     where.pop(q, None)
             if verbose and len(merges) % 250 == 0:
-                print(f"merge {len(merges)}/{n_merges}: {best} -> {new_id} (count {pair_counts.get(best, 0)})")
+                print(f"merge {len(merges)}/{n_merges}: {best} -> {new_id} (count {best_count})")
 
         return cls(merges=merges, special_tokens=special_tokens, pattern=pattern)
 

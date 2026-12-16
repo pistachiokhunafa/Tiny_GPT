@@ -1,2 +1,20 @@
 loading dataset...
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train stories 2,119,719, val stories 21,990
+merge 250/3839: (115, 420) -> 505 (count 0)
+merge 500/3839: (464, 603) -> 755 (count 0)
+merge 750/3839: (492, 961) -> 1005 (count 0)
+merge 1000/3839: (296, 797) -> 1255 (count 0)
+merge 1250/3839: (599, 107) -> 1505 (count 0)
+merge 1500/3839: (467, 442) -> 1755 (count 0)
+merge 1750/3839: (1181, 121) -> 2005 (count 0)
+merge 2000/3839: (1871, 301) -> 2255 (count 0)
+merge 2250/3839: (726, 302) -> 2505 (count 0)
+merge 2500/3839: (267, 647) -> 2755 (count 0)
+merge 2750/3839: (332, 330) -> 3005 (count 0)
+merge 3000/3839: (755, 1752) -> 3255 (count 0)
+merge 3250/3839: (726, 1623) -> 3505 (count 0)
+merge 3500/3839: (510, 1271) -> 3755 (count 0)
+merge 3750/3839: (522, 100) -> 4005 (count 0)
+trained ours in 4s
+bytes/token on val: ours 3.9506, HF 3.9506
