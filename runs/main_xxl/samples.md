@@ -495,3 +495,77 @@ The next day, she went on her very first adventure.
 They run to the tree and pick some fruits. They are sweet and juicy. They pick some fruits and eat them. They make funny noises. They laugh and have fun.
 
 But then, they see a little bird. The bird is blue and yellow. It is on a branch. The branch is thin and thin. The branch is thin and thin. The branch is thin and strong. It does not fall
+
+## step 7750 (val 1.48945)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big hole in the ground. She was scared and didn't know what to do.
+
+Lily's mom came outside and told her that it was dangerous to go near the hole. She said that it would be dangerous and they had to take her inside. Lily felt sad, but she knew she had to be brave.
+
+Lily's mom encouraged her to be brave and go outside. She said that if she did not go near the water,
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big balloon in the sky. It was red and shiny and looked like a star.
+
+"Wow, look at that balloon!" Tom said. "It is so pretty!"
+
+"Can we have it?" Lily asked. "I want to make it fly."
+
+"I don't know," Tom said. "Maybe someone will come and take it away."
+
+They looked at the balloon, but they only had one goal. They pulled and shoved, but the balloon did not come
+
+## step 8000 (val 1.48466)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday. Her friends and family were all around her.
+
+The little girl and her friends went to the store. They bought the special present. It was a big, pink bow. 
+
+The little girl was so happy! She brought it home and put it on her dress. She loved how soft it was.
+
+When her friends saw it, they were all very envious. They wanted the bow too and asked the little girl to buy them one too. She was so happy! 
+
+Mom and Dad
+
+> Lily and Tom were playing in the park with their ball. They liked to kick the ball to each other and run after it. Sometimes they would laugh and shout, and sometimes they would laugh too.
+
+But one day, the sky was gray and the wind was strong. Lily and Tom did not see the ball anymore. They were cold and wet and scared. They did not know what to do.
+
+They saw a man walking towards them. He had a big bag and a red hat. He was waving his hand and shouting. "We have a balloon. Do you want to have it
+
+## step 8250 (val 1.47748)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday and she was going to get a special present.
+
+The little girl and her family went to the store and the little girl saw many new presents. She wanted a toy, a teddy bear, and a toy car. Her family was very compassionate and said they would give her a card.
+
+The little girl was so happy. She said thank you and her family said she could stay any longer. She played with the new present all day long.
+
+At the end of the day, the little
+
+> Lily and Tom are friends. They like to play together in the park. One day, they see a big dog. The dog is furry. It has sharp teeth and a loud bark. Lily and Tom are scared. They think the dog wants to bite them.
+
+"Let's get away from the dog," Lily says. "Maybe the dog is angry."
+
+"No, we should leave it alone," Tom says. "Maybe the dog will find other dogs."
+
+They run away from the park. They look for another game to play. They see a ball. They pick up the
+
+## step 8500 (val 1.47321)
+
+> Once upon a time, there was a girl. She was very excited to dress up in her new dress. She twirled around and around until she felt dizzy. 
+
+Suddenly, she saw a big, juicy apple. She tried to reach it, but it was too high. She was sad. 
+
+Just then, her dad came to her and said, "Let me help you, sweetie." He grabbed a chair and pushed it to her side. The little girl was so happy! She grabbed the apple and took a big gulp. 
+
+The next day, she felt much better. She started playing
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big dog. The dog is brown and furry. It has a long tail and a red collar.
+
+"Can we pet the dog?" Lily asks Tom.
+
+"OK, but be careful. The dog might bite," Tom says.
+
+They go near the dog and say hello. The dog wags its tail and licks their faces. Lily and Tom laugh and hug the dog.
+
+Then, they go to the swings and the slide. They take turns pushing each other.
