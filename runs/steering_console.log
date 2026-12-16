@@ -1,0 +1,17 @@
+{'latent': 5581, 'label': 'story ending', 'direction': 'feature', 'alpha': 0, 'measure': 0.0, 'perplexity': 2.8964597378009285, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 0.0}
+{'latent': 5581, 'label': 'story ending', 'direction': 'feature', 'alpha': 2, 'measure': 0.04, 'perplexity': 3.226831232616695, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 10.761434555053711}
+{'latent': 5581, 'label': 'story ending', 'direction': 'feature', 'alpha': 4, 'measure': 0.11, 'perplexity': 4.5083512508212715, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 21.522869110107422}
+{'latent': 5581, 'label': 'story ending', 'direction': 'feature', 'alpha': 8, 'measure': 0.09, 'perplexity': 20.3218788869617, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 43.045738220214844}
+{'latent': 5581, 'label': 'story ending', 'direction': 'feature', 'alpha': 16, 'measure': 0.0, 'perplexity': 290.76458324351563, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 86.09147644042969}
+{'latent': 5581, 'label': 'story ending', 'direction': 'random', 'alpha': 0, 'measure': 0.0, 'perplexity': 2.8964597378009285, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 0.0}
+{'latent': 5581, 'label': 'story ending', 'direction': 'random', 'alpha': 2, 'measure': 0.0, 'perplexity': 3.094388261026334, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 10.761434555053711}
+{'latent': 5581, 'label': 'story ending', 'direction': 'random', 'alpha': 4, 'measure': 0.0, 'perplexity': 3.958939580760251, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 21.522869110107422}
+{'latent': 5581, 'label': 'story ending', 'direction': 'random', 'alpha': 8, 'measure': 0.0, 'perplexity': 12.646936138346929, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 43.045738220214844}
+{'latent': 5581, 'label': 'story ending', 'direction': 'random', 'alpha': 16, 'measure': 0.0, 'perplexity': 234.5891429972441, 'n_stories': 100, 'mean_act': 1.688737392425537, 'vector_norm': 86.09147644042969}
+{'latent': 3079, 'label': 'cat character', 'direction': 'feature', 'alpha': 0, 'measure': 0.01, 'perplexity': 2.8964597378009285, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 0.0}
+{'latent': 3079, 'label': 'cat character', 'direction': 'feature', 'alpha': 2, 'measure': 1.0, 'perplexity': 5.134349855656856, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 26.314170837402344}
+{'latent': 3079, 'label': 'cat character', 'direction': 'feature', 'alpha': 4, 'measure': 0.67, 'perplexity': 47.05621053011239, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 52.62834167480469}
+{'latent': 3079, 'label': 'cat character', 'direction': 'feature', 'alpha': 8, 'measure': 0.0, 'perplexity': 2079.8783365785143, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 105.25668334960938}
+{'latent': 3079, 'label': 'cat character', 'direction': 'feature', 'alpha': 16, 'measure': 0.0, 'perplexity': 1964.8890475334238, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 210.51336669921875}
+{'latent': 3079, 'label': 'cat character', 'direction': 'random', 'alpha': 0, 'measure': 0.01, 'perplexity': 2.8964597378009285, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 0.0}
+{'latent': 3079, 'label': 'cat character', 'direction': 'random', 'alpha': 2, 'measure': 0.0, 'perplexity': 4.209879765932807, 'n_stories': 100, 'mean_act': 4.129349708557129, 'vector_norm': 26.314172744750977}

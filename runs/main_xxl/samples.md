@@ -293,3 +293,87 @@ Mommy held Lily's hand and they walked together towards the dog. The dog sniffed
 They hold hands and start to climb up the hill. They are careful not to fall. They hear the bell ring. They are having fun. They are climbing the hill.
 
 But then,
+
+## step 4750 (val 1.57575)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world. One day, she saw a big, hairy dog walking towards them. The dog looked friendly, and Lily thought it was so cute.
+
+But then, the dog started barking and ran towards them. Lily was scared and didn't know what to do. The dog tried to bite her, but she was too quick. The dog bit her leg and her lip started to hurt. 
+
+Lily's mommy saw what happened and ran to help. She picked up Lily and took her to the doctor
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with green leaves. They want to climb the tree.
+
+"Let's climb the tree!" Lily says.
+
+"OK!" Tom says.
+
+They run to the tree. They take turns to climb. They go up and up. They see birds and birds on the branches. They listen to the wind and the wind.
+
+"Look at me, Tom!" Lily says.
+
+"I want to climb too!" Tom says.
+
+They climb higher and higher.
+
+## step 5000 (val 1.56875)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had a big smile on her face. She was ready to go to the party.
+
+At the party, she saw lots of yummy treats. She picked some of the sweetest treats. She saw how soft they were and how happy they were. Then, she made some friends and ate some yummy cake.
+
+When it was time to go home, her friends said â€œWait and see how much fun I had!â€ The girl was so happy that they gave her a big
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many branches and leaves. They want to climb the tree and see what is up there.
+
+"Can we climb the tree?" Lily asks Ben.
+
+"OK, but be careful. Some branches are thin and thin. They might fall and hurt ourselves," Ben says.
+
+They run to the tree and start to climb. They reach up high and touch the branches with their hands. They feel the branches and the leaves and the sun. They feel the wind and the sun
+
+## step 5250 (val 1.55932)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, shiny key on the ground. She picked it up and wondered where it came from.
+
+Lily decided to take the key back to her house. She walked around and saw a tree with a beautiful flower. The flower was very pretty, with its bright colors. Lily thought the flower was attractive, but her grandma said it was dangerous and she must be careful.
+
+Lily kept the flower and took it back home. She showed it to her mom
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food for their mom and dad. Lily had a big bowl of bread that she shared with Tom. Tom had a small fork that looked like a small spoon. Lily did not like that. She did not like to share her bread.
+
+"Tom, that is not nice!" Lily said. "You have to share with me and not take my bread. If you don't, you can't play with what you like."
+
+Tom was sad and angry. He did not like Lily's answer.
+
+## step 5500 (val 1.55073)
+
+> Once upon a time, there was a girl who loved to chew. Every day she would sit in her chair and chew on something new. One day, while she was chewing, she found a beautiful box of sweets. She thought about how delicious the sweets tasted and the wonderful smell made her happy.
+
+But then she noticed that her mom had a very serious look on her face. She had been chewing on the sweets all night. So her mom said â€œThatâ€™s a very selfish thing, Iâ€™m sorry. You can have the sweets back.â€
+
+> Lily and Tom were playing in the park with their ball. They liked to kick the ball and run after it. Sometimes they saw the sunset and made funny sounds.
+
+The sunset was very attractive. It made them happy. They threw the ball and chased it in the air. They laughed and clapped.
+
+But then, the hot rain came. It was very wet and cold. Lily and Tom could not see their ball anymore. They looked and looked for it, but they could not find it.
+
+"Where is our ball?" Lily asked.
+
+"I don't know
+
+## step 5750 (val 1.5448)
+
+> Once upon a time, there was a girl. She was three years old and loved to play. One day, she was playing outside in her backyard when she saw something very interesting. It was a beautiful butterfly! She was so excited that she ran to it and started to chase the butterfly.
+
+But then something special happened. The butterfly flew far away into the woods. She was so happy! She ran and ran until she reached a big bush. There she saw a beautiful butterfly fluttering around. The girl was so excited. She ran around and around, taking it in her hands.
+
+The
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big truck parked near the park. The truck had many colorful balloons and balloons and noises. Lily and Tom wanted to have a balloon, but they did not have one.
+
+"Look, Tom, balloons!" Lily said, pointing to a red balloon that someone had.
+
+"That's a nice balloon, Lily. But how can we get some?" Tom asked.
+
+Lily had an idea. She saw a man who was passing by and said, "Quickly, Tom,
