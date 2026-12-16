@@ -68,3 +68,5 @@ queue finished; failed: none
 20:09:11 start main_l_seed1 (pid 143168, ~4.5 GB)
 20:09:11 start main_xs_seed1 (pid 143169, ~2.5 GB)
 20:09:41 FAIL  main_l (exit 1), see runs/main_l/train.log
+20:40:22 done  main_xs
+20:40:22 done  main_xs_seed1

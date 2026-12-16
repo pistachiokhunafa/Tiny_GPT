@@ -797,3 +797,250 @@ Lily looks at the stamps. She sees a card in the paper and thinks it looks like 
 Tom sees Lily and Tom. He is sad. He wants to help.
 
 "Don't worry, Lily," he says. "We can paint the
+
+## step 11500 (val 2.03411)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday and she was very excited to go to the store. Her mom gave her a big hug and said, "We need to go to the store. Let's buy some food and water." 
+
+The little girl was very excited and ran to get her new toy. She put it on and ran outside, making her room look so happy. 
+
+When the little girl got a bowl of food and put it in her bedroom. She drank all the food she wanted and was very happy. 
+
+Mom gave her
+
+> Lily and Tom are friends. They like to play with their toys. But sometimes they fight over the toy. They fight over who is fast. They fight over the toy that is not fast.
+
+"Give me the toy!" Lily says. "It is mine!"
+
+"Give it back!" Tom says. "That is mine! I got it first!"
+
+But then, Lily's little brother, Max, and sister, but they don't have enough toys to play with. They fight and shout. They are very angry and sad.
+
+The next day, the toy start to
+
+## step 11750 (val 2.03032)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, hairy bug and wanted to be friends with her. 
+
+Lily said to her mommy, "Mommy, can you help me find the bug?" 
+
+Mommy replied, "Of course, I can help you find the bug. Maybe we can catch it and find it." 
+
+While they were searching for the bug, they saw a big rock and wanted to find it. "I found it under your bed," Lily said. "I will show
+
+> Lily and Tom are friends. They like to play with stamps. They make cards with paper and crayons. Lily has a stamp with flowers. She is very happy.
+
+The card is on a box of envelopes. The card has pictures on it. Lily is curious. She wants to see more. She asks Tom to open the envelope and see. She opens the envelope and takes it out.
+
+She reads the note and puts it on the envelope. It is a note with a bell. She shows it to Tom and says, "This is my crayons. You are very good
+
+## step 12000 (val 2.02691)
+
+> Once upon a time, there was a little girl named Lily. She loved to go on adventures with her family. One day, they found a box filled with toys and they were so excited! 
+
+Lily's dad came into the room and saw that Lily had a big box of toys. Lily tried to open it but she didn't want to share. Her dad said, "Don't take your toys. You just have to ask for one." 
+
+Lily waited and waited. Finally, the box came and put some toys back on the box. She took out her toys and opened them. Inside, they
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of fruits. The fruits are red and green.
+
+The sun is bright and the birds look nice. Tom wants to help the tree. They hear a funny looking for fruits.
+
+"Let's climb the tree," Lily says. "We can make a bridge with some fruits. They are very nice."
+
+"OK," Tom says. "But we have to be careful. The tree is not a place if we use it."
+
+They climb the tree and look
+
+## step 12250 (val 2.02496)
+
+> Once upon a time, there was a girl named Lily. She loved to dress up in costumes and wear new clothes. One day, she went to the park to play and found a pretty dress. She wanted to wear the dress so much. Her friend, Emma, said, "Yes, I will wear the dress."
+
+Emma took out her toy and put it on her own. She was so happy and played with the dress all day. Her friend, a little girl named Lily, came and asked her what was wrong. 
+
+Lily said, "I want the dress dress. Can I
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of fruits. The tree has many fruits on it that looks like food.
+
+"Let's climb the tree," Tom says. "Let's climb it."
+
+Lily wants to climb the tree, but Tom is scared. He sees a man climbing the ladder. He looks very hungry.
+
+"Hello, kids, don't you!" he says.
+
+"Can I climb this tree, please?" Lily asks. She looks down. She does not want to fall
+
+## step 12500 (val 2.02223)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore and find new things. One day, she found a big, hairy bug and wanted to be brave.
+
+Lily thought the bug was not like tiny things that were big and small. She saw a big dog named Max. Max was a little scared, but Max was also brave. 
+
+Lily asked Max, "What's wrong, Max?" Max replied, "I lost my toy. It's not safe." They looked at each other and said, "I don't know. Let's go look for
+
+> Lily and Tom are friends. They like to play in the park. They like to slide and run on the slide. The slide is fast. They laugh and have fun.
+
+One day, they see a big dog. The dog is brown and white and has big ears. It looks friendly. Lily and Tom want to pet the dog. They say hello to the dog.
+
+"Hello, little dog. What is your name?" Lily asks.
+
+The dog looks friendly. It barks and wags its tail. It wants to pet the dog.
+
+"Hi, dog,"
+
+## step 12750 (val 2.01948)
+
+> Once upon a time, there was a girl. She was very excited because it was her turn. She had never done before. She wanted to do something special.
+
+So she went to find a box of crayons. She put the box in a box and started to decorate the box. She used the crayons to make a special card to make her house beautiful.
+
+The girl was so proud, she wanted to keep it. She filled the box with crayons and paper. She put the box in the box and put the box into the box. She took out her pink crayon and put it in the box
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of leaves. The leaves are red and green.
+
+The sun is bright and bright. Lily and Tom want to go back to the tree. They hear a loud noise. It is a squirrel. It likes to run and chase bugs.
+
+"Look, a squirrel!" Tom says. "It is a big squirrel!"
+
+"Yes, it is, there is a squirrel underneath. It can run and jump or play. You can run and jump and play
+
+## step 13000 (val 2.018)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday and she was very excited. She wanted to do something special. She asked her mom if she could pay her own food. Her mom said yes, so that she got the money from the store.
+
+On the way home, she noticed a sign that said "Kitles". When she got to the store, she asked her mom if she had a surprise for her birthday. Her mom said yes and brought out some new gifts. 
+
+The next day, she took the most of her birthday and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree. It has many leaves and leaves. Lily wants to climb that tree.
+
+They run to the tree. They see a big tree. Lily and Tom are scared. They think it is not strong. They run to the tree. They say hello. It is big and loud.
+
+"Can we go, Tom?" Lily asks.
+
+"OK," Tom says. He wants to go there.
+
+They walk to the tree. They see a tall tree. They want to
+
+## step 13250 (val 2.01533)
+
+> Once upon a time, there was a girl. She was very excited because it was her turn. The girl was very excited to go to the store and buy an extra special television. She was so excited to go to the store with her mom and dad. When they arrived at the store, the girl noticed a door in the middle of her room. She was so excited! When she opened the door, she saw a big, comfy cable. She couldn't believe what she did. She asked her mom, â€œMommy, can I come up to the store?â€
+
+
+> Lily and Tom are friends. They like to play with stamps. They have many stamps on them. They can make stamps and signs and planes.
+
+The teacher tells them to share and to each other. She tells them to be kind and share them with them. She tells them that the stamps are his favorite or make things with card.
+
+One day, Lily and Tom decide to play with their stamps. They take turns to make a card, a big card, and a big cardboard box. They make a picture of a heart and a smiling face. Lily
+
+## step 13500 (val 2.01471)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had a big smile on her face. She took all her things and said, "Let's wrap her up for something special." 
+
+The girl had an idea! She wrapped her present in a big towel and wrapped it around her heart. She wrapped her present and made a big card inside. She was so excited that she opened the blanket and gave her present her present. 
+
+The girl was glad and that she was so happy to share her present with her family. She was so proud of herself and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of fruits. The fruits are red, and the grass is red.
+
+"Look, Tom, the fruits are high!" Lily says.
+
+"Let's reach it!" Tom says.
+
+They walk to the tree and peek through the tree. They see a big green box with a hole in it. They look inside and see a shiny thing.
+
+"Can we touch it?" Lily asks her mom.
+
+"I don't know," Tom says.
+
+## step 13750 (val 2.01265)
+
+> Once upon a time, there was a girl who loved to play. One day, she decided to go to the park. She hopped around and saw a big, colorful bow and arrow. She smiled and quickly ran to the bow. 
+
+The girl had never seen such a bow before. She looked around but noticed a door in the middle of her way. She quickly put her bow on the door, and ran inside. She opened the door and said, "I can't open the present!" 
+
+The girl was so excited. She ran around, feeling very smart. She opened the door, and then
+
+> Lily and Tom are friends. They like to play with stamps. They have many stamps on their pages. The stamp is pink. They mark her picture on that paper.
+
+The stamps of paper. The stamp is black. Lily and Tom cannot draw them. They cannot draw houses and toys. They do not understand what the stamp does. They cry and call for someone to fix the stamps.
+
+One day, Lily and Tom find a big box under the table. They are very happy. They are glad Anna and Tom are very helpful. They say, "Thank you,
+
+## step 14000 (val 2.01181)
+
+> Once upon a time, there was a girl who loved to draw. Every day she drew pictures of her drawings and she was happy. One day, she drew a beautiful picture of a butterfly. She was so excited when the butterfly flew high in the sky.
+
+The girl was sad. She wanted to draw a picture of a flower. She looked at the butterfly and said, "Wow, you are so pretty!"
+
+The girl laughed and said, "I like your drawing. It is very pretty and pretty."
+
+The girl said, "I like it. Can I draw with you?"
+
+> Lily and Tom are friends. They like to play with stamps. They have many stamps on their pages. The stamp is soft and colorful. It has many colors and pictures of stamps.
+
+One day, they see a new stamp on the paper. It has many stamps on it. They want to show it to the other kids. They go to the park with the stamps. They see a big bag of stamps.
+
+"Look, Tom, this is a letter. It has a stamp on it. They want to see it. Maybe it is a sign for
+
+## step 14250 (val 2.01015)
+
+> Once upon a time, there was a girl. She was very excited. She was going to the park with her mom. When she arrived, the sky was grey and the rain was blue. 
+
+The girl was feeling very sad. She couldn't wait to go and play in the park. But then she saw something special. She saw her mom sitting on a bench. She smiled and said, "Mom, what is this? What is this? It is a special book about a small princess. Can I go to it?"
+
+Her mom smiled and said, "No, sweetie. But I
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with lots of fruits. The fruits are red and green.
+
+The teacher says, "Wow, look at all the fruits. Put the fruits in the tree."
+
+Lily and Tom are curious. They want to go on the swing. They nod their heads. They sit on the swing and say, "Let's go home. We can find a berry berry."
+
+They sit on the bench and look at the birds. They see tall trees and blue flowers.
+
+## step 14500 (val 2.00964)
+
+> Once upon a time, there was a girl. She was very excited to go on a safari.
+
+The zoo was very big and she had an owner. The girl was very excited and quickly ran to her friend's house.
+
+She asked her mom if she could go. Her mom said yes and she was so happy! She put on her shoes and ran outside. 
+
+The girl's mom asked her to help her get out of the gates. She was so excited that she and her mom went back to the zoo. She took out her pink dress and they took her out.
+
+> Lily and Tom are friends. They like to play with stamps. They have many colors and shapes on the floor. The stamp is soft and colorful. It has many colors and shapes on it.
+
+One day, they see a big dog. The dog has big ears and a long tail. The dog has a long tail. The dog is brown and has many pens and a tag. The tag says, "I am your dog. You are your friend."
+
+Tom and Lily play with the dog. They have a lot of fun. They play with the dog, the dog, and
+
+## step 14750 (val 2.01001)
+
+> Once upon a time, there was a girl who loved to design. Every day she designed a picture of a big castle with lots of beautiful colors and made people smile. One day, she decided to design something special. In this glove, she had designed a beautiful rainbow. She made a pretty dress with a red bow.
+
+The girl had a special message for her friend, a little girl named Lily. She had a special imagination and she used it to design something special. 
+
+Lily was very excited, because she loved her rainbow. She thought it looked so nice and made a wish
+
+> Lily and Tom are friends. They like to play with stamps. They have many stamps on their pages. The stamp is soft. They mark them on the grass and find stamps.
+
+One day, they see a big dog. The dog has big claws. The dog is brown and has a red collar. It is black and white and has long legs. Lily and Tom want to play with the big dog.
+
+"Hello, dog!" Lily says. "Can I play with you?"
+
+The dog barks and barks. He likes Sue. He
+
+## step 14832 (val 2.00998)
+
+> Once upon a time, there was a little girl. She was very excited because it was her birthday and she was very excited. She wanted to do something special. She asked her mom if she could pay her own food. Her mom thought about it for a bit but she couldn't take it.
+
+On the day of the birthday, the little girl had no one to play with. She looked around and saw a big bush with many juicy berries. She wanted them, but her mom said no. The little girl felt sad, so she decided to pay the naughty girl.
+
+The naughty girl started to
+
+> Lily and Tom are friends. They like to play with stamps. Lily has a pretty stamp on her wrist. The stamp is pink. Tom likes stamps.
+
+The stamp is big and red. Lily thinks Tom is a good looking stamp. She puts it in her bag for her. She runs to the park. There, the trees and park near the swings.
+
+Tom sees a green box with a bow and a scarf. He thinks it is a balloon. He tries to take it from Lily. Lily is surprised and happy. She puts the balloon in her hand. She says Tom

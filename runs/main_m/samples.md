@@ -343,3 +343,270 @@ Later that day, Lily's mommy noticed her running outside and asked what was wron
 "Hello, doggy, are you?" Lily asks. She shows the dog herses.
 
 "I'm Max, the dog is nice
+
+## step 5000 (val 1.84561)
+
+> Once upon a time, there was a girl. She was very excited because it was her birthday. She had to choose what to get. So, she chose an itch and went to the store.
+
+When she got home, she was so excited that she ran to the kitchen. She looked around in the mirror and noticed a jar of hertory. She put it inside and opened it, and inside it was a box. 
+
+The girl was very excited. She opened the box and found a toy car inside. She was so happy she quickly grabbed her it. She hugged it tight and said
+
+> Lily and Tom both wanted to play with the same book. It was big and shiny. It was very big and had many colors. Lily wanted to use the pages to read. She thought the pages were fun.
+
+"Mom, can I use the pages?" she asked.
+
+"No, Lily, you have to use the pages. The pages are not for reading. They are for people and animals. You have to wait for the pages to get ready." Mom said.
+
+But Lily did not want to wait. She wanted to play with the pages
+
+## step 5250 (val 1.83757)
+
+> Once upon a time, there was a little girl named Lily. She loved to go on walks with her dad. One day, they went to the park together and Lily saw a big fountain. She was so excited and asked her dad if she could go on it. Her dad said yes, and they went to the fountain together.
+
+Lily saw a boy who was also throwing stones. She felt sorry for it and asked her dad if he had a bigger idea. His dad said he could help. He took the boy to the other side of the river and gave it to the boy. The boy was
+
+> Lily and Tom are friends. They like to play together in the park. One day, they go to the park with their moms. The park has many trees and flowers.
+
+"Look, I found a squirrel!" Tom says. He points to the squirrel and picks it up.
+
+"Wow, that's a nice squirrel!" Lily says. She picks up the squirrel and takes it to her house. She gives it to Tom and some other animals.
+
+"Look, I found a squirrel!" Tom says. He points to a squirrel with a yellow spot. He does not know
+
+## step 5500 (val 1.8281)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her friends. One day, they found a big box in the ground. They opened it and inside was a pretty bracelet. 
+
+Lily's friend, Timmy, said, "That bracelet is so pretty! You can give it to your friends, but they are mine now." 
+
+Lily, Timmy, said, "No, I don't want to share. Just play with my friends." 
+
+Lily felt sad, but she decided to share the bracelet with her friends. They played together and had
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big truck on the road. It had many cars and traffic.
+
+"Wow, look at that truck!" Lily said. "It is so big and loud!"
+
+"Let's gaze at it!" Tom said. "It is so big and loud!"
+
+They ran to the truck and opened it. Inside, there was a new truck. It was bigger than the truck, very big and loud. It had a button and a wire.
+
+"Wow, look at
+
+## step 5750 (val 1.82287)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the garden and pick flowers. One day, she found a pretty pink dress and put it in her hand. 
+
+Suddenly, she heard a loud voice. It was her friend, Max the big bird. "What are you doing?" Timmy asked. 
+
+"I'm just looking for my mommy," Lily replied. 
+
+"That's amazing! Can we get it for grandma?" asked Max. 
+
+"Of course!" Lily said. 
+
+Lily and Max went to find the lady who was sitting on a
+
+> Lily and Tom were playing in the kitchen. They liked to pretend they were chefs and make food. Lily had a big pot and a small pot. Tom helped to stir and stir.
+
+"Beep beep!" Tom said. "You'll make the soup better!"
+
+Lily nodded and lets go of the pot. She took a big spoon and started to stir the soup faster. She felt the soup pot faster than her.
+
+"Be careful, Tom!" she said. "The soup is very hot!"
+
+Tom smiled and stirred. He wanted to help too. He
+
+## step 6000 (val 1.81667)
+
+> Once upon a time, there was a little girl named Lily. She loved to play in the park and explore new places. One day, she saw a big, colorful bird and decided to investigate. She walked up to the bird and asked it, "What are you doing?"
+
+The bird replied, "I'm looking for food for food. Do you want me to help me?"
+
+Lily was thirsty and said, "Yes, please!" and she scooped some water and brought it to the bird. The bird was so happy and thanked Lily.
+
+From that day on
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big ball in the park. It was red and shiny and had a long tail.
+
+"Look, a red ball!" Tom said. "Let's play with it!"
+
+"OK!" Lily said. "Let's jump on it and make it go!"
+
+They got on the ball and pushed it hard. But the ball went too far and slippery. They tried to reach the ball, but it was too far and too slippery. They felt sad and angry.
+
+
+
+## step 6250 (val 1.80959)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world. One day, she was playing with her mommy when she saw a shiny object in the grass. She picked it up and showed it to her mommy.
+
+"Look mommy, I found something!" said Lily.
+
+Her mommy looked at the object and said, "That's a very special object, Lily. Do you want to try it?"
+
+Lily shook her head and said, "No, I don't want to. I want to keep it."
+
+Her mommy tried to
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big hill. It is fun and tall. They want to climb the hill and find things.
+
+"Let's go to the top of the hill!" Lily says.
+
+"OK!" Tom says.
+
+They climb the hill and sit on the ground. They look out the window and see green trees and green flowers. They feel happy and tired. They see a big mountain with many colors.
+
+"Wow, look at the mountain!" Lily says.
+
+"Yes, it is
+
+## step 6500 (val 1.80504)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and find new things. One day, she found a big box of colorful paper. She was so happy.
+
+Lily started to draw with the paper and color everything she looked like a rainbow. She was very proud of her artwork! She showed her mom and dad all her amazing pictures.
+
+Suddenly, Lily's mom said, "Lily, be careful with your artwork. It's very pretty." Lily nodded her head and said, "I will be careful not to get wet."
+
+
+> Lily and Tom were friends who liked to play in the park. One day, they saw a big balloon in the sky. It was red and shiny and had a long string.
+
+"Wow, look at that balloon!" Lily said. "It's so pretty!"
+
+"Can we gain it?" Tom asked. "Maybe the balloon is broken."
+
+"Maybe," Lily said. "Maybe we can try to get it for it."
+
+They grabbed the balloon and ran to the park. They climbed up the ladder and reached the balloon. They reached for it and looked at it
+
+## step 6750 (val 1.79793)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic bulb in the ground. She picked it up and showed it to her mom.
+
+"Look, Mommy! I found a magic bulb!" Lily said, pointing to a bright, beautiful light bulb. "Wow, it's so pretty!" exclaimed her mom.
+
+Later that day, Lily's friends came over to play and they decided to play hide-and-seek. "Good idea, Lily! Let's hide
+
+> Lily and Tom are friends. They like to play together. One day, they find a big basket of apples in the basket. They want to share them with their friends.
+
+"Let's pick some of them for their moms," Lily says.
+
+"OK," Tom agrees.
+
+They pick up the apples and the apples and eat them. They are juicy and sweet. They share them with each other and laugh.
+
+"Thank you, Lily, you are very kind!" Tom says.
+
+"Thank you, Tom. And thank you for being nice to each other
+
+## step 7000 (val 1.79353)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her friends. One day, they found a big, hairy bug and decided to throw it together.
+
+Lily threw the bug in the air and it got dark. She said goodbye to it and went back inside. Her mom was sad to see her go, so she said, "Lily, be careful with what we do. The bug might get stuck."
+
+Lily nodded and said, "I will be more careful next time." And she watched as her mom buried the bug.
+
+> Lily and Tom were playing with their toys in the living room. They liked to make noises and pretend they were family. Today they had a surprise. They had a big box that they could open and inside.
+
+"What is in the box?" Lily asked Tom.
+
+"I don't know. Maybe it's a box," Tom said.
+
+They opened the box and saw a map of a box inside. It had a number of letters and letters on it.
+
+"Wow, it's so big and pretty!" Lily said.
+
+"I know, maybe it's a
+
+## step 7250 (val 1.78773)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the garden with her friends. One day, they found a big, hairy bug and decided to give it a bath. They were very happy and splashed around in the cool water.
+
+Later that day, Lily's mom bought her a new dress with her new dress. Lily put on her new dress and twirled around in it. She felt so independent and strong. Her mom helped her get into the bath and they had lots of fun.
+
+After bath, Lily and her friends went outside to play. They chased
+
+> Lily and Tom are friends. They like to play together in the park. One day, they see a big slide. The slide is shiny and colorful. It has many colors and sparks.
+
+"Wow, look at the slide!" Tom says. "Can we go on it?"
+
+"OK, but be careful. It is hot and wet," Lily says.
+
+They run to the slide and sit on the slide. They slide together and laugh. They laugh and have fun.
+
+Soon, a man comes and is looking angry. He has a big bag and a bag.
+
+## step 7500 (val 1.78078)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine. One day, she saw a shiny thing on the ground. It was a shiny coin! She picked it up and thought it was so pretty.
+
+Lily wanted to take the coin home. She saw her mommy and daddy and brought them home to show her the coin. But when she opened the door, she saw that it was broken. The coin was not as shiny as the other one. 
+
+Lily was very sad. She didn't know what to do. Later that day, her mommy and
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree with many red fruits. The fruits are red, yellow, yellow and purple. Lily likes apples. She wants to pick one.
+
+"Let's pick some grapes," Tom says.
+
+"OK, let's go pick it," Lily says.
+
+They pick an orange grape. It is brown and blue. They touch it. They make a sound.
+
+They are very happy. They touch the capese. It smells yellow. They think it is sweet
+
+## step 7750 (val 1.77441)
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she found a big, colorful pot and decided to take it with her. She thought the pot was very pretty and had never seen anything like it before.
+
+But then, a mean man came and took her bottle away. The pot was very sad and didn't know what to do. Then, her little brother came along and asked her what was in the pot. The man said he found it from the store and took it away. Lily was very upset and didn't
+
+> Lily and Tom were playing in the park with their mom. They liked to run, jump and slide on the grass and the swings. Lily had a doll that she liked to polish and dress-up. Tom had a lot of toys, but Lily was jealous. She wanted to have a doll for her.
+
+"That's not nice, that's my car!"
+
+"Give it back! I need it, please!"
+
+Tom did not want to give it back. He said, "No, that's my truck! Give it back! Go away!"
+
+Lily was angry
+
+## step 8000 (val 1.76829)
+
+> Once upon a time, there was a girl named Lily. She loved to play outside in the sunshine and pick flowers. One day, she found a magic bulb in her garden. She picked it up and showed it to her mom.
+
+"Look, Mommy! I found a magic bulb in my garden!" said Lily.
+
+"That's great, Lily! But remember, be careful with it. Do you know what it is?" her mom said.
+
+Lily thought about it and decided to ask her mom first. She took out her magic bulb and said, "
+
+> Lily and Tom were playing in the park. They saw a big dog with a ball. The dog was hungry and curious.
+
+"Look, a dog!" Lily said. "Let's catch it!"
+
+"No, let's run away!" Tom said. "It might be bad for us!"
+
+They ran after the dog, but the dog was faster. The dog caught them and ran away. Lily and Tom chased after the dog.
+
+Suddenly, they heard a loud bark. It was a big dog. The dog was angry. It barked and jumped. It looked at Lily
+
+## step 8250 (val 1.76245)
+
+> Once upon a time, there was a little girl named Lily. She loved to go outside and play in the mud. One day, she found a magic spike in the mud. It was so beautiful. She picked it up and showed it to her friend, Timmy.
+
+Timmy said, "Oh, that's a magic spike! Do you think it's a magic spike?"
+
+Lily thought it was a silly idea. She said, "I can use the spike to dig a hole and dig it out. Then we can dig a hole and find the secret spike. Then we
+
+> Lily and Tom are friends. They like to play in the park. One day, they see a big tree. It has many leaves and leaves.
+
+"Look, a ball!" Lily says. "Let's catch it and touch it. It is so pretty!"
+
+They run to the tree and try to reach the ball. But it is too high. They cannot touch it.
+
+"Maybe we need to ask Mom or Dad," Tom says. "Maybe we can find Mom and Dad and ask them."
+
+"How do we ask the man?" Lily says. "He has
