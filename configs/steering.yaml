@@ -1,0 +1,16 @@
+# Phase 6: features chosen by Claude (plan change approved by Vishal, 2026-12-16) from the labelled topk_k32 latents.
+sae_run: sae_main
+sae: topk_k32
+features:
+  - {latent: 5581, label: "story ending", measure: wordlist, words: ["happily ever after", "that is how", "that's how"]}
+  - {latent: 3079, label: "cat character", measure: wordlist, words: ["cat", "cats", "kitty"]}
+  - {latent: 1879, label: "bugs and spiders", measure: wordlist, words: ["bug", "bugs", "spider", "spiders", "beetle", "beetles", "ant", "ants"]}
+  - {latent: 4971, label: "winning a contest", measure: wordlist, words: ["win", "wins", "won", "winner", "prize", "race"]}
+  - {latent: 5192, label: "falling asleep", measure: wordlist, words: ["asleep", "sleep", "slept", "sleeping", "nap"]}
+alphas: [0, 2, 4, 8, 16]
+seeds_per_prompt: 10
+max_new_tokens: 200
+temperature: 0.8
+top_k: 50
+mean_act_tokens: 2000000
+ablation_contexts: 200
