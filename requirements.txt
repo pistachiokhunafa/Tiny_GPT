@@ -11,5 +11,5 @@ torch==2.15.0  # laptop; GPU node (driver CUDA 12.8) uses torch==2.11.0+cu128, s
 tqdm==4.70.2
 wandb==0.31.3
 # reference-only (tests), installed when Phases 4-5 start:
-# transformer-lens
+transformer-lens==3.9.0  # reference only (Phase 4 cross-check); 4.0 removed HookedTransformer
 # sae-lens
