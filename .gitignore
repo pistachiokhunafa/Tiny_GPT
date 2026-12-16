@@ -1,0 +1,26 @@
+# data, weights, activations (never commit)
+/data/
+/checkpoints/
+/activations/
+runs/*/ckpt*
+*.pt
+*.bin
+# secrets
+.env
+.env.*
+*.pem
+credentials
+.e2e/
+.netrc
+# tooling
+wandb/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# macOS / exFAT droppings
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
