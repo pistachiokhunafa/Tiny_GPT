@@ -2,12 +2,18 @@
 # Run ON the GPU node, inside the synced repo: venv, deps, environment record, TinyStories download + encode.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-command -v tmux >/dev/null || (apt-get update -qq && apt-get install -y -qq tmux)
-PY=$(command -v python3.12 || command -v python3.11 || command -v python3)
+export DEBIAN_FRONTEND=noninteractive
+# venv needs ensurepip, torch.compile needs Python.h, long runs need tmux
+apt-get update -qq
+apt-get install -y -qq python3.12-venv python3.12-dev tmux build-essential >/dev/null
+git config --global --add safe.directory "$PWD"
+PY=$(command -v python3.12 || command -v python3)
 [ -d .venv ] || $PY -m venv .venv
 source .venv/bin/activate
 pip install -q --upgrade pip
-pip install -q -r requirements.txt
+# node driver is CUDA 12.8: use the newest torch built for it, then the rest of the pins
+pip install -q "torch==2.11.0" --index-url https://download.pytorch.org/whl/cu128
+pip install -q -r <(grep -v "^torch==" requirements.txt)
 mkdir -p docs runs
 {
   echo "## GPU node (E2E Networks), recorded $(date -u +%F)"; echo '```'
