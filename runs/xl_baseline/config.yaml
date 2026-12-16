@@ -1,0 +1,71 @@
+meta:
+  amp_dtype: torch.bfloat16
+  git_hash: ffe2e68
+  gpu: NVIDIA L4
+  max_steps: 14832
+  non_embedding_params: 10621824
+  seed: 0
+  tokens_per_step: 32768
+  total_params: 12194688
+model:
+  ctx_len: 256
+  d_model: 384
+  hidden: 1024
+  n_heads: 6
+  n_layers: 6
+  norm_eps: 1.0e-06
+  rope_base: 10000.0
+  use_sdpa: true
+  vocab_size: 4096
+train:
+  batch_size: 128
+  beta1: 0.9
+  beta2: 0.95
+  ckpt_every: 500
+  ckpt_fractions:
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.03
+  - 0.05
+  - 0.075
+  - 0.1
+  - 0.15
+  - 0.2
+  - 0.3
+  - 0.5
+  - 0.75
+  - 1.0
+  compile: true
+  data_dir: data
+  data_on_gpu: true
+  device: auto
+  eval_batches: 20
+  eval_every: 250
+  grad_accum: 1
+  grad_clip: 1.0
+  log_every: 25
+  lr: 0.002
+  max_steps: null
+  min_lr_frac: 0.1
+  model:
+    ctx_len: 256
+    d_model: 384
+    n_heads: 6
+    n_layers: 6
+    use_sdpa: true
+  out_dir: checkpoints
+  run_id: xl_baseline
+  runs_dir: runs
+  sample_prompts:
+  - Once upon a time
+  - Lily and Tom
+  sample_tokens: 120
+  seed: 0
+  tokenizer: checkpoints/tokenizer/bpe.json
+  total_tokens: null
+  wandb: true
+  wandb_group: phase-2
+  wandb_project: tinylm-sae
+  warmup_frac: 0.02
+  weight_decay: 0.1
