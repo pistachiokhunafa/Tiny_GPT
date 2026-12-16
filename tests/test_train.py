@@ -63,3 +63,32 @@ def test_training_reduces_loss_on_structured_data(tmp_path):
     cfg.max_steps = 200
     losses = train(cfg, quiet=True)
     assert np.mean(losses[-10:]) < 0.5 * losses[0], (losses[0], losses[-10:])
+
+
+def test_resume_logs_have_no_duplicate_steps(tmp_path):
+    make_data(tmp_path / "data")
+    cfg = tiny_cfg(tmp_path, "dup")
+    cfg.ckpt_every = 10
+    cfg.sample_prompts = []
+    train(cfg, stop_at=35, quiet=True)            # metrics logged to 35, last checkpoint saved at 35
+    # simulate a crash after the step-35 checkpoint: extra rows beyond it in the CSV
+    import csv as _csv
+    p = tmp_path / "runs" / "dup" / "metrics.csv"
+    with open(p, "a", newline="") as f:
+        f.write("40,0,9.9,,0,0,0,\n")
+    train(cfg, resume=True, quiet=True)
+    steps = [int(r["step"]) for r in _csv.DictReader(open(p))]
+    assert steps == sorted(set(steps)) and steps[-1] == 50
+
+
+def test_resume_without_checkpoint_starts_fresh_log(tmp_path):
+    make_data(tmp_path / "data")
+    cfg = tiny_cfg(tmp_path, "fresh")
+    run_dir = tmp_path / "runs" / "fresh"
+    run_dir.mkdir(parents=True)
+    (run_dir / "metrics.csv").write_text("step,tokens\n250,1\n")   # leftover from a crashed attempt
+    losses = train(cfg, resume=True, quiet=True)
+    assert len(losses) == 50
+    import csv as _csv
+    steps = [int(r["step"]) for r in _csv.DictReader(open(run_dir / "metrics.csv"))]
+    assert steps[0] == 5 and 250 not in steps
