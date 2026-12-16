@@ -6,8 +6,8 @@ A GPT-style language model written from scratch in PyTorch (own byte-level BPE t
 
 - **Scaling:** L(N) = a·N^(−α) + c with α = 0.218 (bootstrap 95% range 0.100–0.530), c = 0.913 nats; loss falls with size at every point: True.
 - **Induction heads (XL):** top heads 3.3, 4.2, 5.5; repeated random tokens first/second-half loss 13.831 / 12.293; ablating the top heads raises second-half loss to 12.954 vs 12.443 for random heads.
-- **SAEs:** TBD
-- **Steering:** TBD
+- **SAEs:** l1: L0 3.2–30.7, CE recovered 0.801–0.980; topk: L0 16.0–128.0, CE recovered 0.984–0.996; batchtopk: L0 32.2–32.2, CE recovered 0.989–0.989 (see plot for matched-L0 comparison).
+- **Steering:** see dose-response plot and table below.
 
 ## What is written from scratch
 
@@ -102,13 +102,108 @@ Diagnostic variants of the repeat test (not the headline protocol):
 
 ### 5. Sparse autoencoders
 
-*L0 vs CE loss recovered: TBD*
+![L0 vs CE loss recovered](results/sae_l0_vs_ce.png)
 
-Feature labels: TBD
+| SAE | Kind | k / λ | L0 | FVU | CE recovered (zero) | CE recovered (mean) | Dead latents |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| l1_L0target10 | l1 | 6.115286 | 3.2 | 0.464 | 0.801 | 0.727 | 0.0% |
+| l1_L0target30 | l1 | 3.424742 | 7.9 | 0.228 | 0.947 | 0.927 | 4.4% |
+| l1_L0target70 | l1 | 2.129965 | 15.2 | 0.168 | 0.972 | 0.961 | 0.1% |
+| l1_L0target150 | l1 | 1.374931 | 30.7 | 0.135 | 0.980 | 0.973 | 0.0% |
+| topk_k16 | topk | 16 | 16.0 | 0.125 | 0.984 | 0.977 | 0.0% |
+| topk_k32 | topk | 32 | 32.0 | 0.102 | 0.989 | 0.984 | 0.0% |
+| topk_k64 | topk | 64 | 64.0 | 0.079 | 0.993 | 0.990 | 0.0% |
+| topk_k128 | topk | 128 | 128.0 | 0.051 | 0.996 | 0.994 | 0.0% |
+| batchtopk_k32 | batchtopk | 32 | 32.2 | 0.099 | 0.989 | 0.985 | 0.0% |
+
+Feature study (`topk_k32`, 50 latents): 38 single-meaning, 8 mixed, 4 unclear. Labels by Claude (not yet reviewed by Vishal).
+
+| Latent | Label | Verdict | Example (firing token in **[ ]**) |
+| --- | --- | --- | --- |
+| 16 | story boundary: <|endoftext|> before a new story | single |  check the weather before playing outside.**[]**Once upon a time, there |
+| 100 | 'done/do' in an angry adult's 'What have you done?' | single | l and Anna and Ben. She was very angry and sad. She said, "What have you**[ done]**? You broke everything! You |
+| 135 | 'if/why' introducing a question after 'asked' | single |  tightly and asked**[ if]** she could stay with her all |
+| 206 | 'of' in 'some of' | single |  helping the flowers get better."⏎⏎Sam watched as Lucy brushed away some**[ of]** the dead leaves that were on |
+| 250 | word-internal pieces of rarer words (com-f-y, ex-amp-le) | mixed |  He was three years old. He loved to sleep in his own bed which was smooth and com**[f]**y. Every night he sle |
+| 460 | person/animal revealed after 'It was the ...' | single |  on the jeep. They are happy and proud.⏎⏎But the jeep is not theirs. It is Mr.**[ Lee]**'s jeep. He is the |
+| 493 | garbled opening quote before 'Let's' (+ 'Of course') | mixed |  lot of fun!â€ said Andy with a smile.⏎⏎Sam smiled too. â€**[œLetâ]**€™s pretend together forever! |
+| 548 | 'there' in 'many animals there' | single |  They saw many animals**[ there]**. They saw pigs, |
+| 1070 | full stop after the protagonist's name in the opening ('named Tim.') | single |  day at the park with her family.Once upon a time, there was a little girl named Sue**[.]** She had a toy asht |
+| 1077 | verb 'pet' (petting an animal) | single |  they are so pretty and funny!" Tom said, smiling. "Can we go inside and**[ pet]** them?"⏎⏎Lila shook |
+| 1647 | noun being chosen ('a different stone', 'choose one balloon') | single | e money. The balloon man smiled and said, "Here you go. You can choose one**[ balloon]** each. But be careful. |
+| 1697 | 'Let' in dialogue 'Let's ...' | single |  asked.⏎⏎"Maybe we can.**[ Let]**'s go and see if his |
+| 1839 | 'it' in 'show it to her friends' | single | e coloured it a bright pink. She was so proud of her creation and couldn't wait to show**[ it]** to her mom.⏎⏎ |
+| 1879 | bugs and spiders | single | im and Sam were friends who liked to play outside. One day, they saw a big**[ bug]** with many legs and a wide |
+| 2414 | word piece 'und' in 'laundry' | single | s' owner and asked about the pants. The owner said she found them in the la**[und]**ry basket and washed them. |
 
 ### 6. Steering
 
-*Dose-response per feature vs random direction: TBD*
+![Dose-response per feature vs random direction](results/steering_dose_response.png)
+
+| Feature | Direction | α | Measure | Perplexity |
+| --- | --- | --- | --- | --- |
+| story ending (5581) | feature | 0 | 0.00 | 2.90 |
+| story ending (5581) | feature | 2 | 0.04 | 3.23 |
+| story ending (5581) | feature | 4 | 0.11 | 4.51 |
+| story ending (5581) | feature | 8 | 0.09 | 20.32 |
+| story ending (5581) | feature | 16 | 0.00 | 290.76 |
+| story ending (5581) | random | 0 | 0.00 | 2.90 |
+| story ending (5581) | random | 2 | 0.00 | 3.09 |
+| story ending (5581) | random | 4 | 0.00 | 3.96 |
+| story ending (5581) | random | 8 | 0.00 | 12.65 |
+| story ending (5581) | random | 16 | 0.00 | 234.59 |
+| cat character (3079) | feature | 0 | 0.01 | 2.90 |
+| cat character (3079) | feature | 2 | 1.00 | 5.13 |
+| cat character (3079) | feature | 4 | 0.67 | 47.06 |
+| cat character (3079) | feature | 8 | 0.00 | 2079.88 |
+| cat character (3079) | feature | 16 | 0.00 | 1964.89 |
+| cat character (3079) | random | 0 | 0.01 | 2.90 |
+| cat character (3079) | random | 2 | 0.00 | 4.21 |
+| cat character (3079) | random | 4 | 0.00 | 28.74 |
+| cat character (3079) | random | 8 | 0.00 | 1344.45 |
+| cat character (3079) | random | 16 | 0.00 | 4183.91 |
+| bugs and spiders (1879) | feature | 0 | 0.02 | 2.90 |
+| bugs and spiders (1879) | feature | 2 | 0.75 | 3.60 |
+| bugs and spiders (1879) | feature | 4 | 1.00 | 9.06 |
+| bugs and spiders (1879) | feature | 8 | 1.00 | 42.02 |
+| bugs and spiders (1879) | feature | 16 | 1.00 | 157.05 |
+| bugs and spiders (1879) | random | 0 | 0.02 | 2.90 |
+| bugs and spiders (1879) | random | 2 | 0.00 | 3.37 |
+| bugs and spiders (1879) | random | 4 | 0.00 | 5.23 |
+| bugs and spiders (1879) | random | 8 | 0.00 | 20.90 |
+| bugs and spiders (1879) | random | 16 | 0.00 | 411.47 |
+| winning a contest (4971) | feature | 0 | 0.03 | 2.90 |
+| winning a contest (4971) | feature | 2 | 0.15 | 2.99 |
+| winning a contest (4971) | feature | 4 | 0.67 | 3.39 |
+| winning a contest (4971) | feature | 8 | 1.00 | 5.18 |
+| winning a contest (4971) | feature | 16 | 1.00 | 20.24 |
+| winning a contest (4971) | random | 0 | 0.03 | 2.90 |
+| winning a contest (4971) | random | 2 | 0.04 | 2.91 |
+| winning a contest (4971) | random | 4 | 0.03 | 3.16 |
+| winning a contest (4971) | random | 8 | 0.03 | 4.18 |
+| winning a contest (4971) | random | 16 | 0.00 | 113.79 |
+| falling asleep (5192) | feature | 0 | 0.01 | 2.90 |
+| falling asleep (5192) | feature | 2 | 0.69 | 7.03 |
+| falling asleep (5192) | feature | 4 | 0.39 | 118.56 |
+| falling asleep (5192) | feature | 8 | 0.38 | 1854.55 |
+| falling asleep (5192) | feature | 16 | 0.41 | 3858.69 |
+| falling asleep (5192) | random | 0 | 0.01 | 2.90 |
+| falling asleep (5192) | random | 2 | 0.06 | 4.02 |
+| falling asleep (5192) | random | 4 | 0.08 | 12.67 |
+| falling asleep (5192) | random | 8 | 0.02 | 150.65 |
+| falling asleep (5192) | random | 16 | 0.00 | 1423.20 |
+
+Largest alpha that still gives readable stories (judged by Claude from the samples): 5581 story ending α=4, 3079 cat character α=2, 1879 bugs and spiders α=4, 4971 winning a contest α=16, 5192 falling asleep α=2.
+
+Feature ablation (zeroing the feature in the SAE reconstruction where it fires; probability of its top-10 promoted tokens):
+
+| Latent | Contexts | P with | P without | Mean drop |
+| --- | --- | --- | --- | --- |
+| 5581 | 200 | 0.012 | 0.004 | 0.007 |
+| 3079 | 200 | 0.071 | 0.051 | 0.020 |
+| 1879 | 200 | 0.003 | 0.002 | 0.001 |
+| 4971 | 200 | 0.026 | 0.023 | 0.003 |
+| 5192 | 200 | 0.071 | 0.049 | 0.022 |
 
 ## What did not work / surprises
 
@@ -122,6 +217,7 @@ Feature labels: TBD
 - 2026-12-16: Vishal approved XXL after the sweep. LR 2.642e-3 from the same log(lr)~log(N) fit (extrapolated beyond XL, inside the swept range); XL's 2e-3 and 4e-3 differed by 0.003 val loss, so this sits in the flat region. Runs alongside the SAEs.
 - 2026-12-16: Plan change approved by Vishal: Claude labels the SAE features and picks the 5 steering features so Phase 6 runs overnight; Vishal reviews in the morning (swapped features get re-run).
 - 2026-12-16: TransformerLens cross-check: trained XL weights loaded into HookedTransformer (TL 3.9.0; TL 4.0 removed HookedTransformer) reproduce our logits, max |diff| 2.24e-05 (< 1e-4).
+- 2026-12-16: L1 SAEs trained 100M tokens ended at L0 3-31, well below the 10-150 targets from the 10M-token calibration (L0 kept falling with training). Added 3 L1 SAEs (lambda 1.0, 0.6, 0.35; run sae_l1_extra, otherwise identical) chosen from the final/calibration L0 ratio to cover higher L0. All L1 runs are reported.
 
 ## References
 
