@@ -109,6 +109,16 @@ class GPT(nn.Module):
         loss = F.cross_entropy(logits.float().reshape(-1, logits.size(-1)), targets.reshape(-1))
         return logits, loss
 
+    @torch.no_grad()
+    def resid_at(self, idx: torch.Tensor, layer: int) -> torch.Tensor:
+        """Residual stream entering block `layer` (runs only blocks 0..layer-1). No hooks applied."""
+        T = idx.shape[1]
+        cos, sin = self.rope_cos[:T], self.rope_sin[:T]
+        x = self.tok_emb(idx)
+        for l in range(layer):
+            x = self.blocks[l](x, cos, sin, None, l)
+        return x
+
     @contextmanager
     def hooked(self, store: bool = False):
         old = self.hooks
