@@ -134,7 +134,7 @@ def readme() -> str:
       "![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) "
       "![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white) "
       "[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)", "",
-      "[Results](#results-at-a-glance) · [Playground](#-story-playground) · [Findings](#findings) · "
+      "[Results](#results-at-a-glance) · [Playground](#story-playground) · [Findings](#findings) · "
       "[From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)", "",
       picture("playground-compare", "The same story start written by all six model sizes", 860), "",
       "<sub>The story playground: one story start, written by every model size from XS (0.4M) to XXL (25M).</sub>", "",
@@ -146,36 +146,36 @@ def readme() -> str:
       "`TBD` means not measured.", "")
 
     # ---------------------------------------------------------------- at a glance
-    a("## Results at a glance", "", "| | Question | Measured answer |", "| :-: | --- | --- |")
+    a("## Results at a glance", "", "| Question | Measured answer |", "| --- | --- |")
     if tok:
-        a(f"| 🔤 | Does the hand-written tokenizer match a reference? | **{tok['val_bytes_per_token_ours']}** bytes/token vs "
+        a(f"| Does the hand-written tokenizer match a reference? | **{tok['val_bytes_per_token_ours']}** bytes/token vs "
           f"{tok['val_bytes_per_token_hf']} for HF `tokenizers`; lossless on all validation stories |")
     if xl:
-        a(f"| 🧠 | Does the model train cleanly? | XL ({xl['non_embedding_params'] / 1e6:.1f}M) reaches val loss **{xl['final_val_loss']}**, "
+        a(f"| Does the model train cleanly? | XL ({xl['non_embedding_params'] / 1e6:.1f}M) reaches val loss **{xl['final_val_loss']}**, "
           f"{len(xl['val_loss_increases_between_evals'])} val-loss rises in {xl['n_evals']} evals, "
           f"{xl['tokens_per_sec_solo_median'] / 1e3:.0f}k tok/s on one L4 |")
     if fit:
         lo, hi = fit["alpha_bootstrap_95"] or (None, None)
-        a(f"| 📈 | Does loss follow a power law in size? | α = **{f(fit['alpha'])}** (95% CI {f(lo)}–{f(hi)}) over "
+        a(f"| Does loss follow a power law in size? | α = **{f(fit['alpha'])}** (95% CI {f(lo)}–{f(hi)}) over "
           f"{len(fit['points'])} sizes; val loss {f(sizes[0]['final_val_loss']) if sizes else 'TBD'} (XS) → "
           f"{f(sizes[-1]['final_val_loss']) if sizes else 'TBD'} (XXL) |")
     if x:
         pc = x["phase_change"]
         peak = max(pc, key=lambda r: r["max_induction_score"])
-        a(f"| 🔁 | Do induction heads form? | Yes in XL: heads {', '.join(h['head'] for h in x['top_induction_heads'][:2])}; "
+        a(f"| Do induction heads form? | Yes in XL: heads {', '.join(h['head'] for h in x['top_induction_heads'][:2])}; "
           f"score {pc[0]['max_induction_score']:.3f} → **{peak['max_induction_score']:.3f}** during training |")
     if comp:
         v, y, z = min(comp, key=lambda c: abs(c[0] - 32))
-        a(f"| 🧩 | TopK or L1 sparse autoencoder? | {'**TopK** wins at every matched L0' if better else 'Mixed'}: "
+        a(f"| TopK or L1 sparse autoencoder? | {'**TopK** wins at every matched L0' if better else 'Mixed'}: "
           f"e.g. L0 {v:.0f}, CE recovered {y:.3f} vs {z:.3f} |")
     if steer_rows:
         cat = next((r for r in steer_rows if "cat" in r[0]), steer_rows[0])
-        a(f"| 🎛️ | Can one feature steer the story? | {cat[0].capitalize()}: **{100 * cat[2]:.0f}% → {100 * cat[3]:.0f}%** of stories; "
+        a(f"| Can one feature steer the story? | {cat[0].capitalize()}: **{100 * cat[2]:.0f}% → {100 * cat[3]:.0f}%** of stories; "
           f"same-size random direction ≤ {100 * max(r[5] for r in steer_rows):.0f}% |")
     a("")
 
     # ---------------------------------------------------------------- playground
-    a("## ✨ Story playground", "",
+    a("## Story playground", "",
       "A local web page for writing with the trained models. It runs on a laptop CPU and needs the checkpoints in `checkpoints/`.", "",
       "```bash", "python -m src.web.server    # then open http://127.0.0.1:8765", "```", "",
       "- **Write:** type a story start and watch it stream in.",
