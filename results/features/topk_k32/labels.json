@@ -1,0 +1,452 @@
+{
+  "16": {
+    "label": "story boundary: <|endoftext|> before a new story",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0049798013642430305,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " check the weather before playing outside.**[]**Once upon a time, there"
+  },
+  "100": {
+    "label": "'done/do' in an angry adult's 'What have you done?'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0024332168977707624,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "l and Anna and Ben. She was very angry and sad. She said, \"What have you**[ done]**? You broke everything! You"
+  },
+  "135": {
+    "label": "'if/why' introducing a question after 'asked'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0014280753675848246,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " tightly and asked**[ if]** she could stay with her all"
+  },
+  "206": {
+    "label": "'of' in 'some of'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0008291020058095455,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " helping the flowers get better.\"⏎⏎Sam watched as Lucy brushed away some**[ of]** the dead leaves that were on"
+  },
+  "250": {
+    "label": "word-internal pieces of rarer words (com-f-y, ex-amp-le)",
+    "verdict": "mixed",
+    "group": "random",
+    "freq": 0.00119914417155087,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " He was three years old. He loved to sleep in his own bed which was smooth and com**[f]**y. Every night he sle"
+  },
+  "460": {
+    "label": "person/animal revealed after 'It was the ...'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.007626581005752087,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " on the jeep. They are happy and proud.⏎⏎But the jeep is not theirs. It is Mr.**[ Lee]**'s jeep. He is the"
+  },
+  "493": {
+    "label": "garbled opening quote before 'Let's' (+ 'Of course')",
+    "verdict": "mixed",
+    "group": "random",
+    "freq": 0.0019294485682621598,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " lot of fun!â€ said Andy with a smile.⏎⏎Sam smiled too. â€**[œLetâ]**€™s pretend together forever!"
+  },
+  "548": {
+    "label": "'there' in 'many animals there'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.004073058255016804,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " They saw many animals**[ there]**. They saw pigs,"
+  },
+  "1070": {
+    "label": "full stop after the protagonist's name in the opening ('named Tim.')",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0024156528525054455,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " day at the park with her family.Once upon a time, there was a little girl named Sue**[.]** She had a toy asht"
+  },
+  "1077": {
+    "label": "verb 'pet' (petting an animal)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0008486619335599244,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " they are so pretty and funny!\" Tom said, smiling. \"Can we go inside and**[ pet]** them?\"⏎⏎Lila shook"
+  },
+  "1647": {
+    "label": "noun being chosen ('a different stone', 'choose one balloon')",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.017185205593705177,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "e money. The balloon man smiled and said, \"Here you go. You can choose one**[ balloon]** each. But be careful."
+  },
+  "1697": {
+    "label": "'Let' in dialogue 'Let's ...'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0021330316085368395,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " asked.⏎⏎\"Maybe we can.**[ Let]**'s go and see if his"
+  },
+  "1839": {
+    "label": "'it' in 'show it to her friends'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.006803067401051521,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "e coloured it a bright pink. She was so proud of her creation and couldn't wait to show**[ it]** to her mom.⏎⏎"
+  },
+  "1879": {
+    "label": "bugs and spiders",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0027649374678730965,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "im and Sam were friends who liked to play outside. One day, they saw a big**[ bug]** with many legs and a wide"
+  },
+  "2414": {
+    "label": "word piece 'und' in 'laundry'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.00037463277112692595,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "s' owner and asked about the pants. The owner said she found them in the la**[und]**ry basket and washed them."
+  },
+  "2595": {
+    "label": "'the' after 'walk on' (before beach, trail)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.007096466608345509,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " named Lucy. Every day she would go for a walk on**[ the]** trail in the countryside"
+  },
+  "2954": {
+    "label": "'down' after 'slide'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0011861707316711545,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": ". \"Let's go to the slide. Come on!\"⏎⏎Lila and Ben run to the slide. They slide**[ down]** and laugh. They have"
+  },
+  "3079": {
+    "label": "'cat' as the opening character",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0010085345711559057,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " them.⏎⏎They laughed and had fun.⏎⏎They were friends again.Mark was a fat**[ cat]** who liked to sleep all day"
+  },
+  "3120": {
+    "label": "'else' in 'something else'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0005618493305519223,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "⏎He quickly put it back in the grass and decided to go find something**[ else]** to eat. He went to"
+  },
+  "3323": {
+    "label": "'off' after 'fell'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.001245648949407041,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " a bump and fell**[ off]** the slide. Ouch!"
+  },
+  "3326": {
+    "label": "'on' in 'hold on'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0025236315559595823,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " they are sitting on the bull's back. They hold**[ on]** to his horns and say"
+  },
+  "3396": {
+    "label": "'and' in 'pull and push/tug' (fighting over a toy)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0015131011605262756,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": ". They started to fight over it. They pulled**[ and]** pushed and shouted. They broke"
+  },
+  "3426": {
+    "label": "object of 'hugged'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.004434917587786913,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " didn't need to worry anymore and she hugged**[ him]** tight. The baby smiled and"
+  },
+  "3710": {
+    "label": "word pieces in 'lie', 'bruised'",
+    "verdict": "mixed",
+    "group": "random",
+    "freq": 0.0018959172302857041,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "leeding and br**[u]**ised. She hugged him and"
+  },
+  "3868": {
+    "label": "'was' in the apology 'I didn't know it was yours'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.009212533012032509,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "back!\" Kitty felt very guilty and said, \"I'm sorry, Max. I didn't know it**[ was]** yours.\" Kitty gave the toy"
+  },
+  "3887": {
+    "label": "'time' in 'had a great/wonderful time'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0007973670144565403,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": ". ⏎⏎They had a wonderful**[ time]**, and when it was time"
+  },
+  "3969": {
+    "label": "'strange' in 'saw/heard something strange'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0006756163784302771,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "s home pond. One day, he was traveling along the side and saw something**[ strange]** bouncing near the shore."
+  },
+  "4109": {
+    "label": "object of 'wash' (hands, off)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0016671856865286827,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " him a bath to wash**[ off]** all the dirt from the park"
+  },
+  "4463": {
+    "label": "'day' in 'Every day'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0021817318629473448,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "! Every**[ day]** he would jump around the garden"
+  },
+  "4474": {
+    "label": "'adm' (start of 'admire')",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.001726264599710703,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "in the sky and it was warm outside. Maria enjoyed playing in the park,**[ adm]**iring all the charming flowers"
+  },
+  "4689": {
+    "label": "'and' after a character sees something ('saw a big slide and wanted ...')",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.008064882829785347,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "me, a little crab named Timmy was walking on the beach. He saw a shiny shell**[ and]** wanted to play with it."
+  },
+  "4971": {
+    "label": "winning a race/contest (win, won, wins)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.022023096680641174,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "ooking for new adventures. One day he heard about a special contest. Whoever**[ won]** the contest would get a"
+  },
+  "4996": {
+    "label": "the word 'wood' (forest or material)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0013484384398907423,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " her mommy had made for her. She was no longer fearful!Garry was walking in the**[ wood]** one evening. It was"
+  },
+  "5191": {
+    "label": "'one' in 'and one day'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.015293478965759277,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "as a charming little girl named Audrey. She was always curious, and**[ one]** day she discovered a real myster"
+  },
+  "5192": {
+    "label": "'asleep/sleep' after 'fell'/'went to' (falling asleep)",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0008310979465022683,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " eyes and fell**[ asleep]**. They did not resist."
+  },
+  "5254": {
+    "label": "'friend' in \"Lily's friend, Timmy, came over\"",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0019064955413341522,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "my's mom gave him a sheet of paper to draw on. Timmy loved to draw.⏎⏎Timmy's**[ friend]**, Sammy, came over to"
+  },
+  "5296": {
+    "label": "'decided' in 'One day, they decided to'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.001677165157161653,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "amed Lily. She loved to go on adventures with her mommy and daddy. One day, they**[ decided]** to go on a hike"
+  },
+  "5581": {
+    "label": "story-closing 'And' ('And they all lived happily ever after')",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.0024080683942884207,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "ame the best of friends and spent the rest of the day exploring together. ⏎⏎**[And]**y was so thankful to have"
+  },
+  "5725": {
+    "label": "verb 'load'",
+    "verdict": "single",
+    "group": "random",
+    "freq": 0.00031475539435632527,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " Ben, we can**[ load]** our trucks with sand!\" Sam"
+  },
+  "5940": {
+    "label": "word pieces in 'footprints', 'Christmas'",
+    "verdict": "mixed",
+    "group": "random",
+    "freq": 0.0019162754761055112,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "way. ⏎⏎Lily felt sad and wanted to find the bunny again. She followed its footpr**[in]**ts, but they were hard"
+  },
+  "1646": {
+    "label": "dense near-constant direction, largest at story boundaries",
+    "verdict": "unclear",
+    "group": "frequent",
+    "freq": 0.5479156970977783,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "omeday.**[]**Sam and Mia are playing on"
+  },
+  "5852": {
+    "label": "dense; strongest at story boundaries",
+    "verdict": "unclear",
+    "group": "frequent",
+    "freq": 0.3932230770587921,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " sharing the tasty bone together.**[]**Once upon a time, there"
+  },
+  "4894": {
+    "label": "predicts a character name next (story start)",
+    "verdict": "mixed",
+    "group": "frequent",
+    "freq": 0.35065966844558716,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " her new friend. She saved Lily and made a friend. She was a good girl.**[]**Lily liked to watch TV after"
+  },
+  "2342": {
+    "label": "after a story's ending; predicts 'Once' or a main character's name",
+    "verdict": "mixed",
+    "group": "frequent",
+    "freq": 0.28271380066871643,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "r red necklace every day and never forgot the fun adventure she had with her map.**[]**Once upon a time, there"
+  },
+  "5400": {
+    "label": "middle 'o' in impossible/aboard + garbled bytes",
+    "verdict": "mixed",
+    "group": "frequent",
+    "freq": 0.2755087614059448,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "your way. If you use your imagination, you can make something new out of what seems imp**[o]**ssible.Once upon"
+  },
+  "5878": {
+    "label": "weak dense; wrap-up narration ('Ever since', 'that's how')",
+    "verdict": "unclear",
+    "group": "frequent",
+    "freq": 0.24065275490283966,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " goat and thanked him again as they returned home.⏎⏎S**[ince]** then, the rich goatâ"
+  },
+  "2864": {
+    "label": "weak dense; 'the' in descriptive narration",
+    "verdict": "unclear",
+    "group": "frequent",
+    "freq": 0.21337580680847168,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " lot of fun together in the chubby birdcage. They enjoyed the sun outside in**[ the]** garden, and had lots of"
+  },
+  "164": {
+    "label": "second item of an 'X and Y' list",
+    "verdict": "single",
+    "group": "frequent",
+    "freq": 0.15980792045593262,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " And they ran around the ranch, having fun and**[ laughing]** together.Once upon a"
+  },
+  "3707": {
+    "label": "noun after 'their' (their mom/toy)",
+    "verdict": "single",
+    "group": "frequent",
+    "freq": 0.1463448852300644,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": " were playing with their**[ toy]** cars in the garden. They"
+  },
+  "4055": {
+    "label": "sentence-initial subject in a character description",
+    "verdict": "mixed",
+    "group": "frequent",
+    "freq": 0.12759548425674438,
+    "by": "Claude",
+    "reviewed_by_vishal": false,
+    "example": "a. Tuna was very attractive with shiny scales that sparkled in the sun. Tun**[a]** loved to swim and play with"
+  }
+}
