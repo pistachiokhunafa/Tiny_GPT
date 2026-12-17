@@ -78,78 +78,258 @@ def experiments_md() -> str:
 
 
 # ------------------------------------------------------------------ README.md
+def picture(stem, alt, width=None):
+    """Light/dark screenshot pair from docs/assets (GitHub picks the one matching the reader's theme)."""
+    w = f' width="{width}"' if width else ""
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/{stem}-dark.png">'
+            f'<img alt="{alt}" src="docs/assets/{stem}-light.png"{w}></picture>')
+
+
+def details(summary, *lines):
+    return ["<details>", f"<summary>{summary}</summary>", "", *lines, "", "</details>", ""]
+
+
 def readme() -> str:
+    import math
     tok, fit, ind, xl = jload("tokenizer.json"), jload("scaling_fit.json"), jload("induction.json"), jload("xl_baseline.json")
     lrc = jload("lr_choice.json")
     scal, sae, steer, abl = csv_rows("scaling.csv"), csv_rows("sae_sweep.csv"), csv_rows("steering.csv"), csv_rows("steering_ablation.csv")
     labels_p = R / "features" / "topk_k32" / "labels.json"
     labels = json.loads(labels_p.read_text()) if labels_p.exists() else None
+    rd = jload("steering_readability.json")
     out = []
     a = lambda *xs: out.extend(xs)
 
-    a("# tinylm-sae", "",
-      "A GPT-style language model written from scratch in PyTorch (own byte-level BPE tokenizer, model, optimizer and "
-      "training loop), trained on TinyStories at six sizes from 0.4M to 25M non-embedding parameters, then studied with "
-      "interpretability tools: a scaling-law fit, induction heads, sparse autoencoders (L1 vs TopK, plus BatchTopK) and "
-      "causal steering with SAE features. Every number below is read from a file in `results/`; `TBD` means not measured.", "")
-
-    a("## Headline results", "")
-    if fit:
-        lo, hi = fit["alpha_bootstrap_95"] or (None, None)
-        a(f"- **Scaling:** L(N) = a·N^(−α) + c with α = {f(fit['alpha'])} (bootstrap 95% range {f(lo)}–{f(hi)}), "
-          f"c = {f(fit['c'])} nats, from {len(fit['points'])} sizes; loss falls with size at every point: "
-          f"{'yes' if fit['loss_decreases_with_size'] else 'no'}; seed spread ≤ {max(fit['seed_spread'].values()):.4f} vs neighbour gaps ≥ {min(fit['neighbour_gaps'].values()):.3f}.")
-    else:
-        a("- **Scaling:** TBD")
-    if ind and "xl" in ind:
-        x = ind["xl"]
-        a(f"- **Induction heads (XL):** top heads {', '.join(h['head'] for h in x['top_induction_heads'])}; repeated random tokens "
-          f"first/second-half loss {f(x['first_half_loss'])} / {f(x['second_half_loss'])}; ablating the top heads raises "
-          f"second-half loss to {f(x['second_half_loss_ablate_top'])} vs {f(x['second_half_loss_ablate_random_mean'])} for random heads"
-          + (f"; on repeated real held-out text the loss drops {f(x['variants_diagnostic']['real_text_chunk']['first_half_loss'])} → "
-             f"{f(x['variants_diagnostic']['real_text_chunk']['second_half_loss'])}" if x.get("variants_diagnostic") else "")
-          + (lambda pc: f"; max induction score {pc[0]['max_induction_score']:.3f} at {pc[0]['tokens'] / 1e6:.0f}M tokens → "
-                        f"{max(r['max_induction_score'] for r in pc):.3f} by {max(pc, key=lambda r: r['max_induction_score'])['tokens'] / 1e6:.0f}M"
-             )(x["phase_change"]) + ".")
+    # ---------------------------------------------------------------- measured headline numbers
+    sizes = sorted((r for r in scal if r["seed"] == "0"), key=lambda r: int(r["non_embedding_params"]))
+    x = (ind or {}).get("xl")
+    comp, better = [], False
     if sae:
-        import math
         l1 = sorted((float(r["l0"]), float(r["ce_recovered_zero"])) for r in sae if r["kind"] == "l1")
         tk = sorted((float(r["l0"]), float(r["ce_recovered_zero"])) for r in sae if r["kind"] == "topk")
 
-        def l1_at(x):  # log-linear interpolation of L1's curve at L0 = x
+        def l1_at(v):  # log-linear interpolation of L1's curve at L0 = v
             for (x0, y0), (x1, y1) in zip(l1, l1[1:]):
-                if x0 <= x <= x1:
-                    t = (math.log(x) - math.log(x0)) / (math.log(x1) - math.log(x0))
+                if x0 <= v <= x1:
+                    t = (math.log(v) - math.log(x0)) / (math.log(x1) - math.log(x0))
                     return y0 + t * (y1 - y0)
             return None
-        comp = [(x, y, l1_at(x)) for x, y in tk if l1_at(x) is not None]
-        better = all(y > z for _, y, z in comp)
-        a(f"- **SAEs (6,144 latents, XL residual, block 4):** at matched L0, CE loss recovered is "
-          + "; ".join(f"L0 {x:.0f}: TopK {y:.3f} vs L1 {z:.3f}" for x, y, z in comp)
-          + f" ({'TopK higher at every matched L0' if better else 'mixed'}; L1 interpolated in log L0). "
-          f"Dead latents: 0% for every TopK SAE, at most {100 * max(float(r['dead_frac']) for r in sae):.1f}% overall.")
-    else:
-        a("- **SAEs:** TBD")
-    if steer:
-        parts = []
-        for lat in dict.fromkeys(r["latent"] for r in steer):
-            fr = [r for r in steer if r["latent"] == lat and r["direction"] == "feature"]
-            rr = [r for r in steer if r["latent"] == lat and r["direction"] == "random"]
-            b = max(fr, key=lambda r: float(r["measure"]))
-            parts.append(f"{fr[0]['label']} {float(fr[0]['measure']):.2f} → {float(b['measure']):.2f} at α={b['alpha']} "
-                         f"(random ≤ {max(float(r['measure']) for r in rr):.2f})")
-        a("- **Steering (share of 100 stories with the feature's words, α=0 → best α):** " + "; ".join(parts) + ".", "")
-    else:
-        a("- **Steering:** TBD", "")
+        comp = [(v, y, l1_at(v)) for v, y in tk if l1_at(v) is not None]
+        better = bool(comp) and all(y > z for _, y, z in comp)
+    steer_rows = []
+    for lat in dict.fromkeys(r["latent"] for r in steer):
+        fr = [r for r in steer if r["latent"] == lat and r["direction"] == "feature"]
+        rr = [r for r in steer if r["latent"] == lat and r["direction"] == "random"]
+        b = max(fr, key=lambda r: float(r["measure"]))
+        steer_rows.append((fr[0]["label"], lat, float(fr[0]["measure"]), float(b["measure"]), b["alpha"],
+                           max(float(r["measure"]) for r in rr)))
 
+    # ---------------------------------------------------------------- header
+    a('<div align="center">', "", "# tinylm-sae", "",
+      "**A small GPT built from scratch, scaled from 0.4M to 25M parameters, then opened up:**  ",
+      "**scaling laws · induction heads · sparse autoencoders · feature steering**", "",
+      "![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) "
+      "![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) "
+      "![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) "
+      "![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) "
+      "![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white)", "",
+      "[Results](#results-at-a-glance) · [Playground](#-story-playground) · [Findings](#findings) · "
+      "[From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)", "",
+      picture("playground-compare", "The same story start written by all six model sizes", 860), "",
+      "<sub>The story playground: one story start, written by every model size from XS (0.4M) to XXL (25M).</sub>", "",
+      "</div>", "")
+    a("Everything here (the BPE tokenizer, the transformer, AdamW, the training loop, the sparse autoencoders and the "
+      "analysis code) is written from scratch in PyTorch and trained on "
+      "[TinyStories](https://arxiv.org/abs/2305.07759). Reference libraries appear only in tests. "
+      "**Every number in this README is read from a file in [`results/`](results/) by `python -m src.report`**; "
+      "`TBD` means not measured.", "")
+
+    # ---------------------------------------------------------------- at a glance
+    a("## Results at a glance", "", "| | Question | Measured answer |", "| :-: | --- | --- |")
+    if tok:
+        a(f"| 🔤 | Does the hand-written tokenizer match a reference? | **{tok['val_bytes_per_token_ours']}** bytes/token vs "
+          f"{tok['val_bytes_per_token_hf']} for HF `tokenizers`; lossless on all validation stories |")
+    if xl:
+        a(f"| 🧠 | Does the model train cleanly? | XL ({xl['non_embedding_params'] / 1e6:.1f}M) reaches val loss **{xl['final_val_loss']}**, "
+          f"{len(xl['val_loss_increases_between_evals'])} val-loss rises in {xl['n_evals']} evals, "
+          f"{xl['tokens_per_sec_solo_median'] / 1e3:.0f}k tok/s on one L4 |")
+    if fit:
+        lo, hi = fit["alpha_bootstrap_95"] or (None, None)
+        a(f"| 📈 | Does loss follow a power law in size? | α = **{f(fit['alpha'])}** (95% CI {f(lo)}–{f(hi)}) over "
+          f"{len(fit['points'])} sizes; val loss {f(sizes[0]['final_val_loss']) if sizes else 'TBD'} (XS) → "
+          f"{f(sizes[-1]['final_val_loss']) if sizes else 'TBD'} (XXL) |")
+    if x:
+        pc = x["phase_change"]
+        peak = max(pc, key=lambda r: r["max_induction_score"])
+        a(f"| 🔁 | Do induction heads form? | Yes in XL: heads {', '.join(h['head'] for h in x['top_induction_heads'][:2])}; "
+          f"score {pc[0]['max_induction_score']:.3f} → **{peak['max_induction_score']:.3f}** during training |")
+    if comp:
+        v, y, z = min(comp, key=lambda c: abs(c[0] - 32))
+        a(f"| 🧩 | TopK or L1 sparse autoencoder? | {'**TopK** wins at every matched L0' if better else 'Mixed'}: "
+          f"e.g. L0 {v:.0f}, CE recovered {y:.3f} vs {z:.3f} |")
+    if steer_rows:
+        cat = next((r for r in steer_rows if "cat" in r[0]), steer_rows[0])
+        a(f"| 🎛️ | Can one feature steer the story? | {cat[0].capitalize()}: **{100 * cat[2]:.0f}% → {100 * cat[3]:.0f}%** of stories; "
+          f"same-size random direction ≤ {100 * max(r[5] for r in steer_rows):.0f}% |")
+    a("")
+
+    # ---------------------------------------------------------------- playground
+    a("## ✨ Story playground", "",
+      "A local web page for writing with the trained models. It runs on a laptop CPU and needs the checkpoints in `checkpoints/`.", "",
+      "```bash", "python -m src.web.server    # then open http://127.0.0.1:8765", "```", "",
+      "- **Write:** type a story start and watch it stream in.",
+      "- **Compare sizes:** the same start, written by all six models side by side.",
+      "- **Steer:** push one sparse-autoencoder feature (Cat, Bugs, Winning, Sleep, Ending) inside the XL model.", "",
+      '<div align="center">', "",
+      picture("playground-steering", "Plain XL story above, Cat-steered XL story below", 760), "",
+      "<sub>Same start and seed, XL model. Top: plain. Bottom: the Cat feature added at strength 2. One sample, not a measurement; "
+      "the measured effect is in <a href=\"#6-causal-steering\">Steering</a>.</sub>", "", "</div>", "",
+      "The models continue stories; they do not answer questions or follow instructions. Some output contains "
+      "garbled quote marks (`â€œ`) copied from the training data.", "")
+
+    # ---------------------------------------------------------------- findings
+    a("## Findings", "")
+
+    a("### 1. Tokenizer", "")
+    if tok:
+        a("| | ours | HF `tokenizers` |", "| --- | --- | --- |",
+          f"| Val bytes/token | {tok['val_bytes_per_token_ours']} | {tok['val_bytes_per_token_hf']} |",
+          f"| Vocab | {tok['vocab_size']} | {tok['hf_vocab_size']} |", "",
+          f"Shared vocabulary entries: {tok.get('vocab_entries_shared_with_hf', 'TBD')} of {tok['vocab_size'] - 1}. "
+          f"Tokens: train {tok.get('train_tokens', 'TBD'):,}, val {tok.get('val_tokens', 'TBD'):,}. "
+          "Round-trip on every validation story: 0 failures (test).", "")
+    else:
+        a("TBD", "")
+
+    a("### 2. XL baseline", "")
+    if xl:
+        a(f"{xl['non_embedding_params']:,} non-embedding parameters, {xl['tokens']:,} tokens, final val loss **{xl['final_val_loss']}**, "
+          f"{len(xl['val_loss_increases_between_evals'])} val-loss increases across {xl['n_evals']} evals, "
+          f"{xl['tokens_per_sec_solo_median']:,.0f} tok/s, peak {xl['peak_gpu_memory_gb']} GB. "
+          "Samples: [`results/samples_xl.md`](results/samples_xl.md).", "",
+          img("xl_loss_curve.png", "XL loss curve"), "")
+    else:
+        a("TBD", "")
+
+    a("### 3. Scaling", "")
+    if fit:
+        lo, hi = fit["alpha_bootstrap_95"] or (None, None)
+        a(f"Fit L(N) = a·N^(−α) + c: **α = {f(fit['alpha'])}** (bootstrap 95% range {f(lo)}–{f(hi)}), "
+          f"c = {f(fit['c'])} nats, {len(fit['points'])} sizes. Loss falls with size at every step: "
+          f"{'yes' if fit['loss_decreases_with_size'] else 'no'}. Seed spread ≤ {max(fit['seed_spread'].values()):.4f}, "
+          f"far below the smallest neighbour gap ({min(fit['neighbour_gaps'].values()):.3f}).", "")
+    a('<p align="center">', f'  <img src="results/scaling_loss_vs_params.png" alt="Loss vs parameters" width="49%">',
+      f'  <img src="results/scaling_loss_vs_compute.png" alt="Loss vs compute" width="49%">', "</p>", "")
+    if sizes:
+        a("| Size | Non-embedding params | Peak LR | Final val loss |", "| --- | --: | --: | --: |")
+        for r in sizes:
+            a(f"| **{r['size'].upper()}** | {int(r['non_embedding_params']):,} | {float(r['lr']):.3g} | {f(r['final_val_loss'], 4)} |")
+        a("")
+    extra = []
+    if scal:
+        extra += ["| Run | Size | Seed | Non-embedding params | LR | Final val loss |", "| --- | --- | --- | --: | --: | --: |"]
+        extra += [f"| {r['run_id']} | {r['size'].upper()} | {r['seed']} | {int(r['non_embedding_params']):,} | {float(r['lr']):.3g} | {f(r['final_val_loss'], 4)} |"
+                  for r in scal]
+        extra.append("")
+    if fit:
+        extra.append(f"Seed spread: {fit['seed_spread']}; neighbour gaps: { {k: round(v, 4) for k, v in fit['neighbour_gaps'].items()} }.")
+    if lrc:
+        extra += ["", "LR sweep (final val loss at 20% of a pass): " + "; ".join(
+            f"{s.upper()} {v}" for s, v in lrc["sweep_final_val_loss"].items()) + "."]
+    if extra:
+        a(*details("All runs, seeds and the learning-rate sweep", *extra))
+
+    a("### 4. Induction heads", "")
+    if x:
+        rt = (x.get("variants_diagnostic") or {}).get("real_text_chunk")
+        pc = x["phase_change"]
+        peak = max(pc, key=lambda r: r["max_induction_score"])
+        a(f"XL has induction heads {', '.join(h['head'] for h in x['top_induction_heads'])}. Their score rises from "
+          f"{pc[0]['max_induction_score']:.3f} at {pc[0]['tokens'] / 1e6:.0f}M tokens to {peak['max_induction_score']:.3f} by "
+          f"{peak['tokens'] / 1e6:.0f}M. Ablating them raises second-half loss on repeated random tokens to "
+          f"{f(x['second_half_loss_ablate_top'])}, vs {f(x['second_half_loss_ablate_random_mean'])} for random heads."
+          + (f" On repeated real text the loss drops {f(rt['first_half_loss'])} → {f(rt['second_half_loss'])}." if rt else ""), "",
+          f"> **Caveat:** on repeated *random* tokens the drop is small ({f(x['first_half_loss'])} → {f(x['second_half_loss'])}), "
+          "so the brief's success check is only partly met.", "")
+    a('<p align="center">', '  <img src="results/induction_heatmap.png" alt="Induction and previous-token scores (XL)" width="49%">',
+      '  <img src="results/induction_phase_change.png" alt="Induction score and loss over training" width="49%">', "</p>", "")
+    if ind:
+        rows = ["| Model | First-half loss | Second-half loss | Top heads | Ablate top → 2nd half | Ablate random → 2nd half |",
+                "| --- | --- | --- | --- | --- | --- |"]
+        for tag, v in ind.items():
+            rows.append(f"| {tag.upper()} | {f(v['first_half_loss'])} | {f(v['second_half_loss'])} | "
+                        f"{', '.join(h['head'] + ' (' + f(h['score'], 2) + ')' for h in v['top_induction_heads'])} | "
+                        f"{f(v['second_half_loss_ablate_top'])} | {f(v['second_half_loss_ablate_random_mean'])} |")
+        rows += ["", "Diagnostic variants of the repeat test (not the headline protocol):", "",
+                 "| Model | Variant | First half | Second half | Max induction score |", "| --- | --- | --- | --- | --- |"]
+        for tag, v in ind.items():
+            for name, w in (v.get("variants_diagnostic") or {}).items():
+                rows.append(f"| {tag.upper()} | {name} | {f(w['first_half_loss'])} | {f(w['second_half_loss'])} | {f(w['max_induction_score'])} |")
+        a(*details("Per-model repeat test and diagnostic variants", *rows))
+
+    a("### 5. Sparse autoencoders", "")
+    if comp:
+        a(f"6,144-latent SAEs on the XL residual stream entering block 4. At matched L0 (L1 interpolated in log L0), "
+          f"CE loss recovered:", "", "| L0 | TopK | L1 |", "| --: | --: | --: |",
+          *[f"| {v:.0f} | **{y:.3f}** | {z:.3f} |" for v, y, z in comp], "",
+          f"{'TopK is higher at every matched L0.' if better else 'Mixed.'} Dead latents: 0% for every TopK SAE, "
+          f"at most {100 * max(float(r['dead_frac']) for r in sae):.1f}% overall.", "")
+    a(f'<p align="center"><img src="results/sae_l0_vs_ce.png" alt="L0 vs CE loss recovered" width="60%"></p>', "")
+    if sae:
+        a(*details("All 12 SAEs", "| SAE | Kind | k / λ | L0 | FVU | CE recovered (zero) | CE recovered (mean) | Dead latents |",
+                   "| --- | --- | --- | --- | --- | --- | --- | --- |",
+                   *[f"| {r['name']} | {r['kind']} | {r['k'] or r['l1_coeff']} | {f(r['l0'], 1)} | {f(r['fvu'])} | "
+                     f"{f(r['ce_recovered_zero'])} | {f(r['ce_recovered_mean'])} | {100 * float(r['dead_frac']):.1f}% |" for r in sae]))
+    if labels:
+        verdicts = [v["verdict"] for v in labels.values()]
+        a(f"**Feature study** (`topk_k32`, {len(labels)} latents): {verdicts.count('single')} single-meaning, "
+          f"{verdicts.count('mixed')} mixed, {verdicts.count('unclear')} unclear. Labels by {labels[next(iter(labels))].get('by', 'TBD')}"
+          f"{'' if all(v.get('reviewed_by_vishal') for v in labels.values()) else ' (not yet reviewed by Vishal)'}; "
+          "full list in [`results/features/topk_k32/index.md`](results/features/topk_k32/index.md).", "")
+        a(*details("First 15 labelled features", "| Latent | Label | Verdict | Example (firing token in **[ ]**) |", "| --- | --- | --- | --- |",
+                   *[f"| {lat} | {v['label']} | {v['verdict']} | {v.get('example', '')} |" for lat, v in list(labels.items())[:15]]))
+
+    a("### 6. Causal steering", "")
+    if steer_rows:
+        ra = (rd or {}).get("largest_readable_alpha", {})
+        a("Add α × (mean activation) × the feature's decoder direction to the XL residual stream before block 4, "
+          "and count stories containing the feature's words (100 stories per setting; measures fixed in "
+          "[`results/steering_plan.md`](results/steering_plan.md) before generating).", "",
+          "| Feature | Base rate | Peak (α) | Random direction, max | Largest readable α |", "| --- | --: | --: | --: | --: |",
+          *[f"| {lab} | {100 * b:.0f}% | **{100 * p:.0f}%** ({al}) | {100 * rmax:.0f}% | {ra.get(f'{lat} {lab}', 'TBD')} |"
+            for lab, lat, b, p, al, rmax in steer_rows], "",
+          "Readability is a judgement from reading the samples, not a measurement.", "")
+    a(f'<p align="center"><img src="results/steering_dose_response.png" alt="Dose-response per feature vs random direction" width="100%"></p>', "")
+    extra = []
+    if steer:
+        extra += ["| Feature | Direction | α | Measure | Perplexity |", "| --- | --- | --- | --- | --- |",
+                  *[f"| {r['label']} ({r['latent']}) | {r['direction']} | {r['alpha']} | {f(r['measure'], 2)} | {f(r['perplexity'], 2)} |" for r in steer], ""]
+    if abl:
+        extra += ["Feature ablation (zeroing the feature in the SAE reconstruction where it fires; probability of its top-10 promoted tokens):", "",
+                  "| Latent | Contexts | P with | P without | Mean drop |", "| --- | --- | --- | --- | --- |",
+                  *[f"| {r['latent']} | {r['contexts']} | {f(r['p_promoted_with'])} | {f(r['p_promoted_without'])} | {f(r['drop'])} |" for r in abl]]
+    if extra:
+        a(*details("Full dose-response table and ablation", *extra))
+
+    # ---------------------------------------------------------------- engineering
     a("## What is written from scratch", "",
       "| Component | File | Reference used only in tests |", "| --- | --- | --- |",
-      "| Byte-level BPE (GPT-2 regex pre-tokenizer, merge loop, cached parallel encode) | `src/tokenizer/bpe.py` | HF `tokenizers` (compression, vocab overlap) |",
-      "| RMSNorm, RoPE, causal attention, SwiGLU, GPT with hooks | `src/model/` | `torch.nn.RMSNorm`, `F.scaled_dot_product_attention` |",
-      "| AdamW, warm-up + cosine schedule | `src/optim/` | `torch.optim.AdamW` |",
-      "| Training loop (bf16/fp16 AMP, accumulation, compile, checkpoint/resume) | `src/train.py` | — |",
-      "| L1 / TopK (+AuxK) / BatchTopK SAEs, streaming trainer, metrics | `src/sae/` | — |",
-      "| Induction analysis, scaling fits, steering | `src/analysis/`, `src/steering/` | — |", "")
+      "| Byte-level BPE (GPT-2 regex pre-tokenizer, merge loop, cached parallel encode) | [`src/tokenizer/bpe.py`](src/tokenizer/bpe.py) | HF `tokenizers` (compression, vocab overlap) |",
+      "| RMSNorm, RoPE, causal attention, SwiGLU, GPT with hooks | [`src/model/`](src/model/) | `torch.nn.RMSNorm`, `F.scaled_dot_product_attention`, TransformerLens |",
+      "| AdamW, warm-up + cosine schedule | [`src/optim/`](src/optim/) | `torch.optim.AdamW` |",
+      "| Training loop (bf16/fp16 AMP, accumulation, compile, checkpoint/resume) | [`src/train.py`](src/train.py) | — |",
+      "| L1 / TopK (+AuxK) / BatchTopK SAEs, streaming trainer, metrics | [`src/sae/`](src/sae/) | — |",
+      "| Induction analysis, scaling fits, steering | [`src/analysis/`](src/analysis/), [`src/steering/`](src/steering/) | — |",
+      "| Story playground (stdlib HTTP server + one page) | [`src/web/`](src/web/) | — |", "")
+    a(*details("Repository layout", "```text",
+               "configs/      YAML for every run (tokenizer, LR sweep, main sizes, SAEs, steering)",
+               "src/          tokenizer · data · model · optim · train · analysis · sae · steering · web · report",
+               "scripts/      run queue, autopilot, node setup, result sync and checkpoint backup",
+               "tests/        pytest suite (tokenizer, loader, model, optimizer, training, SAEs, steering, TransformerLens)",
+               "results/      every measured number and plot used in this README",
+               "docs/         dated decisions (NOTES.md) and README screenshots",
+               "REPORT.md     project report (also REPORT.pdf)",
+               "EXPERIMENTS.md  one row per run", "```"))
 
     a("## Reproduce", "", "```bash",
       "python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt   # GPU node: scripts/setup_node.sh",
@@ -162,94 +342,13 @@ def readme() -> str:
       "python -u scripts/phase5.py                                            # Phase 5: L1 calibration, SAEs, eval, features",
       "python -m src.steering.steer --write-plan && python -m src.steering.steer   # Phase 6",
       "python -m src.report                                                   # this README + EXPERIMENTS.md",
-      "```", "", "Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on an Apple M2 CPU.", "")
-    a("## Try it: story playground", "",
-      "A local web page for writing stories with the trained models (needs the checkpoints in `checkpoints/`; runs on a laptop CPU):",
-      "", "```bash", "python -m src.web.server    # then open http://127.0.0.1:8765", "```", "",
-      "Pick a model size (XS to XXL), compare all six sizes on the same story start, or steer the XL model with one of the "
-      "five Phase 6 features. The models continue stories; they do not answer questions.", "")
+      "```", "", "Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on an Apple M2 CPU. "
+      "Checkpoints and data are not in the repo.", "")
 
-    a("## Results", "", "### 1. Tokenizer", "")
-    if tok:
-        a("| | ours | HF `tokenizers` |", "| --- | --- | --- |",
-          f"| Val bytes/token | {tok['val_bytes_per_token_ours']} | {tok['val_bytes_per_token_hf']} |",
-          f"| Vocab | {tok['vocab_size']} | {tok['hf_vocab_size']} |", "",
-          f"Shared vocabulary entries: {tok.get('vocab_entries_shared_with_hf', 'TBD')} of {tok['vocab_size'] - 1}. "
-          f"Tokens: train {tok.get('train_tokens', 'TBD'):,}, val {tok.get('val_tokens', 'TBD'):,}. "
-          "Round-trip on every validation story: 0 failures (test).", "")
-    a("### 2. XL baseline", "")
-    if xl:
-        a(f"{xl['non_embedding_params']:,} non-embedding params, {xl['tokens']:,} tokens, final val loss **{xl['final_val_loss']}**, "
-          f"{len(xl['val_loss_increases_between_evals'])} val-loss increases across {xl['n_evals']} evals, "
-          f"{xl['tokens_per_sec_solo_median']:,.0f} tok/s, peak {xl['peak_gpu_memory_gb']} GB. Samples: `results/samples_xl.md`.", "",
-          img("xl_loss_curve.png", "XL loss curve"), "")
-    else:
-        a("TBD", "")
-    a("### 3. Scaling", "", img("scaling_loss_vs_params.png", "Loss vs parameters"), "",
-      img("scaling_loss_vs_compute.png", "Loss vs compute"), "")
-    if scal:
-        a("| Run | Size | Seed | Non-embedding params | LR | Final val loss |", "| --- | --- | --- | --- | --- | --- |")
-        for r in scal:
-            a(f"| {r['run_id']} | {r['size'].upper()} | {r['seed']} | {int(r['non_embedding_params']):,} | {float(r['lr']):.3g} | {f(r['final_val_loss'], 4)} |")
-        a("")
-    if fit:
-        a(f"Seed spread: {fit['seed_spread']}; neighbour gaps: { {k: round(v, 4) for k, v in fit['neighbour_gaps'].items()} }.", "")
-    if lrc:
-        a("LR sweep (final val loss at 20% of a pass): " + "; ".join(
-            f"{s.upper()} {v}" for s, v in lrc["sweep_final_val_loss"].items()) + ".", "")
-    a("### 4. Induction heads", "", img("induction_heatmap.png", "Induction and previous-token scores (XL)"), "",
-      img("induction_phase_change.png", "Induction score and loss over training"), "")
-    if ind:
-        a("| Model | First-half loss | Second-half loss | Top heads | Ablate top → 2nd half | Ablate random → 2nd half |",
-          "| --- | --- | --- | --- | --- | --- |")
-        for tag, x in ind.items():
-            a(f"| {tag.upper()} | {f(x['first_half_loss'])} | {f(x['second_half_loss'])} | "
-              f"{', '.join(h['head'] + ' (' + f(h['score'], 2) + ')' for h in x['top_induction_heads'])} | "
-              f"{f(x['second_half_loss_ablate_top'])} | {f(x['second_half_loss_ablate_random_mean'])} |")
-        a("", "Diagnostic variants of the repeat test (not the headline protocol):", "",
-          "| Model | Variant | First half | Second half | Max induction score |", "| --- | --- | --- | --- | --- |")
-        for tag, x in ind.items():
-            for name, v in (x.get("variants_diagnostic") or {}).items():
-                a(f"| {tag.upper()} | {name} | {f(v['first_half_loss'])} | {f(v['second_half_loss'])} | {f(v['max_induction_score'])} |")
-        a("")
-    a("### 5. Sparse autoencoders", "", img("sae_l0_vs_ce.png", "L0 vs CE loss recovered"), "")
-    if sae:
-        a("| SAE | Kind | k / λ | L0 | FVU | CE recovered (zero) | CE recovered (mean) | Dead latents |",
-          "| --- | --- | --- | --- | --- | --- | --- | --- |")
-        for r in sae:
-            a(f"| {r['name']} | {r['kind']} | {r['k'] or r['l1_coeff']} | {f(r['l0'], 1)} | {f(r['fvu'])} | "
-              f"{f(r['ce_recovered_zero'])} | {f(r['ce_recovered_mean'])} | {100 * float(r['dead_frac']):.1f}% |")
-        a("")
-    if labels:
-        verdicts = [v["verdict"] for v in labels.values()]
-        a(f"Feature study (`topk_k32`, {len(labels)} latents): {verdicts.count('single')} single-meaning, "
-          f"{verdicts.count('mixed')} mixed, {verdicts.count('unclear')} unclear. Labels by {labels[next(iter(labels))].get('by', 'TBD')}"
-          f"{'' if all(v.get('reviewed_by_vishal') for v in labels.values()) else ' (not yet reviewed by Vishal)'}.", "",
-          "| Latent | Label | Verdict | Example (firing token in **[ ]**) |", "| --- | --- | --- | --- |")
-        for lat, v in list(labels.items())[:15]:
-            a(f"| {lat} | {v['label']} | {v['verdict']} | {v.get('example', '')} |")
-        a("")
-    else:
-        a("Feature labels: TBD", "")
-    a("### 6. Steering", "", img("steering_dose_response.png", "Dose-response per feature vs random direction"), "")
-    if steer:
-        a("| Feature | Direction | α | Measure | Perplexity |", "| --- | --- | --- | --- | --- |")
-        for r in steer:
-            a(f"| {r['label']} ({r['latent']}) | {r['direction']} | {r['alpha']} | {f(r['measure'], 2)} | {f(r['perplexity'], 2)} |")
-        a("")
-    rd = jload("steering_readability.json")
-    if rd:
-        a("Largest alpha that still gives readable stories (judged by Claude from the samples): " +
-          ", ".join(f"{k} α={v}" for k, v in rd["largest_readable_alpha"].items()) + ".", "")
-    if abl:
-        a("Feature ablation (zeroing the feature in the SAE reconstruction where it fires; probability of its top-10 promoted tokens):", "",
-          "| Latent | Contexts | P with | P without | Mean drop |", "| --- | --- | --- | --- | --- |")
-        for r in abl:
-            a(f"| {r['latent']} | {r['contexts']} | {f(r['p_promoted_with'])} | {f(r['p_promoted_without'])} | {f(r['drop'])} |")
-        a("")
-    a("## What did not work / surprises", "")
     notes = (ROOT / "docs" / "NOTES.md").read_text().splitlines() if (ROOT / "docs" / "NOTES.md").exists() else []
-    a(*[n for n in notes if n.startswith("- ")], "")
+    a("## What did not work / surprises", "")
+    a(*details(f"{len([n for n in notes if n.startswith('- ')])} dated notes from docs/NOTES.md", *[n for n in notes if n.startswith("- ")]))
+
     a("## References", "",
       "Eldan & Li 2023 (TinyStories); Karpathy's nanoGPT / nanochat / minbpe (read, not copied); Su et al. 2021 (RoFormer); "
       "Zhang & Sennrich 2019 (RMSNorm); Shazeer 2020 (GLU variants); Loshchilov & Hutter 2019 (AdamW); Kaplan et al. 2020; "

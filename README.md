@@ -1,53 +1,56 @@
+<div align="center">
+
 # tinylm-sae
 
-A GPT-style language model written from scratch in PyTorch (own byte-level BPE tokenizer, model, optimizer and training loop), trained on TinyStories at six sizes from 0.4M to 25M non-embedding parameters, then studied with interpretability tools: a scaling-law fit, induction heads, sparse autoencoders (L1 vs TopK, plus BatchTopK) and causal steering with SAE features. Every number below is read from a file in `results/`; `TBD` means not measured.
+**A small GPT built from scratch, scaled from 0.4M to 25M parameters, then opened up:**  
+**scaling laws · induction heads · sparse autoencoders · feature steering**
 
-## Headline results
+![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) ![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) ![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) ![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white)
 
-- **Scaling:** L(N) = a·N^(−α) + c with α = 0.234 (bootstrap 95% range 0.157–0.385), c = 0.969 nats, from 6 sizes; loss falls with size at every point: yes; seed spread ≤ 0.0037 vs neighbour gaps ≥ 0.083.
-- **Induction heads (XL):** top heads 3.3, 4.2, 5.5; repeated random tokens first/second-half loss 13.831 / 12.293; ablating the top heads raises second-half loss to 12.954 vs 12.443 for random heads; on repeated real held-out text the loss drops 2.060 → 1.368; max induction score 0.014 at 2M tokens → 0.160 by 146M.
-- **SAEs (6,144 latents, XL residual, block 4):** at matched L0, CE loss recovered is L0 16: TopK 0.984 vs L1 0.972; L0 32: TopK 0.989 vs L1 0.981; L0 64: TopK 0.993 vs L1 0.986; L0 128: TopK 0.996 vs L1 0.990 (TopK higher at every matched L0; L1 interpolated in log L0). Dead latents: 0% for every TopK SAE, at most 4.4% overall.
-- **Steering (share of 100 stories with the feature's words, α=0 → best α):** story ending 0.00 → 0.11 at α=4 (random ≤ 0.00); cat character 0.01 → 1.00 at α=2 (random ≤ 0.01); bugs and spiders 0.02 → 1.00 at α=4 (random ≤ 0.02); winning a contest 0.03 → 1.00 at α=8 (random ≤ 0.04); falling asleep 0.01 → 0.69 at α=2 (random ≤ 0.08).
+[Results](#results-at-a-glance) · [Playground](#-story-playground) · [Findings](#findings) · [From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)
 
-## What is written from scratch
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/playground-compare-dark.png"><img alt="The same story start written by all six model sizes" src="docs/assets/playground-compare-light.png" width="860"></picture>
 
-| Component | File | Reference used only in tests |
-| --- | --- | --- |
-| Byte-level BPE (GPT-2 regex pre-tokenizer, merge loop, cached parallel encode) | `src/tokenizer/bpe.py` | HF `tokenizers` (compression, vocab overlap) |
-| RMSNorm, RoPE, causal attention, SwiGLU, GPT with hooks | `src/model/` | `torch.nn.RMSNorm`, `F.scaled_dot_product_attention` |
-| AdamW, warm-up + cosine schedule | `src/optim/` | `torch.optim.AdamW` |
-| Training loop (bf16/fp16 AMP, accumulation, compile, checkpoint/resume) | `src/train.py` | — |
-| L1 / TopK (+AuxK) / BatchTopK SAEs, streaming trainer, metrics | `src/sae/` | — |
-| Induction analysis, scaling fits, steering | `src/analysis/`, `src/steering/` | — |
+<sub>The story playground: one story start, written by every model size from XS (0.4M) to XXL (25M).</sub>
 
-## Reproduce
+</div>
 
-```bash
-python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt   # GPU node: scripts/setup_node.sh
-python -m pytest -q                                                    # all tests
-python -m src.data.prepare --config configs/tokenizer.yaml --stage all # Phase 1: tokenizer + data/{train,val}.bin
-python -m src.train --config configs/model_xl.yaml                     # Phase 2: XL baseline (one run)
-python -u scripts/autopilot.py --parallel 6                            # Phase 3: LR sweep -> LR choice -> main runs
-python -m src.analysis.scaling                                         # Phase 3: fits + plots
-python -m src.analysis.induction --runs xl=xl_baseline xs=main_xs l=main_l   # Phase 4
-python -u scripts/phase5.py                                            # Phase 5: L1 calibration, SAEs, eval, features
-python -m src.steering.steer --write-plan && python -m src.steering.steer   # Phase 6
-python -m src.report                                                   # this README + EXPERIMENTS.md
-```
+Everything here (the BPE tokenizer, the transformer, AdamW, the training loop, the sparse autoencoders and the analysis code) is written from scratch in PyTorch and trained on [TinyStories](https://arxiv.org/abs/2305.07759). Reference libraries appear only in tests. **Every number in this README is read from a file in [`results/`](results/) by `python -m src.report`**; `TBD` means not measured.
 
-Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on an Apple M2 CPU.
+## Results at a glance
 
-## Try it: story playground
+| | Question | Measured answer |
+| :-: | --- | --- |
+| 🔤 | Does the hand-written tokenizer match a reference? | **3.9506** bytes/token vs 3.9506 for HF `tokenizers`; lossless on all validation stories |
+| 🧠 | Does the model train cleanly? | XL (10.6M) reaches val loss **1.4467**, 0 val-loss rises in 60 evals, 272k tok/s on one L4 |
+| 📈 | Does loss follow a power law in size? | α = **0.234** (95% CI 0.157–0.385) over 6 sizes; val loss 2.014 (XS) → 1.364 (XXL) |
+| 🔁 | Do induction heads form? | Yes in XL: heads 3.3, 4.2; score 0.014 → **0.160** during training |
+| 🧩 | TopK or L1 sparse autoencoder? | **TopK** wins at every matched L0: e.g. L0 32, CE recovered 0.989 vs 0.981 |
+| 🎛️ | Can one feature steer the story? | Cat character: **1% → 100%** of stories; same-size random direction ≤ 8% |
 
-A local web page for writing stories with the trained models (needs the checkpoints in `checkpoints/`; runs on a laptop CPU):
+## ✨ Story playground
+
+A local web page for writing with the trained models. It runs on a laptop CPU and needs the checkpoints in `checkpoints/`.
 
 ```bash
 python -m src.web.server    # then open http://127.0.0.1:8765
 ```
 
-Pick a model size (XS to XXL), compare all six sizes on the same story start, or steer the XL model with one of the five Phase 6 features. The models continue stories; they do not answer questions.
+- **Write:** type a story start and watch it stream in.
+- **Compare sizes:** the same start, written by all six models side by side.
+- **Steer:** push one sparse-autoencoder feature (Cat, Bugs, Winning, Sleep, Ending) inside the XL model.
 
-## Results
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/playground-steering-dark.png"><img alt="Plain XL story above, Cat-steered XL story below" src="docs/assets/playground-steering-light.png" width="760"></picture>
+
+<sub>Same start and seed, XL model. Top: plain. Bottom: the Cat feature added at strength 2. One sample, not a measurement; the measured effect is in <a href="#6-causal-steering">Steering</a>.</sub>
+
+</div>
+
+The models continue stories; they do not answer questions or follow instructions. Some output contains garbled quote marks (`â€œ`) copied from the training data.
+
+## Findings
 
 ### 1. Tokenizer
 
@@ -60,18 +63,33 @@ Shared vocabulary entries: 4094 of 4095. Tokens: train 486,015,483, val 4,886,64
 
 ### 2. XL baseline
 
-10,621,824 non-embedding params, 486,014,976 tokens, final val loss **1.4467**, 0 val-loss increases across 60 evals, 272,037 tok/s, peak 4.907 GB. Samples: `results/samples_xl.md`.
+10,621,824 non-embedding parameters, 486,014,976 tokens, final val loss **1.4467**, 0 val-loss increases across 60 evals, 272,037 tok/s, peak 4.907 GB. Samples: [`results/samples_xl.md`](results/samples_xl.md).
 
 ![XL loss curve](results/xl_loss_curve.png)
 
 ### 3. Scaling
 
-![Loss vs parameters](results/scaling_loss_vs_params.png)
+Fit L(N) = a·N^(−α) + c: **α = 0.234** (bootstrap 95% range 0.157–0.385), c = 0.969 nats, 6 sizes. Loss falls with size at every step: yes. Seed spread ≤ 0.0037, far below the smallest neighbour gap (0.083).
 
-![Loss vs compute](results/scaling_loss_vs_compute.png)
+<p align="center">
+  <img src="results/scaling_loss_vs_params.png" alt="Loss vs parameters" width="49%">
+  <img src="results/scaling_loss_vs_compute.png" alt="Loss vs compute" width="49%">
+</p>
+
+| Size | Non-embedding params | Peak LR | Final val loss |
+| --- | --: | --: | --: |
+| **XS** | 377,472 | 0.004 | 2.0137 |
+| **S** | 1,271,200 | 0.00439 | 1.7570 |
+| **M** | 2,656,704 | 0.008 | 1.6373 |
+| **L** | 4,820,224 | 0.0035 | 1.5381 |
+| **XL** | 10,621,824 | 0.002 | 1.4467 |
+| **XXL** | 24,912,384 | 0.00264 | 1.3636 |
+
+<details>
+<summary>All runs, seeds and the learning-rate sweep</summary>
 
 | Run | Size | Seed | Non-embedding params | LR | Final val loss |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --: | --: | --: |
 | main_xs | XS | 0 | 377,472 | 0.004 | 2.0137 |
 | main_xs_seed1 | XS | 1 | 377,472 | 0.004 | 2.0100 |
 | main_s | S | 0 | 1,271,200 | 0.00439 | 1.7570 |
@@ -85,11 +103,21 @@ Seed spread: {'xs': 0.003689999999999749, 'l': 0.0012400000000001299}; neighbour
 
 LR sweep (final val loss at 20% of a pass): XS {'1e-3': 2.2919, '2e-3': 2.18693, '4e-3': 2.13351, '8e-3': 2.16504}; M {'1e-3': 1.86875, '2e-3': 1.81507, '4e-3': 1.78641, '8e-3': 1.78613}; XL {'1e-3': 1.65275, '2e-3': 1.62901, '4e-3': 1.63184, '8e-3': 2.94483}.
 
+</details>
+
 ### 4. Induction heads
 
-![Induction and previous-token scores (XL)](results/induction_heatmap.png)
+XL has induction heads 3.3, 4.2, 5.5. Their score rises from 0.014 at 2M tokens to 0.160 by 146M. Ablating them raises second-half loss on repeated random tokens to 12.954, vs 12.443 for random heads. On repeated real text the loss drops 2.060 → 1.368.
 
-![Induction score and loss over training](results/induction_phase_change.png)
+> **Caveat:** on repeated *random* tokens the drop is small (13.831 → 12.293), so the brief's success check is only partly met.
+
+<p align="center">
+  <img src="results/induction_heatmap.png" alt="Induction and previous-token scores (XL)" width="49%">
+  <img src="results/induction_phase_change.png" alt="Induction score and loss over training" width="49%">
+</p>
+
+<details>
+<summary>Per-model repeat test and diagnostic variants</summary>
 
 | Model | First-half loss | Second-half loss | Top heads | Ablate top → 2nd half | Ablate random → 2nd half |
 | --- | --- | --- | --- | --- | --- |
@@ -111,9 +139,25 @@ Diagnostic variants of the repeat test (not the headline protocol):
 | L | unigram_random | 10.891 | 9.684 | 0.082 |
 | L | real_text_chunk | 2.133 | 1.538 | 0.087 |
 
+</details>
+
 ### 5. Sparse autoencoders
 
-![L0 vs CE loss recovered](results/sae_l0_vs_ce.png)
+6,144-latent SAEs on the XL residual stream entering block 4. At matched L0 (L1 interpolated in log L0), CE loss recovered:
+
+| L0 | TopK | L1 |
+| --: | --: | --: |
+| 16 | **0.984** | 0.972 |
+| 32 | **0.989** | 0.981 |
+| 64 | **0.993** | 0.986 |
+| 128 | **0.996** | 0.990 |
+
+TopK is higher at every matched L0. Dead latents: 0% for every TopK SAE, at most 4.4% overall.
+
+<p align="center"><img src="results/sae_l0_vs_ce.png" alt="L0 vs CE loss recovered" width="60%"></p>
+
+<details>
+<summary>All 12 SAEs</summary>
 
 | SAE | Kind | k / λ | L0 | FVU | CE recovered (zero) | CE recovered (mean) | Dead latents |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -130,7 +174,12 @@ Diagnostic variants of the repeat test (not the headline protocol):
 | l1_lam0.6 | l1 | 0.6 | 157.1 | 0.080 | 0.991 | 0.987 | 0.0% |
 | l1_lam0.35 | l1 | 0.35 | 385.9 | 0.050 | 0.995 | 0.993 | 0.0% |
 
-Feature study (`topk_k32`, 50 latents): 38 single-meaning, 8 mixed, 4 unclear. Labels by Claude (not yet reviewed by Vishal).
+</details>
+
+**Feature study** (`topk_k32`, 50 latents): 38 single-meaning, 8 mixed, 4 unclear. Labels by Claude (not yet reviewed by Vishal); full list in [`results/features/topk_k32/index.md`](results/features/topk_k32/index.md).
+
+<details>
+<summary>First 15 labelled features</summary>
 
 | Latent | Label | Verdict | Example (firing token in **[ ]**) |
 | --- | --- | --- | --- |
@@ -150,9 +199,26 @@ Feature study (`topk_k32`, 50 latents): 38 single-meaning, 8 mixed, 4 unclear. L
 | 1879 | bugs and spiders | single | im and Sam were friends who liked to play outside. One day, they saw a big**[ bug]** with many legs and a wide |
 | 2414 | word piece 'und' in 'laundry' | single | s' owner and asked about the pants. The owner said she found them in the la**[und]**ry basket and washed them. |
 
-### 6. Steering
+</details>
 
-![Dose-response per feature vs random direction](results/steering_dose_response.png)
+### 6. Causal steering
+
+Add α × (mean activation) × the feature's decoder direction to the XL residual stream before block 4, and count stories containing the feature's words (100 stories per setting; measures fixed in [`results/steering_plan.md`](results/steering_plan.md) before generating).
+
+| Feature | Base rate | Peak (α) | Random direction, max | Largest readable α |
+| --- | --: | --: | --: | --: |
+| story ending | 0% | **11%** (4) | 0% | 4 |
+| cat character | 1% | **100%** (2) | 1% | 2 |
+| bugs and spiders | 2% | **100%** (4) | 2% | 4 |
+| winning a contest | 3% | **100%** (8) | 4% | 16 |
+| falling asleep | 1% | **69%** (2) | 8% | 2 |
+
+Readability is a judgement from reading the samples, not a measurement.
+
+<p align="center"><img src="results/steering_dose_response.png" alt="Dose-response per feature vs random direction" width="100%"></p>
+
+<details>
+<summary>Full dose-response table and ablation</summary>
 
 | Feature | Direction | α | Measure | Perplexity |
 | --- | --- | --- | --- | --- |
@@ -207,8 +273,6 @@ Feature study (`topk_k32`, 50 latents): 38 single-meaning, 8 mixed, 4 unclear. L
 | falling asleep (5192) | random | 8 | 0.02 | 150.65 |
 | falling asleep (5192) | random | 16 | 0.00 | 1423.20 |
 
-Largest alpha that still gives readable stories (judged by Claude from the samples): 5581 story ending α=4, 3079 cat character α=2, 1879 bugs and spiders α=4, 4971 winning a contest α=16, 5192 falling asleep α=2.
-
 Feature ablation (zeroing the feature in the SAE reconstruction where it fires; probability of its top-10 promoted tokens):
 
 | Latent | Contexts | P with | P without | Mean drop |
@@ -219,7 +283,57 @@ Feature ablation (zeroing the feature in the SAE reconstruction where it fires; 
 | 4971 | 200 | 0.026 | 0.023 | 0.003 |
 | 5192 | 200 | 0.071 | 0.049 | 0.022 |
 
+</details>
+
+## What is written from scratch
+
+| Component | File | Reference used only in tests |
+| --- | --- | --- |
+| Byte-level BPE (GPT-2 regex pre-tokenizer, merge loop, cached parallel encode) | [`src/tokenizer/bpe.py`](src/tokenizer/bpe.py) | HF `tokenizers` (compression, vocab overlap) |
+| RMSNorm, RoPE, causal attention, SwiGLU, GPT with hooks | [`src/model/`](src/model/) | `torch.nn.RMSNorm`, `F.scaled_dot_product_attention`, TransformerLens |
+| AdamW, warm-up + cosine schedule | [`src/optim/`](src/optim/) | `torch.optim.AdamW` |
+| Training loop (bf16/fp16 AMP, accumulation, compile, checkpoint/resume) | [`src/train.py`](src/train.py) | — |
+| L1 / TopK (+AuxK) / BatchTopK SAEs, streaming trainer, metrics | [`src/sae/`](src/sae/) | — |
+| Induction analysis, scaling fits, steering | [`src/analysis/`](src/analysis/), [`src/steering/`](src/steering/) | — |
+| Story playground (stdlib HTTP server + one page) | [`src/web/`](src/web/) | — |
+
+<details>
+<summary>Repository layout</summary>
+
+```text
+configs/      YAML for every run (tokenizer, LR sweep, main sizes, SAEs, steering)
+src/          tokenizer · data · model · optim · train · analysis · sae · steering · web · report
+scripts/      run queue, autopilot, node setup, result sync and checkpoint backup
+tests/        pytest suite (tokenizer, loader, model, optimizer, training, SAEs, steering, TransformerLens)
+results/      every measured number and plot used in this README
+docs/         dated decisions (NOTES.md) and README screenshots
+REPORT.md     project report (also REPORT.pdf)
+EXPERIMENTS.md  one row per run
+```
+
+</details>
+
+## Reproduce
+
+```bash
+python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt   # GPU node: scripts/setup_node.sh
+python -m pytest -q                                                    # all tests
+python -m src.data.prepare --config configs/tokenizer.yaml --stage all # Phase 1: tokenizer + data/{train,val}.bin
+python -m src.train --config configs/model_xl.yaml                     # Phase 2: XL baseline (one run)
+python -u scripts/autopilot.py --parallel 6                            # Phase 3: LR sweep -> LR choice -> main runs
+python -m src.analysis.scaling                                         # Phase 3: fits + plots
+python -m src.analysis.induction --runs xl=xl_baseline xs=main_xs l=main_l   # Phase 4
+python -u scripts/phase5.py                                            # Phase 5: L1 calibration, SAEs, eval, features
+python -m src.steering.steer --write-plan && python -m src.steering.steer   # Phase 6
+python -m src.report                                                   # this README + EXPERIMENTS.md
+```
+
+Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on an Apple M2 CPU. Checkpoints and data are not in the repo.
+
 ## What did not work / surprises
+
+<details>
+<summary>11 dated notes from docs/NOTES.md</summary>
 
 - 2026-12-16: Repo lives on the T7 Shield SSD (exFAT) at `/Volumes/T7 Shield/tinylm-sae`. exFAT has no symlinks, so the local venv is made with `python -m venv --copies`; `._*` files are gitignored; `core.fileMode=false`.
 - 2026-12-16: Claude Code runs on the laptop (Option B); GPU work goes over SSH to the E2E node.
@@ -232,6 +346,8 @@ Feature ablation (zeroing the feature in the SAE reconstruction where it fires; 
 - 2026-12-16: Plan change approved by Vishal: Claude labels the SAE features and picks the 5 steering features so Phase 6 runs overnight; Vishal reviews in the morning (swapped features get re-run).
 - 2026-12-16: TransformerLens cross-check: trained XL weights loaded into HookedTransformer (TL 3.9.0; TL 4.0 removed HookedTransformer) reproduce our logits, max |diff| 2.24e-05 (< 1e-4).
 - 2026-12-16: L1 SAEs trained 100M tokens ended at L0 3-31, well below the 10-150 targets from the 10M-token calibration (L0 kept falling with training). Added 3 L1 SAEs (lambda 1.0, 0.6, 0.35; run sae_l1_extra, otherwise identical) chosen from the final/calibration L0 ratio to cover higher L0. All L1 runs are reported.
+
+</details>
 
 ## References
 
