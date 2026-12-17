@@ -79,7 +79,7 @@ Write this as one function `get_amp_settings()` in `src/utils.py` and use it eve
 
 ## 2. Hard rules for Claude Code
 
-1. **Never create, delete, resize, stop or start E2E nodes or volumes**, and never touch billing. Those cost money. If a run needs a different GPU or more disk, tell Vishal and stop.
+1. **E2E nodes (rule approved by Vishal on 2026-12-16, replaces the original no-touch rule).** Claude may list nodes at any time. Claude may **delete** the GPU node only after all checkpoints and results are copied to the T7 Shield and verified, and must say so in chat when it does. Claude may **create** a node only of the same type (1x L4, `GDC3.L4-25.110GB_v1`, Ubuntu 24.04 GPU image, Delhi) and only when the next phase needs a GPU. Anything else (other GPU types, volumes, resizing, billing) needs Vishal's OK first. API credentials live outside the repo in `~/.e2e/credentials` (chmod 600) and are never printed, logged or committed.
 2. **Never commit secrets** (tokens, `.env`, `~/.e2e/credentials`, `wandb` keys). Add a `.gitignore` before the first commit. Never print tokens in logs.
 3. **Never commit data or checkpoints.** `data/`, `checkpoints/`, `activations/` are gitignored. Small result files (CSV, JSON, PNG under 1 MB) are committed.
 4. **Write it ourselves.** No copying model, tokenizer, optimizer or SAE code from nanoGPT, nanochat, minbpe, SAELens or anywhere else. Read them for understanding only. Libraries are used as test references.
@@ -268,7 +268,7 @@ Each phase has: **Build**, **Tests (must pass)**, **Success check**, **Outputs**
 
 **Feature study**
 - For the best TopK SAE: top 20 activating contexts for 40 random live latents and the 10 most frequently active, with the firing token highlighted, written to `results/features/`.
-- Vishal labels them (Claude may propose labels, marked as proposals). Record how many are clearly single-meaning, mixed, or unclear.
+- Claude labels them (plan change approved by Vishal on 2026-12-16, to finish overnight); labels are marked as Claude's and Vishal reviews them afterwards. Record how many are clearly single-meaning, mixed, or unclear.
 - Activation histograms and logit effects (decoder direction × unembedding: top promoted and suppressed tokens) for each labelled feature.
 
 **Tests**
@@ -287,7 +287,7 @@ Each phase has: **Build**, **Tests (must pass)**, **Success check**, **Outputs**
 ### Phase 6: Causal steering and ablation
 
 **Experiments**
-1. Pick 5 clearly labelled features (Vishal approves the list). Examples of what to look for: sadness, a character name, dialogue/quotes, story endings.
+1. Pick 5 clearly labelled features (Claude picks them, plan change approved by Vishal on 2026-12-16; Vishal reviews afterwards and any swapped feature is re-run). Examples of what to look for: sadness, a character name, dialogue/quotes, story endings.
 2. **Pre-register the measures** in `results/steering_plan.md` **before** generating: for each feature, a fixed automatic measure (e.g. sadness: share of stories containing any word from a fixed list; name: share of stories using that name).
 3. **Steering:** during generation, add α × (feature decoder direction) to the residual stream at the SAE's layer at every position. α ∈ {0, 2, 4, 8, 16} × the feature's mean activation when active. 100 stories per setting from a fixed set of prompts and seeds.
 4. **Control:** a random direction with the same norm, same α values.

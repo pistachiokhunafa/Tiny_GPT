@@ -1,0 +1,15 @@
+2026-12-16 18:48:24 queue start (13 configs, parallel 4)
+2026-12-16 18:54:20 queue start (13 configs, parallel 6, attempt 1)
+2026-12-16 19:25:31 queue end, exit 1
+2026-12-16 19:25:31 queue start (13 configs, parallel 6, attempt 2)
+2026-12-16 20:09:11 queue end, exit 0
+2026-12-16 20:09:11 best LR xs: 4e-3; final val losses {'1e-3': 2.2919, '2e-3': 2.18693, '4e-3': 2.13351, '8e-3': 2.16504}
+2026-12-16 20:09:11 best LR m: 8e-3 (edge of grid); final val losses {'1e-3': 1.86875, '2e-3': 1.81507, '4e-3': 1.78641, '8e-3': 1.78613}
+2026-12-16 20:09:11 best LR xl: 2e-3; final val losses {'1e-3': 1.65275, '2e-3': 1.62901, '4e-3': 1.63184, '8e-3': 2.94483}
+2026-12-16 20:09:11 LRs for main runs: {'xs': '4.000e-03', 's': '4.393e-03', 'm': '8.000e-03', 'l': '3.498e-03', 'xl': '2.000e-03'}
+2026-12-16 20:09:11 XL best LR is 2e-3: xl_baseline doubles as the XL main run
+2026-12-16 20:09:11 queue start (6 configs, parallel 6, attempt 1)
+2026-12-16 21:25:32 queue end, exit 1
+2026-12-16 21:25:32 queue start (6 configs, parallel 6, attempt 2)
+2026-12-16 21:41:12 queue end, exit 0
+2026-12-16 21:41:12 autopilot finished (all ok)

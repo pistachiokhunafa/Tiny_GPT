@@ -1,0 +1,20 @@
+W: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error: https://repo.r1soft.com/apt stable Release: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 6827B6F166D093E6
+W: Failed to fetch http://repo.r1soft.com/apt/dists/stable/Release.gpg  The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 6827B6F166D093E6
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+  train.bin: batch 951/1060, 435,829,926 tokens, 23s
+  train.bin: batch 1001/1060, 458,766,054 tokens, 24s
+  train.bin: batch 1051/1060, 481,740,061 tokens, 25s
+{
+  "vocab_size": 4096,
+  "eot_id": 4095,
+  "dtype": "uint16",
+  "train_tokens": 486015483,
+  "val_tokens": 4886647,
+  "train_stories": 2119719,
+  "val_stories": 21990,
+  "train_bytes_per_token": 3.932544462199508,
+  "val_bytes_per_token": 3.9506074117866894,
+  "tokenizer": "checkpoints/tokenizer/bpe.json"
+}
+6393a7a27f06820137806f1c00848a2e5aff262c8af4ed39f9b88337c5afbf7a  data/train.bin
+2891f0dcc2cae820b208d93cc2002aabad89fff28b09d00ed66ce9cf9c182b15  data/val.bin
