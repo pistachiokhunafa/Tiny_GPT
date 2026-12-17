@@ -5,7 +5,7 @@
 **A small GPT built from scratch, scaled from 0.4M to 25M parameters, then opened up:**  
 **scaling laws · induction heads · sparse autoencoders · feature steering**
 
-![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) ![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) ![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) ![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) ![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) ![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) ![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [Results](#results-at-a-glance) · [Playground](#-story-playground) · [Findings](#findings) · [From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)
 
@@ -309,6 +309,7 @@ results/      every measured number and plot used in this README
 docs/         dated decisions (NOTES.md) and README screenshots
 REPORT.md     project report (also REPORT.pdf)
 EXPERIMENTS.md  one row per run
+LICENSE       MIT
 ```
 
 </details>
@@ -352,3 +353,7 @@ Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on
 ## References
 
 Eldan & Li 2023 (TinyStories); Karpathy's nanoGPT / nanochat / minbpe (read, not copied); Su et al. 2021 (RoFormer); Zhang & Sennrich 2019 (RMSNorm); Shazeer 2020 (GLU variants); Loshchilov & Hutter 2019 (AdamW); Kaplan et al. 2020; Hoffmann et al. 2022; Elhage et al. 2021; Olsson et al. 2022; Bricken et al. 2023; Gao et al. 2024 (https://arxiv.org/abs/2406.04093); Templeton et al. 2024; TransformerLens; SAELens; ARENA.
+
+## License
+
+[MIT](LICENSE) © 2026 Vishal Kumar. TinyStories is a separate dataset with its own license.
