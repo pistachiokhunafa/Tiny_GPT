@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tinylm · Story Playground</title>
+<style>
+  :root {
+    --bg: #f7f5f0; --panel: #ffffff; --ink: #1f1d1a; --ink-2: #5d5850; --ink-3: #8f897e;
+    --line: #e6e1d6; --line-2: #d8d1c2; --accent: #c2562f; --accent-soft: #f6e6dd;
+    --steer: #2f6f62; --steer-soft: #e1efeb; --shadow: 0 1px 2px rgba(40,30,10,.05), 0 4px 16px rgba(40,30,10,.06);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1b1a18; --panel: #242320; --ink: #ece8e0; --ink-2: #b4ad9f; --ink-3: #847d70;
+      --line: #34322d; --line-2: #45423b; --accent: #e07a52; --accent-soft: #3a2a22;
+      --steer: #6fbfad; --steer-soft: #1f3330; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25); }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px;
+    display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+
+  /* top bar */
+  header { display: flex; align-items: center; gap: 16px; padding: 12px 20px; border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 5; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; letter-spacing: -.01em; }
+  .brand .mark { width: 26px; height: 26px; border-radius: 7px; background: var(--accent); color: #fff;
+    display: grid; place-items: center; font-family: var(--serif); font-size: 16px; font-style: italic; }
+  .brand small { color: var(--ink-3); font-weight: 400; }
+  .spacer { flex: 1; }
+  .seg { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 3px; gap: 2px; }
+  .seg button { border: 0; background: transparent; padding: 5px 10px; border-radius: 7px; font-size: 13px; color: var(--ink-2); }
+  .seg button:hover:not(:disabled) { color: var(--ink); background: var(--bg); }
+  .seg button.on { background: var(--ink); color: var(--bg); }
+  .seg button:disabled { opacity: .35; cursor: not-allowed; }
+  .iconbtn { border: 1px solid var(--line); background: var(--panel); border-radius: 9px; padding: 6px 10px; font-size: 13px; color: var(--ink-2); }
+  .iconbtn:hover { color: var(--ink); border-color: var(--line-2); }
+  .iconbtn.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  /* main column */
+  main { flex: 1; overflow-y: auto; }
+  .col { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
+  .hero { text-align: center; padding: 8vh 0 24px; }
+  .hero h1 { font-family: var(--serif); font-weight: 500; font-size: 40px; letter-spacing: -.02em; margin: 0 0 10px; }
+  .hero p { color: var(--ink-2); margin: 0 auto; max-width: 520px; line-height: 1.55; }
+  .ideas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 28px; }
+  .idea { text-align: left; border: 1px solid var(--line); background: var(--panel); border-radius: 12px; padding: 12px 14px;
+    font-family: var(--serif); font-size: 15px; line-height: 1.4; color: var(--ink-2); transition: border-color .15s, transform .15s; }
+  .idea:hover { border-color: var(--accent); color: var(--ink); transform: translateY(-1px); }
+
+  .story { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow);
+    padding: 22px 26px 14px; margin-bottom: 18px; }
+  .story .text { font-family: var(--serif); font-size: 18px; line-height: 1.7; white-space: pre-wrap; word-wrap: break-word; }
+  .story .text .p { font-weight: 600; }
+  .story .text .gen.steered { background: linear-gradient(transparent 62%, var(--steer-soft) 62%); }
+  .caret { display: inline-block; width: 8px; height: 1.05em; vertical-align: -2px; margin-left: 1px; background: var(--accent);
+    border-radius: 2px; animation: blink 1s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; padding-top: 10px;
+    border-top: 1px dashed var(--line); font-size: 12.5px; color: var(--ink-3); }
+  .tag { border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; }
+  .tag.steer { color: var(--steer); border-color: color-mix(in srgb, var(--steer) 40%, transparent); background: var(--steer-soft); }
+  .meta .actions { margin-left: auto; display: flex; gap: 4px; }
+  .meta .actions button { border: 0; background: transparent; padding: 4px 8px; border-radius: 6px; color: var(--ink-3); font-size: 12.5px; }
+  .meta .actions button:hover { background: var(--bg); color: var(--ink); }
+
+  .compare { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; margin-bottom: 18px; }
+  @media (min-width: 1100px) {
+    .compare, .compare-head { width: min(1120px, calc(100vw - 40px)); position: relative; left: 50%; transform: translateX(-50%); }
+    .compare { grid-template-columns: repeat(3, 1fr); }
+  }
+  .compare .story { margin: 0; padding: 16px 18px 10px; }
+  .compare .story .text { font-size: 15.5px; line-height: 1.6; }
+  .compare-head { font-size: 13px; color: var(--ink-3); margin: 4px 2px 10px; }
+  .compare-head b { color: var(--ink); font-family: var(--serif); font-weight: 600; font-size: 15px; }
+  .mhead { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-3); margin-bottom: 8px; }
+  .mhead b { color: var(--ink); font-size: 13px; }
+
+  /* composer */
+  .dock { padding: 0 20px 18px; }
+  .composer { max-width: 760px; margin: 0 auto; background: var(--panel); border: 1px solid var(--line-2); border-radius: 18px;
+    box-shadow: var(--shadow); padding: 12px 12px 10px 16px; transition: border-color .15s; }
+  .composer:focus-within { border-color: var(--ink-3); }
+  textarea { width: 100%; border: 0; outline: 0; resize: none; background: transparent; color: var(--ink);
+    font-family: var(--serif); font-size: 17px; line-height: 1.5; max-height: 180px; min-height: 28px; }
+  textarea::placeholder { color: var(--ink-3); }
+  .row { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+  .chip { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 4px 11px; font-size: 13px; color: var(--ink-2); }
+  .chip:hover { border-color: var(--line-2); color: var(--ink); }
+  .chip.on { background: var(--steer-soft); color: var(--steer); border-color: color-mix(in srgb, var(--steer) 45%, transparent); }
+  .label { font-size: 12px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; margin-right: 2px; }
+  .send { margin-left: auto; width: 36px; height: 36px; border-radius: 10px; border: 0; background: var(--accent); color: #fff;
+    display: grid; place-items: center; transition: opacity .15s; }
+  .send:disabled { opacity: .35; cursor: not-allowed; }
+  .send.stop { background: var(--ink); }
+  .send svg { width: 18px; height: 18px; }
+  .strength { display: none; align-items: center; gap: 8px; font-size: 12.5px; color: var(--steer); }
+  .strength.show { display: inline-flex; }
+  input[type=range] { accent-color: var(--accent); width: 120px; }
+  .strength input { accent-color: var(--steer); }
+  .hint { max-width: 760px; margin: 8px auto 0; font-size: 12px; color: var(--ink-3); text-align: center; }
+
+  /* settings drawer */
+  .drawer { position: fixed; top: 58px; right: 16px; width: 300px; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 14px; box-shadow: var(--shadow); padding: 16px; z-index: 10; display: none; }
+  .drawer.open { display: block; }
+  .drawer h3 { margin: 0 0 12px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); font-weight: 600; }
+  .field { margin-bottom: 14px; }
+  .field .top { display: flex; justify-content: space-between; font-size: 13.5px; margin-bottom: 6px; }
+  .field .top span:last-child { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .field input[type=range] { width: 100%; }
+  .field input[type=text] { width: 100%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 8px; padding: 6px 8px; font: inherit; }
+  .field small { display: block; color: var(--ink-3); font-size: 12px; margin-top: 4px; line-height: 1.4; }
+  .about { font-size: 12.5px; color: var(--ink-2); line-height: 1.5; border-top: 1px solid var(--line); padding-top: 12px; }
+
+  @media (max-width: 720px) { .ideas { grid-template-columns: 1fr; } .brand small { display: none; } .hero h1 { font-size: 32px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="mark">t</div>tinylm <small>· story playground</small></div>
+  <div class="spacer"></div>
+  <div class="seg" id="models" title="Model size"></div>
+  <button class="iconbtn" id="compareBtn" title="Write the same story with every model size">Compare sizes</button>
+  <button class="iconbtn" id="settingsBtn" title="Sampling settings">Settings</button>
+</header>
+
+<div class="drawer" id="drawer">
+  <h3>Sampling</h3>
+  <div class="field"><div class="top"><span>Temperature</span><span id="tempV">0.8</span></div>
+    <input type="range" id="temp" min="0" max="1.5" step="0.05" value="0.8">
+    <small>Lower is safer and more repetitive; 0 always picks the most likely word.</small></div>
+  <div class="field"><div class="top"><span>Length</span><span id="lenV">200 tokens</span></div>
+    <input type="range" id="len" min="20" max="400" step="10" value="200"></div>
+  <div class="field"><div class="top"><span>Top-k</span><span id="topkV">50</span></div>
+    <input type="range" id="topk" min="1" max="200" step="1" value="50"></div>
+  <div class="field"><div class="top"><span>Seed</span><span></span></div>
+    <input type="text" id="seed" placeholder="random">
+    <small>Set a number to get the same story again.</small></div>
+  <div class="about" id="about"></div>
+</div>
+
+<main id="main"><div class="col" id="feed">
+  <div class="hero" id="hero">
+    <h1>Start a story.</h1>
+    <p>Type the first few words and a tiny language model, trained from scratch on children's stories, will write the rest.
+       It continues stories. It doesn't answer questions.</p>
+    <div class="ideas" id="ideas"></div>
+  </div>
+</div></main>
+
+<div class="dock">
+  <div class="composer">
+    <textarea id="prompt" rows="1" placeholder="Once upon a time, a little fox…"></textarea>
+    <div class="row">
+      <span class="label">Steer</span>
+      <div id="steers" style="display:contents"></div>
+      <span class="strength" id="strength">strength <input type="range" id="alpha" min="1" max="16" step="1" value="4"> <b id="alphaV">4</b></span>
+      <button class="send" id="send" title="Write (Enter)" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="hint" id="hint">Enter to write · Shift+Enter for a new line</div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const NICE = { 5581: "Ending", 3079: "Cat", 1879: "Bugs", 4971: "Winning", 5192: "Sleep" };
+const IDEAS = ["Once upon a time, a little fox found a shiny key", "Tom and his sister went to the park. They saw",
+  "Lily wanted to bake a cake for her mom, but", "One day, a small robot woke up in a big garden"];
+const ICON_SEND = $("#send").innerHTML;
+const ICON_STOP = '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>';
+
+const state = { info: null, model: "xxl", steer: null, compare: false, busy: false, ctrl: null };
+
+const esc = s => s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+const fmtParams = n => n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : Math.round(n / 1e3) + "K";
+
+async function init() {
+  state.info = await (await fetch("/api/info")).json();
+  const seg = $("#models");
+  for (const m of state.info.models) {
+    const b = document.createElement("button");
+    b.textContent = m.label; b.dataset.id = m.id;
+    b.title = `${m.label}: ${m.params ? fmtParams(m.params) + " parameters" : ""}${m.val_loss ? ", validation loss " + m.val_loss.toFixed(3) : ""}`;
+    b.onclick = () => { state.model = m.id; render(); };
+    seg.appendChild(b);
+  }
+  if (!state.info.models.find(m => m.id === state.model)) state.model = state.info.models.at(-1).id;
+  const st = $("#steers");
+  const none = document.createElement("button");
+  none.className = "chip"; none.textContent = "None"; none.dataset.l = "";
+  none.onclick = () => { state.steer = null; render(); };
+  st.appendChild(none);
+  for (const f of state.info.features) {
+    const b = document.createElement("button");
+    b.className = "chip"; b.dataset.l = f.latent;
+    b.textContent = NICE[f.latent] || f.label;
+    b.title = `Push the "${f.label}" feature (#${f.latent}) inside the XL model. Readable up to strength ${f.readable_alpha}.`;
+    b.onclick = () => { state.steer = f; $("#alpha").value = f.readable_alpha; render(); };
+    st.appendChild(b);
+  }
+  for (const t of IDEAS) {
+    const b = document.createElement("button");
+    b.className = "idea"; b.textContent = t + "…";
+    b.onclick = () => { $("#prompt").value = t; autosize(); go(); };
+    $("#ideas").appendChild(b);
+  }
+  const rows = state.info.models.map(m => `${m.label} ${m.params ? fmtParams(m.params) : ""} · loss ${m.val_loss?.toFixed(3) ?? "?"}`).join("<br>");
+  $("#about").innerHTML = `<b>Models</b> (non-embedding parameters · final validation loss)<br>${rows}<br><br>
+    Steering adds a sparse-autoencoder feature's direction to the XL model's residual stream before layer 4.
+    Running on <b>${state.info.device}</b>, all on this computer.`;
+  render();
+}
+
+function render() {
+  const steering = !!state.steer;
+  document.querySelectorAll("#models button").forEach(b => {
+    b.classList.toggle("on", !state.compare && (steering ? b.dataset.id === "xl" : b.dataset.id === state.model));
+    b.disabled = state.compare || steering;
+  });
+  document.querySelectorAll("#steers .chip").forEach(b =>
+    b.classList.toggle("on", String(state.steer?.latent ?? "") === b.dataset.l));
+  $("#strength").classList.toggle("show", steering);
+  $("#alphaV").textContent = $("#alpha").value;
+  $("#compareBtn").classList.toggle("on", state.compare);
+  $("#hint").textContent = state.compare ? "Compare mode: the same story start goes to all six model sizes, one after another"
+    : steering ? `Steering uses the XL model (the autoencoder was trained on it). Above strength ${state.steer.readable_alpha} the text may stop making sense.`
+    : "Enter to write · Shift+Enter for a new line";
+  const send = $("#send");
+  send.classList.toggle("stop", state.busy);
+  send.innerHTML = state.busy ? ICON_STOP : ICON_SEND;
+  send.title = state.busy ? "Stop" : "Write (Enter)";
+  send.disabled = !state.busy && !$("#prompt").value.trim();
+}
+
+function settings() {
+  const seed = $("#seed").value.trim();
+  return { temperature: +$("#temp").value, max_tokens: +$("#len").value, top_k: +$("#topk").value,
+           seed: seed === "" ? null : +seed };
+}
+
+function card(prompt, metaHtml, steered) {
+  const el = document.createElement("div");
+  el.className = "story";
+  el.innerHTML = `<div class="text"><span class="p">${esc(prompt)}</span><span class="gen${steered ? " steered" : ""}"></span><span class="caret"></span></div>
+    <div class="meta">${metaHtml}<span class="stat"></span><span class="actions"></span></div>`;
+  return el;
+}
+
+async function stream(body, el) {
+  const gen = el.querySelector(".gen"), stat = el.querySelector(".stat");
+  const t0 = performance.now(); let chars = 0, ntok = 0;
+  try {
+    const res = await fetch("/api/generate", { method: "POST", body: JSON.stringify(body), signal: state.ctrl.signal,
+      headers: { "Content-Type": "application/json" } });
+    if (!res.ok) throw new Error((await res.json()).error || res.statusText);
+    const reader = res.body.getReader(), dec = new TextDecoder();
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      const t = dec.decode(value, { stream: true });
+      gen.textContent += t; chars += t.length; ntok++;
+      stat.textContent = `${((performance.now() - t0) / 1000).toFixed(1)}s`;
+      if (!state.compare) el.scrollIntoView({ block: "end" });
+    }
+  } catch (e) {
+    if (e.name !== "AbortError") gen.textContent += `  [error: ${e.message}]`;
+    else stat.textContent += " · stopped";
+  }
+  el.querySelector(".caret")?.remove();
+  const secs = (performance.now() - t0) / 1000;
+  if (!stat.textContent.includes("stopped")) stat.textContent = `${chars} chars · ${secs.toFixed(1)}s`;
+  return gen.textContent;
+}
+
+function addActions(el, prompt, body) {
+  const a = el.querySelector(".actions");
+  const mk = (label, fn) => { const b = document.createElement("button"); b.textContent = label; b.onclick = fn; a.appendChild(b); };
+  mk("Copy", () => navigator.clipboard.writeText(prompt + el.querySelector(".gen").textContent));
+  mk("Continue", () => { $("#prompt").value = prompt + el.querySelector(".gen").textContent; autosize(); $("#prompt").focus(); render(); });
+  mk("Retry", () => { $("#prompt").value = prompt; autosize(); go(); });
+}
+
+async function go() {
+  const prompt = $("#prompt").value;
+  if (!prompt.trim() || state.busy) return;
+  $("#hero")?.remove();
+  state.busy = true; state.ctrl = new AbortController(); render();
+  const feed = $("#feed"), base = settings();
+  if (state.compare) {
+    const head = document.createElement("div");
+    head.className = "compare-head"; head.innerHTML = `Same start, every size: <b>${esc(prompt)}</b>`;
+    const grid = document.createElement("div"); grid.className = "compare";
+    feed.append(head, grid); head.scrollIntoView({ block: "start" });
+    const seed = base.seed ?? Math.floor(Math.random() * 1e9);
+    for (const m of state.info.models) {
+      if (state.ctrl.signal.aborted) break;
+      const el = card(prompt, "", false);
+      el.querySelector(".meta").remove();
+      el.insertAdjacentHTML("afterbegin", `<div class="mhead"><b>${m.label}</b><span>${m.params ? fmtParams(m.params) + " params · " : ""}loss ${m.val_loss?.toFixed(3) ?? "?"}</span></div>`);
+      el.insertAdjacentHTML("beforeend", `<div class="meta"><span class="stat"></span><span class="actions"></span></div>`);
+      grid.appendChild(el);
+      await stream({ ...base, seed, prompt, model: m.id }, el);
+    }
+  } else {
+    const m = state.steer ? "xl" : state.model;
+    const minfo = state.info.models.find(x => x.id === m);
+    const steer = state.steer ? { latent: state.steer.latent, alpha: +$("#alpha").value } : null;
+    const meta = `<span class="tag">${minfo.label}${minfo.params ? " · " + fmtParams(minfo.params) : ""}</span>` +
+      (steer ? `<span class="tag steer">steered: ${NICE[steer.latent] || state.steer.label} × ${steer.alpha}</span>` : "") +
+      `<span class="tag">temp ${base.temperature}</span>`;
+    const el = card(prompt, meta, !!steer);
+    feed.appendChild(el);
+    const body = { ...base, prompt, model: m, steer };
+    await stream(body, el);
+    addActions(el, prompt, body);
+  }
+  state.busy = false; state.ctrl = null; render();
+}
+
+function autosize() { const t = $("#prompt"); t.style.height = "auto"; t.style.height = Math.min(t.scrollHeight, 180) + "px"; }
+
+$("#prompt").addEventListener("input", () => { autosize(); render(); });
+$("#prompt").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); go(); } });
+$("#send").onclick = () => state.busy ? state.ctrl.abort() : go();
+$("#compareBtn").onclick = () => { state.compare = !state.compare; if (state.compare) state.steer = null; render(); };
+$("#settingsBtn").onclick = e => { e.stopPropagation(); $("#drawer").classList.toggle("open"); $("#settingsBtn").classList.toggle("on"); };
+document.addEventListener("click", e => { if (!$("#drawer").contains(e.target) && e.target !== $("#settingsBtn")) { $("#drawer").classList.remove("open"); $("#settingsBtn").classList.remove("on"); } });
+$("#alpha").oninput = render;
+for (const [id, fmt] of [["temp", v => v], ["len", v => v + " tokens"], ["topk", v => v]])
+  $("#" + id).oninput = e => $("#" + id + "V").textContent = fmt(e.target.value);
+$("#steers").addEventListener("click", () => { if (state.compare && state.steer) { state.compare = false; render(); } });
+init();
+</script>
+</body>
+</html>
