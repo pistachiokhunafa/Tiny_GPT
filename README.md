@@ -7,7 +7,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) ![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) ![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) ![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-[Results](#results-at-a-glance) · [Playground](#-story-playground) · [Findings](#findings) · [From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)
+[Results](#results-at-a-glance) · [Playground](#story-playground) · [Findings](#findings) · [From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/playground-compare-dark.png"><img alt="The same story start written by all six model sizes" src="docs/assets/playground-compare-light.png" width="860"></picture>
 
@@ -19,16 +19,16 @@ Everything here (the BPE tokenizer, the transformer, AdamW, the training loop, t
 
 ## Results at a glance
 
-| | Question | Measured answer |
-| :-: | --- | --- |
-| 🔤 | Does the hand-written tokenizer match a reference? | **3.9506** bytes/token vs 3.9506 for HF `tokenizers`; lossless on all validation stories |
-| 🧠 | Does the model train cleanly? | XL (10.6M) reaches val loss **1.4467**, 0 val-loss rises in 60 evals, 272k tok/s on one L4 |
-| 📈 | Does loss follow a power law in size? | α = **0.234** (95% CI 0.157–0.385) over 6 sizes; val loss 2.014 (XS) → 1.364 (XXL) |
-| 🔁 | Do induction heads form? | Yes in XL: heads 3.3, 4.2; score 0.014 → **0.160** during training |
-| 🧩 | TopK or L1 sparse autoencoder? | **TopK** wins at every matched L0: e.g. L0 32, CE recovered 0.989 vs 0.981 |
-| 🎛️ | Can one feature steer the story? | Cat character: **1% → 100%** of stories; same-size random direction ≤ 8% |
+| Question | Measured answer |
+| --- | --- |
+| Does the hand-written tokenizer match a reference? | **3.9506** bytes/token vs 3.9506 for HF `tokenizers`; lossless on all validation stories |
+| Does the model train cleanly? | XL (10.6M) reaches val loss **1.4467**, 0 val-loss rises in 60 evals, 272k tok/s on one L4 |
+| Does loss follow a power law in size? | α = **0.234** (95% CI 0.157–0.385) over 6 sizes; val loss 2.014 (XS) → 1.364 (XXL) |
+| Do induction heads form? | Yes in XL: heads 3.3, 4.2; score 0.014 → **0.160** during training |
+| TopK or L1 sparse autoencoder? | **TopK** wins at every matched L0: e.g. L0 32, CE recovered 0.989 vs 0.981 |
+| Can one feature steer the story? | Cat character: **1% → 100%** of stories; same-size random direction ≤ 8% |
 
-## ✨ Story playground
+## Story playground
 
 A local web page for writing with the trained models. It runs on a laptop CPU and needs the checkpoints in `checkpoints/`.
 
