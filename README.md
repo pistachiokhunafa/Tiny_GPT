@@ -37,6 +37,16 @@ python -m src.report                                                   # this RE
 
 Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on an Apple M2 CPU.
 
+## Try it: story playground
+
+A local web page for writing stories with the trained models (needs the checkpoints in `checkpoints/`; runs on a laptop CPU):
+
+```bash
+python -m src.web.server    # then open http://127.0.0.1:8765
+```
+
+Pick a model size (XS to XXL), compare all six sizes on the same story start, or steer the XL model with one of the five Phase 6 features. The models continue stories; they do not answer questions.
+
 ## Results
 
 ### 1. Tokenizer
