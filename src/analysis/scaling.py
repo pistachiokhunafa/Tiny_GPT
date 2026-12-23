@@ -102,7 +102,7 @@ def main():
     a, alpha, c = fit_power_law(N, Lf)
     boots, failed = bootstrap_alpha(N, Lf)
 
-    # checks from CLAUDE.md
+    # success checks from the project plan
     monotone = all(x > y for x, y in zip(Lf, Lf[1:]))
     by_size = {}
     for t in table:

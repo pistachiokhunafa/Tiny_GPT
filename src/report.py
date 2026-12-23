@@ -1,4 +1,4 @@
-"""Build README.md and EXPERIMENTS.md from measured result files only (CLAUDE.md rule 5).
+"""Build README.md and EXPERIMENTS.md from measured result files only (no number is typed in by hand).
 
     python -m src.report
 Anything not measured yet is written as TBD.
@@ -131,7 +131,7 @@ def readme() -> str:
       "![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) "
       "![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) "
       "![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) "
-      "![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) "
+      "[![Tests](https://github.com/pistachiokhunafa/tinylm-sae/actions/workflows/ci.yml/badge.svg)](https://github.com/pistachiokhunafa/tinylm-sae/actions/workflows/ci.yml) "
       "![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white) "
       "[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)", "",
       "[Results](#results-at-a-glance) · [Playground](#story-playground) · [Findings](#findings) · "
