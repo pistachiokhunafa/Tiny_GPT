@@ -2,7 +2,7 @@
 # Run ON THE LAPTOP. Pull small result files from the GPU node into this repo, commit and push.
 #   scripts/sync_results.sh [ssh-host]           one sync
 #   LOOP=900 scripts/sync_results.sh e2e-gpu     sync every 15 minutes
-# Never copies data/, checkpoints/, wandb/, *.pt, *.bin or any file over 1 MB (CLAUDE.md rule 3).
+# Never copies data/, checkpoints/, wandb/, *.pt, *.bin or any file over 1 MB (data and weights stay out of git).
 set -uo pipefail
 cd "$(dirname "$0")/.."
 HOST="${1:-e2e-gpu}"

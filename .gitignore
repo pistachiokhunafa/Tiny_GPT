@@ -24,3 +24,6 @@ __pycache__/
 .Spotlight-V100
 .Trashes
 .fseventsd
+# private assistant instructions (kept locally, not published)
+CLAUDE.md
+.claude/
