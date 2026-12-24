@@ -149,7 +149,7 @@ def analyse(model, eot: int, device, n_top: int = 3, n_random_draws: int = 5, ba
 @torch.no_grad()
 def variants(model, eot: int, device, batch: int = 64, seed: int = 0) -> dict:
     """Extra diagnostics (not the headline metric): the same repeat test with tokens drawn (a) uniformly
-    (the CLAUDE.md protocol), (b) from the training unigram distribution, (c) as real 50-token chunks from
+    (the planned protocol), (b) from the training unigram distribution, (c) as real 50-token chunks from
     the held-out train slice (last 2.5% of train.bin)."""
     data = np.memmap(ROOT / "data" / "train.bin", dtype=np.uint16, mode="r")
     counts = np.bincount(np.asarray(data[:20_000_000]), minlength=model.cfg.vocab_size).astype(float)

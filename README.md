@@ -5,7 +5,7 @@
 **A small GPT built from scratch, scaled from 0.4M to 25M parameters, then opened up:**  
 **scaling laws · induction heads · sparse autoencoders · feature steering**
 
-![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) ![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) ![Tests](https://img.shields.io/badge/tests-pytest-2F6F62) ![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-2.x-EE4C2C?logo=pytorch&logoColor=white) ![Dataset](https://img.shields.io/badge/data-TinyStories-8A6E4B) [![Tests](https://github.com/pistachiokhunafa/tinylm-sae/actions/workflows/ci.yml/badge.svg)](https://github.com/pistachiokhunafa/tinylm-sae/actions/workflows/ci.yml) ![GPU](https://img.shields.io/badge/trained%20on-1%C3%97%20NVIDIA%20L4-76B900?logo=nvidia&logoColor=white) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [Results](#results-at-a-glance) · [Playground](#story-playground) · [Findings](#findings) · [From scratch](#what-is-written-from-scratch) · [Reproduce](#reproduce)
 
@@ -334,15 +334,13 @@ Hardware for all runs: 1× NVIDIA L4 (24 GB, bf16) on E2E Networks; tokenizer on
 ## What did not work / surprises
 
 <details>
-<summary>11 dated notes from docs/NOTES.md</summary>
+<summary>9 dated notes from docs/NOTES.md</summary>
 
-- 2026-12-16: Repo lives on the T7 Shield SSD (exFAT) at `/Volumes/T7 Shield/tinylm-sae`. exFAT has no symlinks, so the local venv is made with `python -m venv --copies`; `._*` files are gitignored; `core.fileMode=false`.
-- 2026-12-16: Claude Code runs on the laptop (Option B); GPU work goes over SSH to the E2E node.
 - 2026-12-16: Pinned tokenizers==0.23.3 (HF reference only): tokenizers 1.0 removed the trainers API needed to train the comparison BPE.
 - 2026-12-16: Phase 1 data prep ran on the laptop CPU (no GPU needed); train.bin/val.bin get copied to the GPU node with rsync.
 - 2026-12-16: GPU node driver is 570 (CUDA 12.8); torch 2.15 wheels need newer CUDA, so the node uses torch 2.11.0+cu128 (laptop keeps 2.15 for CPU tests).
 - 2026-12-16: LR sweep: XL at 8e-3 trained unstably (final val 2.945 vs 1.629 at 2e-3). M's best two LRs (4e-3: 1.78641, 8e-3: 1.78613) are within 0.0003, so M's pick sits at the grid edge; recorded, plan unchanged.
-- 2026-12-16: Phase 4 (XL): repeat-test second-half loss is only modestly below first half on uniform random tokens (13.83 -> 12.29; first half is above ln V = 8.32, i.e. confidently wrong on OOD tokens). Same top heads (3.3, 4.2, 5.5; prev-token head 2.4) on unigram-sampled tokens (10.37 -> 8.54) and real held-out text chunks (2.06 -> 1.37). Kept the CLAUDE.md protocol as the headline; added the two variants as labelled diagnostics. Reported to Vishal.
+- 2026-12-16: Phase 4 (XL): repeat-test second-half loss is only modestly below first half on uniform random tokens (13.83 -> 12.29; first half is above ln V = 8.32, i.e. confidently wrong on OOD tokens). Same top heads (3.3, 4.2, 5.5; prev-token head 2.4) on unigram-sampled tokens (10.37 -> 8.54) and real held-out text chunks (2.06 -> 1.37). Kept the planned protocol (uniform random tokens) as the headline; added the two variants as labelled diagnostics. Reported to Vishal.
 - 2026-12-16: Vishal approved XXL after the sweep. LR 2.642e-3 from the same log(lr)~log(N) fit (extrapolated beyond XL, inside the swept range); XL's 2e-3 and 4e-3 differed by 0.003 val loss, so this sits in the flat region. Runs alongside the SAEs.
 - 2026-12-16: Plan change approved by Vishal: Claude labels the SAE features and picks the 5 steering features so Phase 6 runs overnight; Vishal reviews in the morning (swapped features get re-run).
 - 2026-12-16: TransformerLens cross-check: trained XL weights loaded into HookedTransformer (TL 3.9.0; TL 4.0 removed HookedTransformer) reproduce our logits, max |diff| 2.24e-05 (< 1e-4).

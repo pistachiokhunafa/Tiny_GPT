@@ -35,7 +35,7 @@ class AmpSettings:
 
 
 def get_amp_settings(device: str | torch.device | None = None) -> AmpSettings:
-    """CLAUDE.md 1.4: bf16 without scaler on capability >= 8.0, fp16 + GradScaler below; fp32 off-GPU."""
+    """AMP settings: bf16 without scaler on capability >= 8.0, fp16 + GradScaler below; fp32 off-GPU."""
     device = torch.device(device or ("cuda" if torch.cuda.is_available() else "cpu"))
     if device.type != "cuda":
         return AmpSettings(torch.float32, False, device.type)
