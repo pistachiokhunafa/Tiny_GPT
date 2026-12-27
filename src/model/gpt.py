@@ -34,10 +34,23 @@ class GPTConfig:
     norm_eps: float = 1e-6
     use_sdpa: bool = False
     hidden: int | None = None  # SwiGLU hidden size; default 8/3 * d_model rounded to 64
+    # Looping (weight sharing across depth). n_layers counts block *applications*.
+    # layer_map[l] = index of the unique block used at application l; None = no sharing.
+    # e.g. [0, 1, 2, 1, 2, 3]: 4 unique blocks, middle pair looped twice, same FLOPs as 6 layers.
+    layer_map: list[int] | None = None
 
     def __post_init__(self):
         if self.hidden is None:
             self.hidden = swiglu_hidden(self.d_model)
+        if self.layer_map is None:
+            self.layer_map = list(range(self.n_layers))
+        self.layer_map = [int(i) for i in self.layer_map]
+        assert len(self.layer_map) == self.n_layers, "layer_map needs one entry per application"
+        assert sorted(set(self.layer_map)) == list(range(self.n_unique)), "layer_map must use blocks 0..k-1"
+
+    @property
+    def n_unique(self) -> int:
+        return max(self.layer_map) + 1
 
 
 class Hooks:
@@ -63,7 +76,7 @@ class GPT(nn.Module):
         self.cfg = cfg
         self.tok_emb = nn.Embedding(cfg.vocab_size, cfg.d_model)
         self.blocks = nn.ModuleList(
-            Block(cfg.d_model, cfg.n_heads, cfg.hidden, cfg.norm_eps, cfg.use_sdpa) for _ in range(cfg.n_layers)
+            Block(cfg.d_model, cfg.n_heads, cfg.hidden, cfg.norm_eps, cfg.use_sdpa) for _ in range(cfg.n_unique)
         )
         self.norm_f = RMSNorm(cfg.d_model, cfg.norm_eps)
         cos, sin = rope_tables(cfg.d_model // cfg.n_heads, cfg.ctx_len, cfg.rope_base)
@@ -78,6 +91,10 @@ class GPT(nn.Module):
             if p.dim() == 2:
                 s = std / (2 * self.cfg.n_layers) ** 0.5 if name.endswith(("wo.weight", "w2.weight")) else std
                 nn.init.normal_(p, mean=0.0, std=s)
+
+    def block_at(self, l: int) -> Block:
+        """Block used at application (depth position) l. Hooks and caches are keyed by l, not by block."""
+        return self.blocks[self.cfg.layer_map[l]]
 
     # output head is tied to the token embedding
     def logits_from_resid(self, x: torch.Tensor) -> torch.Tensor:
@@ -97,7 +114,7 @@ class GPT(nn.Module):
                     x = h.resid_fns[l](x)
                 if h.store:
                     h.cache[f"resid_pre.{l}"] = x.detach()
-            x = self.blocks[l](x, cos, sin, h, l)
+            x = self.block_at(l)(x, cos, sin, h, l)
         if h is not None:
             if self.cfg.n_layers in h.resid_fns:
                 x = h.resid_fns[self.cfg.n_layers](x)
@@ -116,7 +133,7 @@ class GPT(nn.Module):
         cos, sin = self.rope_cos[:T], self.rope_sin[:T]
         x = self.tok_emb(idx)
         for l in range(layer):
-            x = self.blocks[l](x, cos, sin, None, l)
+            x = self.block_at(l)(x, cos, sin, None, l)
         return x
 
     @contextmanager
